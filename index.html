@@ -107,6 +107,78 @@
 
 
 
+      
+      <!-- GAME DETAIL VIEW (Modrinth Project Style) -->
+      <section id="sec-game-detail" class="mt-6 hidden">
+        <button type="button" id="btn-back-from-game" class="mb-4 inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+          ← Volver a la portada
+        </button>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227] sm:p-6">
+          <!-- Modrinth Top Header -->
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+            <div class="flex items-start gap-4">
+              <img id="gd-icon" src="" alt="" class="h-20 w-20 shrink-0 rounded-xl border border-slate-200 object-cover shadow-sm dark:border-[#343840] sm:h-24 sm:w-24" />
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span id="gd-badge" class="rounded-md bg-[#1BD96A]/15 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]"></span>
+                  <span id="gd-appid" class="font-mono text-xs text-slate-400"></span>
+                </div>
+                <h1 id="gd-title" class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl"></h1>
+                <p id="gd-tagline" class="mt-1 text-sm text-slate-600 dark:text-slate-300"></p>
+                <div id="gd-tags" class="mt-2.5 flex flex-wrap gap-1.5"></div>
+              </div>
+            </div>
+
+            <div class="flex shrink-0 items-center gap-2">
+              <a id="gd-store-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-[#1BD96A] px-5 py-3 text-sm font-extrabold text-[#111315] shadow-sm transition hover:bg-[#17B859]">
+                <span id="gd-store-label">Ver en Steam</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Modrinth Pill Tabs -->
+          <div class="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-4 dark:border-[#2C2F36]" id="gd-tabs">
+            <button type="button" data-gd-tab="desc" class="gd-tab rounded-full bg-[#1BD96A]/20 px-4 py-1.5 text-xs font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Descripción</button>
+            <button type="button" data-gd-tab="specs" class="gd-tab rounded-full px-4 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Requisitos Mínimos y Recomendados</button>
+            <button type="button" data-gd-tab="gallery" class="gd-tab rounded-full px-4 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Galería / Ficha</button>
+          </div>
+
+          <!-- Tab: Description -->
+          <div id="gd-panel-desc" class="mt-5 space-y-5">
+            <p id="gd-description" class="text-base leading-relaxed text-slate-700 dark:text-slate-200"></p>
+            <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-100 dark:border-[#343840] dark:bg-[#16181C]">
+              <img id="gd-hero-img" src="" alt="" class="max-h-[460px] w-full object-cover" />
+            </div>
+          </div>
+
+          <!-- Tab: System Requirements -->
+          <div id="gd-panel-specs" class="mt-5 hidden">
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-[#343840] dark:bg-[#16181C]">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">Requisitos Mínimos</h3>
+                <dl id="gd-specs-min" class="mt-3 space-y-2 text-sm"></dl>
+              </div>
+              <div class="rounded-xl border border-[#1BD96A]/40 bg-[#1BD96A]/5 p-4 dark:bg-[#1BD96A]/5">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Requisitos Recomendados</h3>
+                <dl id="gd-specs-rec" class="mt-3 space-y-2 text-sm"></dl>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab: Gallery / Store Links -->
+          <div id="gd-panel-gallery" class="mt-5 hidden space-y-4">
+            <div class="overflow-hidden rounded-xl border border-slate-200 dark:border-[#343840]">
+              <img id="gd-gallery-img" src="" alt="" class="w-full object-cover" />
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a id="gd-steamdb-btn" href="#" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200">Ver ficha técnica en SteamDB ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- ARTICLE READER VIEW (opens inside the page) -->
       <section id="sec-article-reader" class="mt-6 hidden">
         <button type="button" id="btn-back-frontpage" class="mb-4 inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
@@ -932,7 +1004,23 @@
       "category": "Juego del Momento",
       "platforms": "PC • PS5 • Xbox Series",
       "description": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
-      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i7-7700 / AMD Ryzen 5 2500X",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960 (3 GB) / Radeon RX 470",
+          "storage": "100 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-10500 / AMD Ryzen 5 3700X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / Radeon RX 5600XT",
+          "storage": "100 GB NVMe SSD"
+        }
+      }
     },
     {
       "title": "Mina the Hollower",
@@ -941,7 +1029,23 @@
       "category": "Indie Premiado",
       "platforms": "PC • Switch • Consoles",
       "description": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
-      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
+      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/",
+      "specs": {
+        "min": {
+          "os": "Windows 8 o superior (64-bit)",
+          "cpu": "Intel Core 4.ª gen (Haswell) / AMD Bulldozer",
+          "ram": "4 GB RAM",
+          "gpu": "Intel HD 5000 / NVIDIA GTX 900 Series",
+          "storage": "860 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 / AMD Ryzen 3 o superior",
+          "ram": "8 GB RAM",
+          "gpu": "GPU dedicada 2 GB VRAM",
+          "storage": "1 GB"
+        }
+      }
     },
     {
       "title": "The Blood of Dawnwalker",
@@ -950,7 +1054,23 @@
       "category": "Mejor RPG TGA 2026",
       "platforms": "PC • Consoles",
       "description": "RPG oscuro de fantasía vampírica en la Europa del siglo XIV, premiado anoche en Los Ángeles.",
-      "steamUrl": "https://store.steampowered.com/app/3751260/"
+      "steamUrl": "https://store.steampowered.com/app/3751260/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 Super / Radeon RX 6600",
+          "storage": "70 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 11 64-bit",
+          "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 3070 / Radeon RX 6800 XT",
+          "storage": "70 GB NVMe SSD"
+        }
+      }
     },
     {
       "title": "Control Ultimate Edition",
@@ -959,7 +1079,23 @@
       "category": "Acción Paranormal",
       "platforms": "PC • Consoles",
       "description": "Ideal para entrar al universo Remedy antes de la secuela Control Resonant.",
-      "steamUrl": "https://store.steampowered.com/app/870780/Control_Ultimate_Edition/"
+      "steamUrl": "https://store.steampowered.com/app/870780/Control_Ultimate_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-4690 / AMD FX 4350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 780 / Radeon R9 280X",
+          "storage": "42 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-7600K / AMD Ryzen 5 1600X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / Radeon RX 580",
+          "storage": "42 GB SSD"
+        }
+      }
     },
     {
       "title": "Half-Life 2",
@@ -968,7 +1104,23 @@
       "category": "Clásico Retro",
       "platforms": "PC • Steam",
       "description": "Piedra angular de la narrativa ambiental y físicas en primera persona.",
-      "steamUrl": "https://store.steampowered.com/app/220/HalfLife_2/"
+      "steamUrl": "https://store.steampowered.com/app/220/HalfLife_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10/11",
+          "cpu": "Procesador 1.7 GHz",
+          "ram": "512 MB RAM",
+          "gpu": "GPU compatible DirectX 8.1",
+          "storage": "6.5 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Pentium 4 3.0 GHz o superior",
+          "ram": "1 GB RAM",
+          "gpu": "GPU compatible DirectX 9",
+          "storage": "6.5 GB"
+        }
+      }
     },
     {
       "title": "Hades",
@@ -977,7 +1129,23 @@
       "category": "Roguelite",
       "platforms": "PC • Switch • Consoles",
       "description": "98% Extremadamente Positivas; ritmo impecable y personajes inolvidables.",
-      "steamUrl": "https://store.steampowered.com/app/1145360/Hades/"
+      "steamUrl": "https://store.steampowered.com/app/1145360/Hades/",
+      "specs": {
+        "min": {
+          "os": "Windows 7 SP1 / 10",
+          "cpu": "Dual Core 2.4 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "1 GB VRAM / OpenGL 2.1+",
+          "storage": "15 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Dual Core 3.0 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "2 GB VRAM+",
+          "storage": "20 GB"
+        }
+      }
     },
     {
       "title": "Balatro",
@@ -986,7 +1154,23 @@
       "category": "Clásico Moderno",
       "platforms": "PC • Móvil • Consoles",
       "description": "96% Extremadamente Positivas; imposible jugar una sola partida de este roguelike de póker.",
-      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10/11 (64-bit)",
+          "cpu": "Intel Core i3",
+          "ram": "1 GB RAM",
+          "gpu": "OpenGL 2.1+",
+          "storage": "150 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11 (64-bit)",
+          "cpu": "Intel Core i5 o superior",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 2.1+",
+          "storage": "150 MB"
+        }
+      }
     }
   ]
 };
@@ -1177,6 +1361,7 @@
     }
 
     function openArticle(article) {
+      document.getElementById("sec-game-detail").classList.add("hidden");
       document.getElementById("frontpage-grid").classList.add("hidden");
       document.getElementById("sec-games").classList.add("hidden");
       document.getElementById("sec-puzzles").classList.add("hidden");
@@ -1233,7 +1418,105 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+
+    function switchGdTab(tab) {
+      document.querySelectorAll("#gd-tabs .gd-tab").forEach((btn) => {
+        const active = btn.dataset.gdTab === tab;
+        btn.classList.toggle("bg-[#1BD96A]/20", active);
+        btn.classList.toggle("text-[#0E9F4D]", active);
+        btn.classList.toggle("dark:text-[#1BD96A]", active);
+        btn.classList.toggle("font-bold", active);
+        btn.classList.toggle("font-semibold", !active);
+      });
+      document.getElementById("gd-panel-desc").classList.toggle("hidden", tab !== "desc");
+      document.getElementById("gd-panel-specs").classList.toggle("hidden", tab !== "specs");
+      document.getElementById("gd-panel-gallery").classList.toggle("hidden", tab !== "gallery");
+    }
+
+    function renderSpecsList(elId, specObj) {
+      const el = document.getElementById(elId);
+      el.innerHTML = "";
+      const rows = [
+        ["SO", specObj.os || "Windows 10/11 64-bit"],
+        ["Procesador", specObj.cpu || "Intel Core i5 / AMD Ryzen 5"],
+        ["Memoria", specObj.ram || "8 GB RAM"],
+        ["Gráficos", specObj.gpu || "NVIDIA GTX 1060 / Radeon RX 580"],
+        ["Almacenamiento", specObj.storage || "20 GB disponibles"]
+      ];
+      rows.forEach(([k, v]) => {
+        const div = document.createElement("div");
+        div.className = "flex flex-col border-b border-slate-200/70 pb-1.5 last:border-b-0 dark:border-[#2C2F36]";
+        div.innerHTML = `<dt class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${escapeHtml(k)}</dt><dd class="font-medium text-slate-800 dark:text-slate-100">${escapeHtml(v)}</dd>`;
+        el.appendChild(div);
+      });
+    }
+
+    function openGameDetail(g) {
+      document.getElementById("frontpage-grid").classList.add("hidden");
+      document.getElementById("sec-games").classList.add("hidden");
+      document.getElementById("sec-puzzles").classList.add("hidden");
+      document.getElementById("sec-article-reader").classList.add("hidden");
+      document.getElementById("sec-game-detail").classList.remove("hidden");
+
+      const imgUrl = g.coverUrl || steamHeaderUrl(g.appId);
+      const storeUrl = g.steamUrl || g.claimUrl || (g.appId ? `https://store.steampowered.com/app/${encodeURIComponent(g.appId)}/` : "#");
+      const isEpic = (storeUrl || "").includes("epicgames.com");
+      const cat = g.category || g.badge || (g.discount ? `Oferta ${g.discount}` : "Recomendado");
+      const plat = g.platforms || g.genre || "PC • Steam";
+      const desc = g.description || g.reason || "";
+
+      document.getElementById("gd-icon").src = imgUrl;
+      document.getElementById("gd-icon").alt = g.title || "";
+      document.getElementById("gd-hero-img").src = imgUrl;
+      document.getElementById("gd-gallery-img").src = imgUrl;
+      attachImageFallback(document.getElementById("gd-icon"), g.title, g.appId);
+      attachImageFallback(document.getElementById("gd-hero-img"), g.title, g.appId);
+      attachImageFallback(document.getElementById("gd-gallery-img"), g.title, g.appId);
+
+      document.getElementById("gd-badge").textContent = cat;
+      document.getElementById("gd-appid").textContent = g.appId ? `AppID: ${g.appId}` : "";
+      document.getElementById("gd-title").textContent = g.title || "";
+      document.getElementById("gd-tagline").textContent = desc;
+      document.getElementById("gd-description").textContent = desc + (g.ends ? ` (${g.ends})` : "");
+
+      const tagsEl = document.getElementById("gd-tags");
+      tagsEl.innerHTML = "";
+      plat.split("•").map(s => s.trim()).filter(Boolean).forEach(t => {
+        const span = document.createElement("span");
+        span.className = "rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-300";
+        span.textContent = t;
+        tagsEl.appendChild(span);
+      });
+
+      const storeBtn = document.getElementById("gd-store-btn");
+      storeBtn.href = storeUrl;
+      document.getElementById("gd-store-label").textContent = isEpic ? "Ir a Epic Games" : "Ir a Steam";
+
+      const dbBtn = document.getElementById("gd-steamdb-btn");
+      if (g.appId) {
+        dbBtn.href = `https://steamdb.info/app/${encodeURIComponent(g.appId)}/`;
+        dbBtn.classList.remove("hidden");
+      } else {
+        dbBtn.classList.add("hidden");
+      }
+
+      const defaultMin = { os: "Windows 10 64-bit", cpu: "Intel Core i5-8400 / AMD Ryzen 5 2600", ram: "8 GB RAM", gpu: "NVIDIA GTX 1060 / Radeon RX 580", storage: "20 GB disponibles" };
+      const defaultRec = { os: "Windows 10/11 64-bit", cpu: "Intel Core i5-11400 / AMD Ryzen 5 3600", ram: "16 GB RAM", gpu: "NVIDIA RTX 2060 / Radeon RX 6600", storage: "20 GB SSD" };
+      const specs = g.specs || { min: defaultMin, rec: defaultRec };
+      renderSpecsList("gd-specs-min", specs.min || defaultMin);
+      renderSpecsList("gd-specs-rec", specs.rec || defaultRec);
+
+      switchGdTab("desc");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("btn-back-from-game").addEventListener("click", closeArticle);
+    document.querySelectorAll("#gd-tabs .gd-tab").forEach((btn) => {
+      btn.addEventListener("click", () => switchGdTab(btn.dataset.gdTab));
+    });
+
     function closeArticle() {
+      document.getElementById("sec-game-detail").classList.add("hidden");
       document.getElementById("sec-article-reader").classList.add("hidden");
       document.getElementById("frontpage-grid").classList.remove("hidden");
       document.getElementById("sec-news").classList.remove("hidden");
@@ -1296,7 +1579,7 @@
         const desc = g.description || g.reason || "";
 
         const card = document.createElement("article");
-        card.className = "flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#202227] dark:hover:border-[#1BD96A]" + (idx === 0 ? " border-2 border-[#1BD96A]/60" : "");
+        card.className = "cursor-pointer flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#202227] dark:hover:border-[#1BD96A]" + (idx === 0 ? " border-2 border-[#1BD96A]/60" : "");
         card.innerHTML = `
           <div class="relative aspect-[460/215] w-full overflow-hidden bg-slate-800">
             <img src="${escapeHtml(imgUrl)}" alt="Carátula de ${escapeHtml(g.title)}" class="h-full w-full object-cover transition duration-300 hover:scale-105" />
@@ -1314,6 +1597,8 @@
             </div>
           </div>
         `;
+        card.querySelector("a").addEventListener("click", (e) => e.stopPropagation());
+        card.addEventListener("click", () => openGameDetail(g));
         attachImageFallback(card.querySelector("img"), g.title, g.appId);
         container.appendChild(card);
       });

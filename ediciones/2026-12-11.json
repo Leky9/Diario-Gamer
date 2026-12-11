@@ -544,7 +544,23 @@
       "category": "Juego del Momento",
       "platforms": "PC • PS5 • Xbox Series",
       "description": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
-      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i7-7700 / AMD Ryzen 5 2500X",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960 (3 GB) / Radeon RX 470",
+          "storage": "100 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-10500 / AMD Ryzen 5 3700X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / Radeon RX 5600XT",
+          "storage": "100 GB NVMe SSD"
+        }
+      }
     },
     {
       "title": "Mina the Hollower",
@@ -553,7 +569,23 @@
       "category": "Indie Premiado",
       "platforms": "PC • Switch • Consoles",
       "description": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
-      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
+      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/",
+      "specs": {
+        "min": {
+          "os": "Windows 8 o superior (64-bit)",
+          "cpu": "Intel Core 4.ª gen (Haswell) / AMD Bulldozer",
+          "ram": "4 GB RAM",
+          "gpu": "Intel HD 5000 / NVIDIA GTX 900 Series",
+          "storage": "860 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 / AMD Ryzen 3 o superior",
+          "ram": "8 GB RAM",
+          "gpu": "GPU dedicada 2 GB VRAM",
+          "storage": "1 GB"
+        }
+      }
     },
     {
       "title": "The Blood of Dawnwalker",
@@ -562,7 +594,23 @@
       "category": "Mejor RPG TGA 2026",
       "platforms": "PC • Consoles",
       "description": "RPG oscuro de fantasía vampírica en la Europa del siglo XIV, premiado anoche en Los Ángeles.",
-      "steamUrl": "https://store.steampowered.com/app/3751260/"
+      "steamUrl": "https://store.steampowered.com/app/3751260/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 Super / Radeon RX 6600",
+          "storage": "70 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 11 64-bit",
+          "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 3070 / Radeon RX 6800 XT",
+          "storage": "70 GB NVMe SSD"
+        }
+      }
     },
     {
       "title": "Control Ultimate Edition",
@@ -571,7 +619,23 @@
       "category": "Acción Paranormal",
       "platforms": "PC • Consoles",
       "description": "Ideal para entrar al universo Remedy antes de la secuela Control Resonant.",
-      "steamUrl": "https://store.steampowered.com/app/870780/Control_Ultimate_Edition/"
+      "steamUrl": "https://store.steampowered.com/app/870780/Control_Ultimate_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-4690 / AMD FX 4350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 780 / Radeon R9 280X",
+          "storage": "42 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-7600K / AMD Ryzen 5 1600X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / Radeon RX 580",
+          "storage": "42 GB SSD"
+        }
+      }
     },
     {
       "title": "Half-Life 2",
@@ -580,7 +644,23 @@
       "category": "Clásico Retro",
       "platforms": "PC • Steam",
       "description": "Piedra angular de la narrativa ambiental y físicas en primera persona.",
-      "steamUrl": "https://store.steampowered.com/app/220/HalfLife_2/"
+      "steamUrl": "https://store.steampowered.com/app/220/HalfLife_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10/11",
+          "cpu": "Procesador 1.7 GHz",
+          "ram": "512 MB RAM",
+          "gpu": "GPU compatible DirectX 8.1",
+          "storage": "6.5 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Pentium 4 3.0 GHz o superior",
+          "ram": "1 GB RAM",
+          "gpu": "GPU compatible DirectX 9",
+          "storage": "6.5 GB"
+        }
+      }
     },
     {
       "title": "Hades",
@@ -589,7 +669,23 @@
       "category": "Roguelite",
       "platforms": "PC • Switch • Consoles",
       "description": "98% Extremadamente Positivas; ritmo impecable y personajes inolvidables.",
-      "steamUrl": "https://store.steampowered.com/app/1145360/Hades/"
+      "steamUrl": "https://store.steampowered.com/app/1145360/Hades/",
+      "specs": {
+        "min": {
+          "os": "Windows 7 SP1 / 10",
+          "cpu": "Dual Core 2.4 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "1 GB VRAM / OpenGL 2.1+",
+          "storage": "15 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Dual Core 3.0 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "2 GB VRAM+",
+          "storage": "20 GB"
+        }
+      }
     },
     {
       "title": "Balatro",
@@ -598,7 +694,23 @@
       "category": "Clásico Moderno",
       "platforms": "PC • Móvil • Consoles",
       "description": "96% Extremadamente Positivas; imposible jugar una sola partida de este roguelike de póker.",
-      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10/11 (64-bit)",
+          "cpu": "Intel Core i3",
+          "ram": "1 GB RAM",
+          "gpu": "OpenGL 2.1+",
+          "storage": "150 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11 (64-bit)",
+          "cpu": "Intel Core i5 o superior",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 2.1+",
+          "storage": "150 MB"
+        }
+      }
     }
   ]
 }
