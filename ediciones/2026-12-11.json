@@ -248,71 +248,6 @@
       "imageCaption": "Mina the Hollower se alzó anoche con el premio a Mejor Juego Independiente en TGA 2026."
     }
   ],
-  "recommended": [
-    {
-      "badge": "Juego del Momento",
-      "title": "Path of Exile 2",
-      "appId": 2694490,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
-      "genre": "ARPG Free-to-Play",
-      "reason": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
-      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
-    },
-    {
-      "badge": "Indie Premiado",
-      "title": "Mina the Hollower",
-      "appId": 1875580,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg",
-      "genre": "Acción / Pixel Art",
-      "reason": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
-      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
-    },
-    {
-      "badge": "Ganga al -90%",
-      "title": "Dying Light 2 Stay Human",
-      "appId": 534380,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
-      "genre": "Supervivencia / Parkour",
-      "reason": "Edición Reloaded a solo $5.99 en Steam (-90%), ideal para el fin de semana en co-op.",
-      "steamUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/"
-    },
-    {
-      "badge": "CRPG Táctico",
-      "title": "Warhammer 40K: Rogue Trader",
-      "appId": 2186680,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
-      "genre": "RPG por Turnos",
-      "reason": "Cientos de horas de rol profundo en el universo Warhammer 40k al -75%.",
-      "steamUrl": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/"
-    },
-    {
-      "badge": "Mundo Abierto",
-      "title": "Cyberpunk 2077",
-      "appId": 1091500,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
-      "genre": "RPG / Acción",
-      "reason": "Al -70% ($17.99) en Steam, Night City en su mejor versión.",
-      "steamUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
-    },
-    {
-      "badge": "Survival Horror",
-      "title": "Resident Evil Requiem",
-      "appId": 3764200,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-      "genre": "Survival Horror",
-      "reason": "Nominado a GOTY 2026 en TGA y con 43% de descuento hasta el 17/12.",
-      "steamUrl": "https://store.steampowered.com/app/3764200/"
-    },
-    {
-      "badge": "Clásico Moderno",
-      "title": "Balatro",
-      "appId": 2379780,
-      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
-      "genre": "Deckbuilder Roguelike",
-      "reason": "96% Extremadamente Positivas; imposible jugar una sola partida.",
-      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
-    }
-  ],
   "crossword": {
     "solution": [
       [
@@ -595,5 +530,70 @@
       "mina the hollower",
       "mina"
     ]
-  }
+  },
+  "games": [
+    {
+      "title": "Path of Exile 2",
+      "appId": 2694490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • PS5 • Xbox Series",
+      "description": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+      "title": "Mina the Hollower",
+      "appId": 1875580,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg",
+      "category": "Indie Premiado",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
+      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "appId": 3751260,
+      "coverUrl": "https://modding.wiki/blood-of-dawnwalker/library_hero.jpg",
+      "category": "Mejor RPG TGA 2026",
+      "platforms": "PC • Consoles",
+      "description": "RPG oscuro de fantasía vampírica en la Europa del siglo XIV, premiado anoche en Los Ángeles.",
+      "steamUrl": "https://store.steampowered.com/app/3751260/"
+    },
+    {
+      "title": "Control Ultimate Edition",
+      "appId": 870780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg",
+      "category": "Acción Paranormal",
+      "platforms": "PC • Consoles",
+      "description": "Ideal para entrar al universo Remedy antes de la secuela Control Resonant.",
+      "steamUrl": "https://store.steampowered.com/app/870780/Control_Ultimate_Edition/"
+    },
+    {
+      "title": "Half-Life 2",
+      "appId": 220,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/220/header.jpg",
+      "category": "Clásico Retro",
+      "platforms": "PC • Steam",
+      "description": "Piedra angular de la narrativa ambiental y físicas en primera persona.",
+      "steamUrl": "https://store.steampowered.com/app/220/HalfLife_2/"
+    },
+    {
+      "title": "Hades",
+      "appId": 1145360,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg",
+      "category": "Roguelite",
+      "platforms": "PC • Switch • Consoles",
+      "description": "98% Extremadamente Positivas; ritmo impecable y personajes inolvidables.",
+      "steamUrl": "https://store.steampowered.com/app/1145360/Hades/"
+    },
+    {
+      "title": "Balatro",
+      "appId": 2379780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
+      "category": "Clásico Moderno",
+      "platforms": "PC • Móvil • Consoles",
+      "description": "96% Extremadamente Positivas; imposible jugar una sola partida de este roguelike de póker.",
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+    }
+  ]
 }

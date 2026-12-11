@@ -27,44 +27,44 @@
   },
   "steamDeals": [
     {
-      "title": "Rainbow Six Siege — Elite",
-      "appId": 359550,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg",
-      "discount": "-50%",
+      "title": "The Cub",
+      "appId": 1941410,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1941410/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$14.99",
+      "newPrice": "$4.49",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/1941410/The_Cub/"
+    },
+    {
+      "title": "Frozenheim",
+      "appId": 1134100,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1134100/header.jpg",
+      "discount": "-70%",
       "oldPrice": "$19.99",
-      "newPrice": "$9.99",
+      "newPrice": "$5.99",
       "ends": "Hasta el 17/12",
-      "steamUrl": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege_X/"
+      "steamUrl": "https://store.steampowered.com/app/1134100/Frozenheim/"
     },
     {
-      "title": "Strange Antiquities",
-      "appId": 2885870,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/header.jpg",
-      "discount": "-40%",
-      "oldPrice": "$17.99",
-      "newPrice": "$10.79",
-      "ends": "Oferta especial",
-      "steamUrl": "https://store.steampowered.com/app/2885870/Strange_Antiquities/"
-    },
-    {
-      "title": "Star Trek: Voyager",
-      "appId": 2643390,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/63543fe69614564854ce601828805250c1778030/header_alt_assets_6.jpg",
-      "discount": "-30%",
-      "oldPrice": "$34.99",
-      "newPrice": "$24.49",
-      "ends": "Hasta el 17/12",
-      "steamUrl": "https://store.steampowered.com/app/2643390/Star_Trek_Voyager_Across_the_Unknown"
-    },
-    {
-      "title": "We Were Here Tomorrow",
-      "appId": 2315050,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2315050/1e74865089e86e73fe7abefec0f5b59c1ce48305/header_alt_assets_3.jpg",
-      "discount": "-20%",
+      "title": "EcoGnomix",
+      "appId": 2473640,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2473640/header.jpg",
+      "discount": "-65%",
       "oldPrice": "$19.99",
-      "newPrice": "$15.99",
+      "newPrice": "$6.99",
       "ends": "Hasta el 17/12",
-      "steamUrl": "https://store.steampowered.com/app/2315050/We_Were_Here_Tomorrow/"
+      "steamUrl": "https://store.steampowered.com/app/2473640/EcoGnomix/"
+    },
+    {
+      "title": "Bang-On Balls: Chronicles",
+      "appId": 1227650,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1227650/header.jpg",
+      "discount": "-65%",
+      "oldPrice": "$24.99",
+      "newPrice": "$8.74",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/1227650/BangOn_Balls_Chronicles/"
     },
     {
       "title": "Dirt Town",
@@ -142,71 +142,6 @@
         "El regreso a las raíces del género RTS le funcionó de maravilla a Warhammer 40,000: Dawn of War IV, que ocupa el puesto #1 en el ranking semanal de ingresos de Steam.",
         "Con más de 70 misiones de campaña, cuatro facciones jugables —incluyendo el estreno del Adeptus Mechanicus— y la vuelta del clásico modo Last Stand, el título de KING Art ya supera las 14.000 reseñas."
       ]
-    }
-  ],
-  "recommended": [
-    {
-      "badge": "Juego del Momento",
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "appId": 2272360,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1624417/757efa668cb13fc541bd8d2f031f1a86320e7007/capsule_616x353.jpg",
-      "genre": "Estrategia RTS",
-      "reason": "#1 semanal en Steam tras su estreno: 70+ misiones, cuatro facciones y el regreso de Last Stand.",
-      "steamUrl": "https://store.steampowered.com/app/2272360/"
-    },
-    {
-      "badge": "Indie Recién Salido",
-      "title": "Drunken Goddess Reflux",
-      "appId": 4150720,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg",
-      "genre": "Indie / Arcade",
-      "reason": "Salió el 8/12 y ya superó las 500.000 copias con reseñas Extremadamente Positivas.",
-      "steamUrl": "https://store.steampowered.com/app/4150720/"
-    },
-    {
-      "badge": "Simulación Física",
-      "title": "Dirt Town",
-      "appId": 5275590,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
-      "genre": "Simulación Co-op",
-      "reason": "96% Extremadamente Positivas: excavá, armá circuitos off-road con amigos y aprovechá el -20%.",
-      "steamUrl": "https://store.steampowered.com/app/5275590/"
-    },
-    {
-      "badge": "Co-op Caótico",
-      "title": "Dumpster Gang",
-      "appId": 2870790,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
-      "genre": "Acción Co-op",
-      "reason": "Recién lanzado con 95% de reseñas positivas y descuento del -15% en Steam.",
-      "steamUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
-    },
-    {
-      "badge": "ARPG",
-      "title": "Path of Exile 2",
-      "appId": 2694490,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
-      "genre": "Action RPG",
-      "reason": "Mañana 11 de diciembre llega su versión 1.0 definitiva; ideal para preparar personaje.",
-      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
-    },
-    {
-      "badge": "Gestión / Roguelite",
-      "title": "Cult of the Lamb",
-      "appId": 1313140,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg",
-      "genre": "Roguelite",
-      "reason": "96% Extremadamente Positivas; mezcla adictiva de mazmorras y gestión de secta.",
-      "steamUrl": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/"
-    },
-    {
-      "badge": "Clásico Moderno",
-      "title": "Balatro",
-      "appId": 2379780,
-      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
-      "genre": "Deckbuilder",
-      "reason": "96% Extremadamente Positivas; imposible jugar una sola partida de este roguelike de póker.",
-      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
     }
   ],
   "crossword": {
@@ -422,5 +357,70 @@
       "witcher 3",
       "the witcher 3 wild hunt"
     ]
-  }
+  },
+  "games": [
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "appId": 2272360,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1624417/757efa668cb13fc541bd8d2f031f1a86320e7007/capsule_616x353.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • Estrategia RTS",
+      "description": "#1 semanal en Steam tras su estreno: 70+ misiones, cuatro facciones y el regreso de Last Stand.",
+      "steamUrl": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "title": "Drunken Goddess Reflux",
+      "appId": 4150720,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Indie Arcade",
+      "description": "Salió el 8/12 y ya superó las 500.000 copias con reseñas Extremadamente Positivas.",
+      "steamUrl": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "title": "Tools Up!",
+      "appId": 1004490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1004490/header.jpg",
+      "category": "Co-op de Sofá",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Renová departamentos contra reloj con amigos en uno de los party games más caóticos.",
+      "steamUrl": "https://store.steampowered.com/app/1004490/Tools_Up/"
+    },
+    {
+      "title": "Death Road to Canada",
+      "appId": 252610,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/252610/header.jpg",
+      "category": "Roguelike Retro",
+      "platforms": "PC • Consoles",
+      "description": "Volvió a Extremadamente Positivas en Steam tras 9 años: viaje por ruta lleno de humor y zombis.",
+      "steamUrl": "https://store.steampowered.com/app/252610/Death_Road_to_Canada/"
+    },
+    {
+      "title": "Stardew Valley",
+      "appId": 413150,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
+      "category": "Clásico Moderno",
+      "platforms": "PC • Móvil • Consoles",
+      "description": "Rumbo al millón de reseñas Extremadamente Positivas en su 10.º aniversario.",
+      "steamUrl": "https://store.steampowered.com/app/413150/Stardew_Valley/"
+    },
+    {
+      "title": "Dishonored 2",
+      "appId": 403640,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/403640/header.jpg",
+      "category": "Sigilo Inmersivo",
+      "platforms": "PC • Consoles",
+      "description": "Diseño de niveles magistral de Arkane con la Mansión Mecánica como obra cumbre.",
+      "steamUrl": "https://store.steampowered.com/app/403640/Dishonored_2/"
+    },
+    {
+      "title": "DOOM (2016)",
+      "appId": 379720,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/379720/header.jpg",
+      "category": "Acción Clásica",
+      "platforms": "PC • Consoles",
+      "description": "El reinicio que devolvió la velocidad pura y el metal industrial a los shooters modernos.",
+      "steamUrl": "https://store.steampowered.com/app/379720/DOOM/"
+    }
+  ]
 }

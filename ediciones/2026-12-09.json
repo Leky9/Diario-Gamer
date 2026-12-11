@@ -146,67 +146,67 @@
   ],
   "games": [
     {
-      "category": "Juego del Momento",
-      "title": "Path of Exile 2",
-      "appId": 2694490,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
-      "platforms": "PC • PS5 • Xbox Series",
-      "description": "Este viernes 11 de diciembre sale su versión 1.0 con campaña de seis actos, más de 600 monstruos y 100 jefes.",
-      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
-    },
-    {
-      "category": "Indie Recién Salido • 95% Positivas",
-      "title": "Dumpster Gang",
-      "appId": 2870790,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
-      "platforms": "PC (Steam)",
-      "description": "Recién salido el 3 de diciembre con reseñas Extremadamente Positivas: sandbox cooperativo de 1 a 4 mapaches ladrones.",
-      "steamUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
-    },
-    {
-      "category": "Recomendado #1 • Indie 96%",
-      "title": "Cult of the Lamb",
-      "appId": 1313140,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg",
-      "platforms": "PC • Consolas",
-      "description": "96% de reseñas Extremadamente Positivas: fundá tu propia secta, gestioná seguidores adorables y explorá mazmorras.",
-      "steamUrl": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/"
-    },
-    {
-      "category": "Recomendado #2 • Aventura Cozy",
-      "title": "Hela: of Mice & Magic",
-      "appId": 3161310,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
-      "platforms": "PC • PS5 • Xbox Series • Switch 2",
-      "description": "Estrenado el 1 de diciembre: aventura cooperativa de puzles y exploración en bosques nórdicos.",
-      "steamUrl": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/"
-    },
-    {
-      "category": "Recomendado #3 • Clásico / Retro",
-      "title": "Thief: The Dark Project Remastered",
-      "appId": 4200960,
-      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg",
-      "platforms": "PC • PS4/PS5 • Xbox • Switch 1/2",
-      "description": "El padre del sigilo de 1998 remasterizado con motor KEX y todas las misiones extra de Thief Gold.",
-      "steamUrl": "https://store.steampowered.com/app/4200960/"
-    },
-    {
-      "category": "Recomendado #4 • Roguelike 96%",
       "title": "Hades II",
       "appId": 1145350,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg",
-      "platforms": "PC (Steam)",
-      "description": "Supergiant Games supera al original con combates de brujería, dioses olímpicos y una rejugabilidad infinita.",
+      "category": "Juego del Momento",
+      "platforms": "PC • Steam Deck",
+      "description": "96% Extremadamente Positivas. Secuela magistral del roguelite mitológico de Supergiant Games.",
       "steamUrl": "https://store.steampowered.com/app/1145350/Hades_II/"
     },
     {
-      "category": "Recomendado #5 • Póker Adictivo",
-      "title": "Balatro",
-      "appId": 2379780,
-      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
-      "platforms": "PC • Consolas • Móviles",
-      "description": "El roguelike de póker con 150 comodines que rompe todas las reglas y convierte cada partida en un vicio.",
-      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+      "title": "Hela: of Mice & Magic",
+      "appId": 3161310,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Consoles",
+      "description": "Recién salido este mes: aventura de exploración mágica con un ratoncito encantador.",
+      "steamUrl": "https://store.steampowered.com/app/3161310/"
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
+      "appId": 4200960,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg",
+      "category": "Clásico Remasterizado",
+      "platforms": "PC • Steam",
+      "description": "El padre del sigilo en primera persona regresa renovado respetando su atmósfera original.",
+      "steamUrl": "https://store.steampowered.com/app/4200960/"
+    },
+    {
+      "title": "Cult of the Lamb",
+      "appId": 1313140,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg",
+      "category": "Roguelite / Gestión",
+      "platforms": "PC • Switch • Consoles",
+      "description": "96% Extremadamente Positivas; mezcla adictiva de mazmorras y gestión de secta.",
+      "steamUrl": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/"
+    },
+    {
+      "title": "Hollow Knight",
+      "appId": 367520,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg",
+      "category": "Metroidvania",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Obra maestra de exploración subterránea con arte dibujado a mano y combates memorables.",
+      "steamUrl": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    },
+    {
+      "title": "Celeste",
+      "appId": 504230,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg",
+      "category": "Plataformas",
+      "platforms": "PC • Consoles",
+      "description": "Precisión milimétrica, historia emotiva y una banda sonora inolvidable de Lena Raine.",
+      "steamUrl": "https://store.steampowered.com/app/504230/Celeste/"
+    },
+    {
+      "title": "Portal 2",
+      "appId": 620,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg",
+      "category": "Clásico Retro",
+      "platforms": "PC • Steam",
+      "description": "Uno de los mejores juegos de puzzles y humor escritos en la historia del PC.",
+      "steamUrl": "https://store.steampowered.com/app/620/Portal_2/"
     }
   ],
   "crossword": {
