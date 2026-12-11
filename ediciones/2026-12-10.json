@@ -91,7 +91,8 @@
         "Llegó el gran día para la industria: hoy jueves 10 de diciembre se celebra la 13.ª edición de The Game Awards desde Los Ángeles, con transmisión en vivo por YouTube, Twitch y, por primera vez, Disney+.",
         "Grand Theft Auto VI llega como el gran favorito de la noche con nueve nominaciones en total, incluyendo Juego del Año, donde compite frente a Resident Evil: Requiem, Control Resonant, 007 First Light, Phantom Blade Zero y The Legend of Zelda: Ocarina of Time.",
         "En materia de anuncios ya están confirmadas primicias mundiales de The Witcher 4, EXODUS, Resident Evil Veronica, Tomb Raider: Legacy of Atlantis, Vindictus: Defying Fate y Marvel Rivals, además de conciertos en vivo de la banda sonora de GTA VI y un homenaje por los 30 años de Persona."
-      ]
+      ],
+      "imageUrl": "./assets/tga-stage.webp"
     },
     {
       "id": "epic-misterioso-2026",
@@ -105,7 +106,8 @@
       "body": [
         "Últimas horas para sumar Strange Antiquities gratis a tu biblioteca de Epic Games Store: la promoción cierra hoy jueves 10 de diciembre a las 13:00 (hora argentina).",
         "Inmediatamente después se habilitará el primer Juego Misterioso de la temporada navideña 2026. Según pistas detectadas en el código de la tienda por la comunidad, el candidato más fuerte sería un RPG ganador del GOTY de gran calibre, con The Witcher 3 encabezando las apuestas."
-      ]
+      ],
+      "imageUrl": "./assets/gaming-setup.webp"
     },
     {
       "id": "drunken-goddess-reflux",
@@ -117,7 +119,8 @@
       "body": [
         "El lanzamiento indie del momento es Drunken Goddess Reflux (Alliance Arts / WHO YOU), que en apenas un día desde su salida el 8 de diciembre trepó al primer lugar de recaudación global en Steam.",
         "Con más de 500.000 copias vendidas, un pico de 109.939 jugadores simultáneos y más de 8.000 reseñas con calificación Extremadamente Positiva, el juego dirigido por Fuyuki Hayashi se convirtió en la sorpresa viral de cierre de año."
-      ]
+      ],
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg"
     },
     {
       "id": "ggst-nexus-2026",
@@ -129,7 +132,8 @@
       "body": [
         "Arc System Works lanza hoy jueves 10 de diciembre el nuevo tipo de control NEXUS para Guilty Gear -Strive-, pensado para que quienes recién arrancan puedan ejecutar secuencias ofensivas y defensivas veloces con pulsaciones repetidas.",
         "Quienes prefieran la experiencia tradicional pueden seguir usando el modo CLASSIC sin cambios, manteniendo intacto el techo competitivo del juego."
-      ]
+      ],
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1384160/header.jpg"
     },
     {
       "id": "dawn-of-war-iv-ventas",
@@ -141,7 +145,8 @@
       "body": [
         "El regreso a las raíces del género RTS le funcionó de maravilla a Warhammer 40,000: Dawn of War IV, que ocupa el puesto #1 en el ranking semanal de ingresos de Steam.",
         "Con más de 70 misiones de campaña, cuatro facciones jugables —incluyendo el estreno del Adeptus Mechanicus— y la vuelta del clásico modo Last Stand, el título de KING Art ya supera las 14.000 reseñas."
-      ]
+      ],
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1624417/757efa668cb13fc541bd8d2f031f1a86320e7007/capsule_616x353.jpg"
     }
   ],
   "crossword": {
