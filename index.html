@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Diario Gamer — Noticias, Ofertas y Comunidad</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .ad-slot-dark {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(255,255,255,0.02),
+        rgba(255,255,255,0.02) 10px,
+        rgba(255,255,255,0.05) 10px,
+        rgba(255,255,255,0.05) 20px
+      );
+    }
+    html:not(.dark) .ad-slot-dark {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        #F0F2F5,
+        #F0F2F5 10px,
+        #E6E9EE 10px,
+        #E6E9EE 20px
+      );
+    }
+    .cw-cell input {
+      caret-color: #1BD96A;
+      text-transform: uppercase;
+    }
+    .ws-cell {
+      user-select: none;
+      -webkit-user-select: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#F4F5F7] text-[#16181C] transition-colors duration-200 dark:bg-[#16181C] dark:text-[#ECF0F1] antialiased">
+
+  <!-- 3-Column Wireframe Shell: Left Ad | Center Content | Right Ad -->
+  <div class="mx-auto flex max-w-[1440px] items-start gap-4 px-3 py-4">
+
+    <!-- LEFT VERTICAL AD (Skyscraper 160x600) -->
+    <aside class="hidden xl:flex xl:w-40 shrink-0 sticky top-4">
+      <div class="ad-slot-dark flex h-[620px] w-full flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300 p-3 text-center text-xs text-slate-500 dark:border-[#343840] dark:text-slate-400">
+        <span class="font-extrabold uppercase tracking-widest [writing-mode:vertical-rl] rotate-180">ANUNCIO • 160×600</span>
+        <span class="mt-4 text-[10px]">AdSense Lateral</span>
+      </div>
+    </aside>
+
+    <!-- CENTER MAIN AREA -->
+    <div class="min-w-0 flex-1">
+
+      <!-- ENCABEZADO / BOTONERA -->
+      <header class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" id="btn-home-logo" class="flex items-center gap-2.5 focus:outline-none">
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-[#1BD96A] text-sm font-black text-[#111315] shadow-sm">DG</span>
+              <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">El Diario <span class="text-[#1BD96A]">Gamer</span></span>
+            </button>
+
+            <nav class="flex flex-wrap items-center gap-1" id="nav-tabs">
+              <button type="button" data-tab="all" class="nav-tab rounded-lg bg-[#1BD96A]/15 px-2.5 py-1.5 text-xs font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Portada</button>
+              <button type="button" data-tab="news" class="nav-tab rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Noticias</button>
+              <button type="button" data-tab="deals" class="nav-tab rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Ofertas</button>
+              <button type="button" data-tab="games" class="nav-tab rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Recomendados</button>
+              <button type="button" data-tab="puzzles" class="nav-tab rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[#26292F]">Pasatiempos</button>
+            </nav>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center gap-1">
+              <button type="button" id="btn-prev-edition" title="Edición anterior" class="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 disabled:opacity-40 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">←</button>
+              <select id="edition-selector" aria-label="Archivo de ediciones" class="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-xs font-semibold text-slate-800 focus:outline-none dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-100"></select>
+              <button type="button" id="btn-next-edition" title="Edición siguiente" class="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 disabled:opacity-40 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">→</button>
+            </div>
+
+            <button type="button" id="btn-theme-toggle" title="Cambiar modo Día / Noche" class="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+              <span id="theme-icon">☀️</span>
+              <span id="theme-label">Día</span>
+            </button>
+
+            <button type="button" id="btn-write-article" class="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+              + Escribir Nota
+            </button>
+
+            <button type="button" id="btn-open-json" class="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+              + Edición JSON
+            </button>
+
+            <button type="button" id="btn-member-cta" class="rounded-lg bg-[#1BD96A] px-3 py-1.5 text-xs font-bold text-[#111315] transition hover:bg-[#17B859]">
+              Hacete Soci@
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-3 dark:border-[#2C2F36]">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <span id="edition-label" class="rounded-md bg-[#1BD96A]/15 px-2 py-0.5 font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Edición N.º 1</span>
+            <span>•</span>
+            <span id="date-label">Miércoles 9 de diciembre de 2026</span>
+          </div>
+          <div id="trending-bar" class="flex flex-wrap items-center gap-1.5"></div>
+        </div>
+      </header>
+
+      <!-- Mobile/Tablet Ad Banner (shown only when sidebars are hidden) -->
+      <div class="mt-4 xl:hidden">
+        <div class="ad-slot-dark flex h-12 w-full items-center justify-between rounded-xl border border-dashed border-slate-300 px-4 text-xs text-slate-500 dark:border-[#343840] dark:text-slate-400">
+          <span class="font-semibold uppercase tracking-wider">Espacio Publicitario (728×90)</span>
+          <span class="hidden sm:inline">AdSense</span>
+        </div>
+      </div>
+
+      <!-- ARTICLE READER VIEW (opens inside the page) -->
+      <section id="sec-article-reader" class="mt-6 hidden">
+        <button type="button" id="btn-back-frontpage" class="mb-4 inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+          ← Volver a la portada
+        </button>
+        <article class="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227] sm:p-8">
+          <span id="reader-tag" class="inline-block rounded-md bg-[#1BD96A]/15 px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]"></span>
+          <h1 id="reader-title" class="mt-3 text-2xl font-extrabold leading-tight text-slate-900 dark:text-white sm:text-4xl"></h1>
+          <p id="reader-lead" class="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg"></p>
+          <div class="mt-4 flex flex-wrap items-center gap-3 border-y border-slate-200 py-2.5 text-xs text-slate-500 dark:border-[#2C2F36] dark:text-slate-400">
+            <span id="reader-author" class="font-semibold text-slate-800 dark:text-slate-200"></span>
+            <span>•</span>
+            <span id="reader-date"></span>
+            <span>•</span>
+            <span id="reader-readtime"></span>
+          </div>
+          <div id="reader-image-wrap" class="mt-6 overflow-hidden rounded-xl bg-slate-100 dark:bg-[#16181C]">
+            <img id="reader-image" src="" alt="" class="h-auto w-full object-cover" />
+          </div>
+          <div id="reader-body" class="mt-6 space-y-4 text-base leading-relaxed text-slate-700 dark:text-slate-200"></div>
+        </article>
+      </section>
+
+      <!-- MAIN 2-COLUMN BODY (exact Paint wireframe: Left = Noticias Principales + Más Noticias | Right = Banger + Ofertas Steam + Gratis Epic) -->
+      <div id="frontpage-grid" class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+
+        <!-- LEFT COLUMN: NOTICIAS PRINCIPALES + MAS NOTICIAS -->
+        <div id="sec-news" class="flex flex-col gap-6 lg:col-span-8">
+          <!-- NOTICIAS PRINCIPALES -->
+          <div>
+            <div class="mb-3 flex items-center justify-between">
+              <h2 class="text-lg font-extrabold uppercase tracking-wider text-slate-900 dark:text-white">Noticias Principales</h2>
+              <span class="rounded-md bg-[#1BD96A]/15 px-2 py-0.5 text-[11px] font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Notas Propias</span>
+            </div>
+            <div id="lead-story-slot"></div>
+          </div>
+
+          <!-- MAS NOTICIAS -->
+          <div>
+            <div class="mb-3 flex items-center justify-between">
+              <h2 class="text-lg font-extrabold uppercase tracking-wider text-slate-900 dark:text-white">Más Noticias</h2>
+            </div>
+            <div id="secondary-stories-slot" class="grid grid-cols-1 gap-4 sm:grid-cols-2"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDEBAR: BANGER DEL DIA -> OFERTAS DE STEAM -> GRATIS EN EPIC -->
+        <aside id="sec-deals" class="flex flex-col gap-5 lg:col-span-4">
+          <!-- 1. Banger del día -->
+          <div id="ost-slot"></div>
+
+          <!-- 2. Ofertas de Steam -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]">
+            <div class="mb-3 flex items-center justify-between border-b border-slate-200 pb-2 dark:border-[#2C2F36]">
+              <h2 class="text-sm font-extrabold uppercase tracking-wider text-slate-900 dark:text-white">Ofertas de Steam</h2>
+              <span class="rounded bg-[#1BD96A]/15 px-2 py-0.5 text-[10px] font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Top 5</span>
+            </div>
+            <div id="steam-deals-container" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- 3. Gratis en Epic -->
+          <div id="epic-free-slot"></div>
+        </aside>
+
+      </div>
+
+      <!-- SECTION: RECOMENDACIONES DIARIAS (7 juegos) -->
+      <section id="sec-games" class="mt-10">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-2xl">Recomendaciones del Día (7 Joyas para Jugar)</h2>
+          <span class="rounded-md bg-[#1BD96A]/15 px-2.5 py-1 text-xs font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Curaduría Diaria</span>
+        </div>
+        <div id="games-container" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- SECTION: SUPLEMENTO DE PASATIEMPOS -->
+      <section id="sec-puzzles" class="mt-10">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-2xl">Suplemento de Pasatiempos</h2>
+          <span class="rounded-md bg-[#1BD96A]/15 px-2.5 py-1 text-xs font-bold text-[#0E9F4D] dark:text-[#1BD96A]">Interactivo</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <!-- Crossword -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-[#2C2F36]">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-[#0E9F4D] dark:text-[#1BD96A]">Pasatiempo 01</span>
+                <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Crucigrama Gamer</h3>
+              </div>
+              <div class="flex gap-2">
+                <button type="button" id="btn-cw-check" class="rounded-lg bg-[#1BD96A] px-3 py-1.5 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Verificar</button>
+                <button type="button" id="btn-cw-solve" class="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">Solución</button>
+                <button type="button" id="btn-cw-clear" class="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-600 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-300 dark:hover:bg-[#30343C]">Limpiar</button>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-center gap-5 sm:flex-row sm:items-start">
+              <div id="cw-grid" class="grid shrink-0 gap-0 overflow-hidden rounded-lg border-2 border-slate-300 bg-slate-900 dark:border-[#343840]"></div>
+              <div class="w-full text-sm">
+                <div class="mb-3">
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Horizontales</h4>
+                  <ul id="cw-clues-h" class="mt-1 space-y-1 text-slate-600 dark:text-slate-300"></ul>
+                </div>
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Verticales</h4>
+                  <ul id="cw-clues-v" class="mt-1 space-y-1 text-slate-600 dark:text-slate-300"></ul>
+                </div>
+                <p id="cw-status" class="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Word Search -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-[#2C2F36]">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-[#0E9F4D] dark:text-[#1BD96A]">Pasatiempo 02</span>
+                <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Sopa de Letras Gamer</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span id="ws-progress" class="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-800 dark:bg-[#26292F] dark:text-slate-200">0 / 5</span>
+                <button type="button" id="btn-ws-reset" class="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-600 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-300 dark:hover:bg-[#30343C]">Reiniciar</button>
+              </div>
+            </div>
+
+            <p class="mb-3 text-xs text-slate-500 dark:text-slate-400">Hacé clic en la primera letra y luego en la última letra de cada palabra (horizontal o vertical).</p>
+
+            <div class="flex flex-col items-center gap-5 sm:flex-row sm:items-start">
+              <div id="ws-grid" class="grid shrink-0 overflow-hidden rounded-lg border border-slate-300 bg-white dark:border-[#343840] dark:bg-[#16181C]"></div>
+              <div class="w-full">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Palabras a encontrar</h4>
+                <ul id="ws-words" class="mt-2 flex flex-wrap gap-2 sm:flex-col"></ul>
+                <p id="ws-status" class="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Riddle -->
+        <div class="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+            <div class="max-w-2xl">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-[#0E9F4D] dark:text-[#1BD96A]">Pasatiempo 03 • Adiviná el Juego</span>
+              <h3 class="mt-1 text-lg font-extrabold text-slate-900 dark:text-white">¿De qué clásico estamos hablando?</h3>
+              <ol id="riddle-clues" class="mt-2 list-decimal space-y-1 pl-5 text-sm text-slate-600 dark:text-slate-300"></ol>
+            </div>
+            <div class="flex w-full flex-col gap-2 md:w-72">
+              <input id="riddle-input" type="text" placeholder="Escribí el nombre del juego..." class="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-900 focus:border-[#1BD96A] focus:outline-none dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+              <div class="flex gap-2">
+                <button type="button" id="btn-riddle-check" class="flex-1 rounded-lg bg-[#1BD96A] px-3 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Comprobar</button>
+                <button type="button" id="btn-riddle-reveal" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">Ver</button>
+              </div>
+              <p id="riddle-status" class="text-xs font-semibold text-slate-500 dark:text-slate-400"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Share Strip -->
+      <section class="mt-8 flex flex-col items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227] sm:flex-row">
+        <p class="text-xs text-slate-600 dark:text-slate-300">¿Querés compartir esta edición en tu comunidad? Copiá el resumen listo para Discord o WhatsApp.</p>
+        <button type="button" id="btn-copy-share" class="shrink-0 rounded-lg bg-[#1BD96A] px-4 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">
+          Copiar resumen para Discord
+        </button>
+      </section>
+
+      <!-- Footer -->
+      <footer class="mt-8 border-t border-slate-200 pt-5 text-xs text-slate-500 dark:border-[#2C2F36] dark:text-slate-400">
+        <div class="flex flex-col items-center justify-between gap-3 sm:flex-row">
+          <p><strong class="text-slate-900 dark:text-white">El Diario Gamer</strong> — Ofertas, noticias propias, OST y pasatiempos.</p>
+          <p>Carátulas desde Steam CDN • Modo Día y Noche</p>
+        </div>
+      </footer>
+
+    </div>
+
+    <!-- RIGHT VERTICAL AD (Skyscraper 160x600) -->
+    <aside class="hidden xl:flex xl:w-40 shrink-0 sticky top-4">
+      <div class="ad-slot-dark flex h-[620px] w-full flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300 p-3 text-center text-xs text-slate-500 dark:border-[#343840] dark:text-slate-400">
+        <span class="font-extrabold uppercase tracking-widest [writing-mode:vertical-rl] rotate-180">ANUNCIO • 160×600</span>
+        <span class="mt-4 text-[10px]">AdSense Lateral</span>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Modal: Escribir Nota Propia -->
+  <div id="article-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-[#343840] dark:bg-[#202227]">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 dark:border-[#2C2F36]">
+        <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Publicar Nota Propia en la Edición</h3>
+        <button type="button" id="btn-close-article-modal" class="rounded-lg px-2 py-1 text-sm font-bold text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-[#26292F]">✕</button>
+      </div>
+      <div class="mt-3 space-y-3 text-xs">
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div>
+            <label class="font-semibold text-slate-700 dark:text-slate-300">Volanta / Sección</label>
+            <input id="art-tag" type="text" placeholder="Ej: Opinión • Análisis • Crónica" class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+          </div>
+          <div>
+            <label class="font-semibold text-slate-700 dark:text-slate-300">Autor / Firma</label>
+            <input id="art-author" type="text" placeholder="Ej: Redacción El Diario Gamer" class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+          </div>
+        </div>
+        <div>
+          <label class="font-semibold text-slate-700 dark:text-slate-300">Título Principal</label>
+          <input id="art-title" type="text" placeholder="Escribí un titular con gancho..." class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm font-bold dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+        </div>
+        <div>
+          <label class="font-semibold text-slate-700 dark:text-slate-300">Bajada / Resumen</label>
+          <input id="art-summary" type="text" placeholder="Una o dos líneas de síntesis para la portada..." class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+        </div>
+        <div>
+          <label class="font-semibold text-slate-700 dark:text-slate-300">Cuerpo completo de la nota (separá párrafos con Enter)</label>
+          <textarea id="art-body" rows="6" placeholder="Escribí acá toda la nota original..." class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 p-3 text-sm dark:border-[#343840] dark:bg-[#16181C] dark:text-white"></textarea>
+        </div>
+        <div>
+          <label class="font-semibold text-slate-700 dark:text-slate-300">URL de imagen (opcional)</label>
+          <input id="art-img" type="text" placeholder="https://..." class="mt-1 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm dark:border-[#343840] dark:bg-[#16181C] dark:text-white" />
+        </div>
+        <p id="art-error" class="hidden font-semibold text-rose-500"></p>
+      </div>
+      <div class="mt-4 flex justify-end gap-2">
+        <button type="button" id="btn-cancel-article" class="rounded-lg border border-slate-300 px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:text-slate-300 dark:hover:bg-[#26292F]">Cancelar</button>
+        <button type="button" id="btn-save-article" class="rounded-lg bg-[#1BD96A] px-4 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Publicar en Portada</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Hacete Soci@ -->
+  <div id="member-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-[#343840] dark:bg-[#202227]">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 dark:border-[#2C2F36]">
+        <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Apoyá a El Diario Gamer</h3>
+        <button type="button" id="btn-close-member" class="rounded-lg px-2 py-1 text-sm font-bold text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-[#26292F]">✕</button>
+      </div>
+      <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
+        El Diario Gamer es un proyecto independiente y gratuito para la comunidad. Podés conectarlo con tu Cafecito, Ko-fi o membresía de Discord para ayudar a costear el dominio y el servidor sin cerrar las notas detrás de un muro de pago.
+      </p>
+      <div class="mt-4 flex justify-end">
+        <button type="button" id="btn-ok-member" class="rounded-lg bg-[#1BD96A] px-4 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Cargar JSON -->
+  <div id="json-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-[#343840] dark:bg-[#202227]">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 dark:border-[#2C2F36]">
+        <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Cargar Nueva Edición (JSON)</h3>
+        <button type="button" id="btn-close-json" class="rounded-lg px-2 py-1 text-sm font-bold text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-[#26292F]">✕</button>
+      </div>
+      <p class="mt-2 text-xs text-slate-600 dark:text-slate-300">
+        Pegá el JSON de una nueva edición diaria para <strong>sumarla al archivo histórico</strong> (conservando las anteriores en el mismo link) o cargá un archivo <code>.json</code>.
+      </p>
+      <div class="mt-3 flex flex-wrap items-center gap-2">
+        <label class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+          Elegir archivo .json
+          <input type="file" id="json-file-input" accept=".json,application/json" class="hidden" />
+        </label>
+        <button type="button" id="btn-download-template" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+          Descargar edición actual (.json)
+        </button>
+        <button type="button" id="btn-download-archive" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:bg-[#30343C]">
+          Descargar archivo completo
+        </button>
+      </div>
+      <textarea id="json-textarea" rows="10" class="mt-3 w-full rounded-lg border border-slate-300 bg-slate-50 p-3 font-mono text-xs text-slate-900 focus:border-[#1BD96A] focus:outline-none dark:border-[#343840] dark:bg-[#16181C] dark:text-slate-100"></textarea>
+      <p id="json-error" class="mt-2 hidden text-xs font-semibold text-rose-500"></p>
+      <div class="mt-4 flex justify-end gap-2">
+        <button type="button" id="btn-cancel-json" class="rounded-lg border border-slate-300 px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-[#343840] dark:text-slate-300 dark:hover:bg-[#26292F]">Cancelar</button>
+        <button type="button" id="btn-apply-json" class="rounded-lg bg-[#1BD96A] px-4 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Publicar Edición</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-4 right-4 z-50 hidden rounded-lg bg-[#1BD96A] px-4 py-2.5 text-xs font-bold text-[#111315] shadow-lg"></div>
+
+  <script>
+    const FALLBACK_EDITION = {
+  "id": "2026-12-11",
+  "editionNumber": "Edición N.º 3",
+  "dateLabel": "Viernes 11 de diciembre de 2026",
+  "trending": [
+    "TGA 2026 Ganadores",
+    "Skull and Bones Gratis",
+    "Path of Exile 2 v1.0",
+    "Cyberpunk -70%",
+    "Banger OST"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "appId": 2853730,
+    "coverUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-first-mystery-game-of-2026.jpg",
+    "until": "Primer Juego Misterioso • Gratis hasta el 17/12",
+    "description": "RPG naval en mundo abierto ambientado en el Océano Índico. Incluye el Legendary Kingpin Boost con tres barcos equipados y recursos de endgame.",
+    "claimUrl": "https://store.epicgames.com/free-games"
+  },
+  "ost": {
+    "track": "Life Will Change",
+    "game": "Persona 5",
+    "composer": "Shoji Meguro",
+    "vibe": "Acid Jazz / Funk",
+    "note": "El himno de los Ladrones Fantasma: imposible escucharlo sin querer salir a dar un golpe maestro.",
+    "listenUrl": "https://www.youtube.com/watch?v=f1wxY_WgblI"
+  },
+  "steamDeals": [
+    {
+      "title": "Dying Light 2: Reloaded",
+      "appId": 534380,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$59.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/"
+    },
+    {
+      "title": "Warhammer 40,000: Darktide",
+      "appId": 1361210,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$39.99",
+      "newPrice": "$9.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/"
+    },
+    {
+      "title": "Warhammer 40K: Rogue Trader",
+      "appId": 2186680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$49.99",
+      "newPrice": "$12.49",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/"
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "appId": 1091500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$59.99",
+      "newPrice": "$17.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "appId": 3764200,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+      "discount": "-43%",
+      "oldPrice": "$69.99",
+      "newPrice": "$39.89",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/3764200/"
+    }
+  ],
+  "news": [
+    {
+      "id": "tga-2026-ganadores",
+      "tag": "The Game Awards 2026 • Ganadores",
+      "title": "GTA VI arrasa en The Game Awards 2026 y se queda con el Juego del Año",
+      "summary": "El gigante de Rockstar ganó Juego del Año, Dirección, Narrativa, Diseño Sonoro y Mejor Actuación para Manni L. Perez (Lucía), mientras Zelda: Ocarina of Time y Mina the Hollower también festejaron.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min",
+      "image": "./assets/tga-stage.jpg",
+      "imageCaption": "Grand Theft Auto VI se consagró como el gran ganador de la noche en Los Ángeles.",
+      "body": [
+        "La 13.ª edición de The Game Awards en el Peacock Theater de Los Ángeles tuvo un claro protagonista: Grand Theft Auto VI se consagró como Juego del Año y sumó además las estatuillas a Mejor Dirección, Mejor Narrativa, Mejor Diseño Sonoro y Mejor Actuación para Manni L. Perez en el papel de Lucía.",
+        "En el resto de las ternas principales, The Legend of Zelda: Ocarina of Time se llevó Mejor Dirección de Arte, The Blood of Dawnwalker ganó Mejor RPG y Big Walk se quedó con Mejor Multijugador.",
+        "En la escena independiente, Mina the Hollower ganó Mejor Juego Indie y Orbitals se llevó el premio a Mejor Debut Indie."
+      ]
+    },
+    {
+      "id": "tga-2026-anuncios",
+      "tag": "The Game Awards 2026 • Anuncios",
+      "title": "Ace Attorney: Next Chapter y Star Wars KOTOR Remake sacuden la gala de anuncios",
+      "summary": "Shu Takumi confirmó el regreso de Phoenix Wright para cerrar el evento, junto con nuevo gameplay del remake de KOTOR, fecha para Humankind II y beta abierta de Monster Hunter Wilds: Ascendance.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min",
+      "image": "./assets/gaming-setup.jpg",
+      "imageCaption": "Una noche cargada de anuncios mundiales y regresos esperados.",
+      "body": [
+        "El cierre de The Game Awards 2026 dejó una de las mayores sorpresas de la noche: Shu Takumi presentó un teaser oficial de Ace Attorney: Next Chapter, confirmando que una nueva entrega principal con Phoenix Wright está en marcha.",
+        "También se mostró un nuevo adelanto con gameplay de Star Wars: Knights of the Old Republic Remake al ritmo del icónico tema de la Fuerza, mientras que Humankind II fijó su fecha de estreno para el 16 de marzo y Monster Hunter Wilds: Ascendance habilitó su beta abierta hasta el 14 de diciembre.",
+        "La transmisión sumó además novedades de The Witcher 4, The Fall of Sil Myrrha (de los creadores de Chants of Sennaar) y Besiege Together."
+      ]
+    },
+    {
+      "id": "poe2-v1-lanzamiento",
+      "tag": "ARPG • Estreno Hoy",
+      "title": "Path of Exile 2 lanza hoy su versión 1.0 y pasa a ser gratis para jugar",
+      "summary": "A las 16:00 (ARG) arranca la versión completa free-to-play en PC, Steam, Mac, Epic, PS5 y Xbox Series con los Actos 5 y 6, las clases Duelist y Shadow y la liga Conquerors of Wraeclast.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Grinding Gear Games da el salto definitivo hoy viernes 11 de diciembre a las 16:00 (hora argentina): Path of Exile 2 deja el Acceso Anticipado y se convierte en free-to-play en todas las plataformas.",
+        "La actualización 1.0 suma los Actos 5 y 6 con 24 zonas y 18 jefes nuevos, las clases Duelist y Shadow (con dos Ascendencias cada una), espadas y dagas, 25 logros en Steam y la nueva liga de desafío Conquerors of Wraeclast."
+      ]
+    },
+    {
+      "id": "epic-skull-and-bones",
+      "tag": "PC • Regalos Navideños",
+      "title": "Skull and Bones Deluxe Edition es el primer Juego Misterioso de Epic Games",
+      "summary": "A pesar de los rumores previos sobre The Witcher 3, Epic desbloqueó gratis el RPG naval de Ubisoft con el Legendary Kingpin Boost hasta el 17 de diciembre.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Epic Games Store inauguró su maratón festiva de fin de año con Skull and Bones Deluxe Edition disponible gratis hasta el próximo jueves 17 de diciembre.",
+        "Esta edición incluye el Legendary Kingpin Boost, que desbloquea tres barcos equipados y recursos iniciales para encarar actividades de endgame en el Océano Índico. La promoción navideña de Epic continuará con nuevos regalos hasta el 7 de enero de 2027."
+      ]
+    },
+    {
+      "id": "mina-the-hollower-indie",
+      "tag": "Indie • TGA 2026",
+      "title": "Mina the Hollower corona su gran año tras ganar Mejor Juego Indie",
+      "summary": "La aventura pixel art de los creadores de Shovel Knight superó a Mewgenics, Cairn, Big Walk y Denshattack! en The Game Awards 2026.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Yacht Club Games volvió a demostrar por qué es referente del pixel art moderno: Mina the Hollower se alzó anoche con el premio a Mejor Juego Independiente en The Game Awards 2026.",
+        "Lanzado en mayo, el título combina exploración interconectada, un combate exigente con ADN souls-like usando el látigo Nightstar y la habilidad de excavar bajo tierra, además de una banda sonora chiptune elogiada por toda la comunidad."
+      ]
+    }
+  ],
+  "recommended": [
+    {
+      "badge": "Juego del Momento",
+      "title": "Path of Exile 2",
+      "appId": 2694490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
+      "genre": "ARPG Free-to-Play",
+      "reason": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+      "badge": "Indie Premiado",
+      "title": "Mina the Hollower",
+      "appId": 1875580,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg",
+      "genre": "Acción / Pixel Art",
+      "reason": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
+      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
+    },
+    {
+      "badge": "Ganga al -90%",
+      "title": "Dying Light 2 Stay Human",
+      "appId": 534380,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+      "genre": "Supervivencia / Parkour",
+      "reason": "Edición Reloaded a solo $5.99 en Steam (-90%), ideal para el fin de semana en co-op.",
+      "steamUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/"
+    },
+    {
+      "badge": "CRPG Táctico",
+      "title": "Warhammer 40K: Rogue Trader",
+      "appId": 2186680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+      "genre": "RPG por Turnos",
+      "reason": "Cientos de horas de rol profundo en el universo Warhammer 40k al -75%.",
+      "steamUrl": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/"
+    },
+    {
+      "badge": "Mundo Abierto",
+      "title": "Cyberpunk 2077",
+      "appId": 1091500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+      "genre": "RPG / Acción",
+      "reason": "Al -70% ($17.99) en Steam, Night City en su mejor versión.",
+      "steamUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    },
+    {
+      "badge": "Survival Horror",
+      "title": "Resident Evil Requiem",
+      "appId": 3764200,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+      "genre": "Survival Horror",
+      "reason": "Nominado a GOTY 2026 en TGA y con 43% de descuento hasta el 17/12.",
+      "steamUrl": "https://store.steampowered.com/app/3764200/"
+    },
+    {
+      "badge": "Clásico Moderno",
+      "title": "Balatro",
+      "appId": 2379780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
+      "genre": "Deckbuilder Roguelike",
+      "reason": "96% Extremadamente Positivas; imposible jugar una sola partida.",
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "M",
+        "I",
+        "N",
+        "A",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "E",
+        "P",
+        "I",
+        "C",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "X",
+        "O",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "U",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "S",
+        "T",
+        "E",
+        "A",
+        "M",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "G",
+        "T",
+        "A",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "1,2": "1",
+      "1,4": "2",
+      "2,4": "3",
+      "2,5": "4",
+      "5,4": "5",
+      "5,8": "6",
+      "6,6": "7"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Ganadora a Mejor Indie en TGA 2026: ___ the Hollower (4)",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "num": "3",
+        "text": "Tienda que regala Skull and Bones Deluxe Edition (4)",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": "5",
+        "text": "Plataforma de Valve con ofertas como Cyberpunk al -70% (5)",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "num": "7",
+        "text": "Saga que ganó el GOTY 2026 con su sexta entrega (3)",
+        "row": 6,
+        "col": 6
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "2",
+        "text": "Nuevo esquema de control de Guilty Gear -Strive- (5)",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "num": "4",
+        "text": "Sigla de Path of Exile, hoy estrena su v1.0 gratis (3)",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "num": "6",
+        "text": "Clásico personaje de Nintendo (5)",
+        "row": 5,
+        "col": 8
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "PEEXILEDJJ",
+      "XMUNEUGNTZ",
+      "GGTAVIPGXW",
+      "KXEPLEUVYM",
+      "CJIZSKULLI",
+      "LZJBLIYZJN",
+      "KOTORXFWEA",
+      "GUTFJPPXLN",
+      "MPGZELDAMK",
+      "UCQJZYPHWZ"
+    ],
+    "words": [
+      "EXILE",
+      "GTAVI",
+      "SKULL",
+      "KOTOR",
+      "MINA",
+      "ZELDA"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Anoche gané el premio a Mejor Juego Indie en The Game Awards 2026.",
+      "Me crearon los autores de Shovel Knight.",
+      "Me muevo cavando bajo tierra y ataco con mi látigo Nightstar."
+    ],
+    "answer": "Mina the Hollower",
+    "accepted": [
+      "mina the hollower",
+      "mina"
+    ]
+  }
+};
+
+    const STORAGE_KEY = "diario_gamer_editions_v5";
+    const THEME_KEY = "diario_gamer_theme_v1";
+
+    function loadTheme() {
+      try { return localStorage.getItem(THEME_KEY) || "dark"; } catch (e) { return "dark"; }
+    }
+
+    function applyTheme(mode) {
+      const root = document.documentElement;
+      const icon = document.getElementById("theme-icon");
+      const label = document.getElementById("theme-label");
+      if (mode === "dark") {
+        root.classList.add("dark");
+        icon.textContent = "☀️";
+        label.textContent = "Día";
+      } else {
+        root.classList.remove("dark");
+        icon.textContent = "🌙";
+        label.textContent = "Noche";
+      }
+      try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+    }
+
+    const editionCache = {};
+    let editions = [JSON.parse(JSON.stringify(FALLBACK_EDITION))];
+    let activeIndex = 0;
+    let currentEdition = editions[0];
+
+    function loadLocalEditions() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return [];
+    }
+
+    function saveEditions() {
+      try {
+        const customOnly = editions.filter(e => !e._fromRemote && e.id !== FALLBACK_EDITION.id);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(customOnly));
+      } catch (e) {}
+    }
+
+    let cwDirection = "H";
+    let wsStart = null;
+    let wsFoundWords = new Set();
+    let wsFoundCells = new Set();
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => toast.classList.add("hidden"), 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function steamHeaderUrl(appId) {
+      return appId ? `https://cdn.akamai.steamstatic.com/steam/apps/${encodeURIComponent(appId)}/header.jpg` : "";
+    }
+
+    function attachImageFallback(img, title, appId) {
+      let triedAlt = false;
+      img.addEventListener("error", () => {
+        if (!triedAlt && appId) {
+          triedAlt = true;
+          img.src = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(appId)}/capsule_616x353.jpg`;
+          return;
+        }
+        img.style.display = "none";
+        const fallbackDiv = document.createElement("div");
+        fallbackDiv.className = "flex h-full w-full items-center justify-center bg-[#16181C] p-3 text-center text-xs font-bold text-white";
+        fallbackDiv.textContent = title;
+        img.parentElement.appendChild(fallbackDiv);
+      });
+    }
+
+    function renderTrending() {
+      const bar = document.getElementById("trending-bar");
+      bar.innerHTML = "";
+      const topics = currentEdition.trending || ["Epic Gratis", "Ofertas Steam", "Indies"];
+      topics.forEach((t) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700 transition hover:border-[#1BD96A] hover:text-[#0E9F4D] dark:border-[#343840] dark:bg-[#26292F] dark:text-slate-200 dark:hover:border-[#1BD96A] dark:hover:text-[#1BD96A]";
+        btn.textContent = "#" + t;
+        btn.addEventListener("click", () => {
+          if (t.toLowerCase().includes("epic") || t.toLowerCase().includes("oferta") || t.toLowerCase().includes("ost")) {
+            document.getElementById("sec-deals").scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+          const match = (currentEdition.news || []).find((n) =>
+            (n.title + " " + n.summary).toLowerCase().includes(t.toLowerCase())
+          );
+          if (match) openArticle(match);
+          else document.getElementById("sec-games").scrollIntoView({ behavior: "smooth" });
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function renderDealsAndOst() {
+      // 1. Banger del día
+      const ostSlot = document.getElementById("ost-slot");
+      const ost = currentEdition.ost;
+      ostSlot.innerHTML = "";
+      if (ost) {
+        const card = document.createElement("div");
+        card.className = "rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-[#2C2F36] dark:bg-[#202227]";
+        card.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="rounded-md bg-[#1BD96A]/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">🎵 Banger del día</span>
+            <span class="text-[10px] font-semibold text-slate-400">${escapeHtml(ost.vibe || "OST")}</span>
+          </div>
+          <h3 class="mt-2.5 text-base font-extrabold text-slate-900 dark:text-white">${escapeHtml(ost.track)}</h3>
+          <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">${escapeHtml(ost.game)} • ${escapeHtml(ost.composer)}</p>
+          <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">${escapeHtml(ost.note)}</p>
+          <a href="${escapeHtml(ost.listenUrl || "#")}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-3 py-2 text-xs font-bold text-white hover:bg-[#1BD96A] hover:text-[#111315] dark:bg-[#26292F]">▶ Escuchar tema</a>
+        `;
+        ostSlot.appendChild(card);
+      }
+
+      // 2. Ofertas de Steam (vertical compact list inside right sidebar)
+      const dealsContainer = document.getElementById("steam-deals-container");
+      dealsContainer.innerHTML = "";
+      (currentEdition.steamDeals || []).forEach((d) => {
+        const imgUrl = d.coverUrl || steamHeaderUrl(d.appId);
+        const card = document.createElement("article");
+        card.className = "flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 p-2 transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#16181C] dark:hover:border-[#1BD96A]";
+        card.innerHTML = `
+          <div class="relative h-14 w-24 shrink-0 overflow-hidden rounded-lg bg-slate-800">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(d.title)}" class="h-full w-full object-cover" />
+            <span class="absolute top-1 left-1 rounded bg-[#1BD96A] px-1.5 py-0.5 text-[10px] font-black leading-none text-[#111315]">${escapeHtml(d.discount)}</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <h4 class="truncate text-xs font-bold text-slate-900 dark:text-white">${escapeHtml(d.title)}</h4>
+            <p class="text-[10px] text-slate-500 dark:text-slate-400">${escapeHtml(d.ends || "Oferta Steam")}</p>
+            <div class="mt-1 flex items-center justify-between gap-2">
+              <div class="text-xs">
+                <span class="mr-1 text-[10px] text-slate-400 line-through">${escapeHtml(d.oldPrice || "")}</span>
+                <span class="font-extrabold text-[#0E9F4D] dark:text-[#1BD96A]">${escapeHtml(d.newPrice)}</span>
+              </div>
+              <a href="${escapeHtml(d.steamUrl || "#")}" target="_blank" rel="noopener noreferrer" class="rounded bg-slate-200 px-2 py-0.5 text-[10px] font-bold text-slate-800 hover:bg-[#1BD96A] hover:text-[#111315] dark:bg-[#26292F] dark:text-slate-200">Ver</a>
+            </div>
+          </div>
+        `;
+        attachImageFallback(card.querySelector("img"), d.title, d.appId);
+        dealsContainer.appendChild(card);
+      });
+
+      // 3. Gratis en Epic
+      const epicSlot = document.getElementById("epic-free-slot");
+      const epic = currentEdition.epicFree;
+      epicSlot.innerHTML = "";
+      if (epic) {
+        const imgUrl = epic.coverUrl || steamHeaderUrl(epic.appId);
+        const card = document.createElement("div");
+        card.className = "overflow-hidden rounded-2xl border-2 border-[#1BD96A] bg-white shadow-sm dark:bg-[#202227]";
+        card.innerHTML = `
+          <div class="relative aspect-[16/9] w-full overflow-hidden bg-slate-900">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(epic.title)}" class="h-full w-full object-cover" />
+            <span class="absolute top-2.5 left-2.5 rounded-md bg-[#1BD96A] px-2.5 py-1 text-[10px] font-black uppercase tracking-wider text-[#111315]">GRATIS EN EPIC</span>
+          </div>
+          <div class="p-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">${escapeHtml(epic.until || "Juego gratis del día")}</p>
+            <h3 class="mt-1 text-lg font-extrabold text-slate-900 dark:text-white">${escapeHtml(epic.title)}</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">${escapeHtml(epic.description)}</p>
+            <a href="${escapeHtml(epic.claimUrl || "https://store.epicgames.com/free-games")}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex w-full items-center justify-center rounded-lg bg-[#1BD96A] px-3.5 py-2 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Reclamar Gratis ($0.00) →</a>
+          </div>
+        `;
+        attachImageFallback(card.querySelector("img"), epic.title, epic.appId);
+        epicSlot.appendChild(card);
+      }
+    }
+
+    function openArticle(article) {
+      document.getElementById("frontpage-grid").classList.add("hidden");
+      document.getElementById("sec-games").classList.add("hidden");
+      document.getElementById("sec-puzzles").classList.add("hidden");
+
+      const reader = document.getElementById("sec-article-reader");
+      reader.classList.remove("hidden");
+
+      document.getElementById("reader-tag").textContent = article.tag || "Nota de Redacción";
+      document.getElementById("reader-title").textContent = article.title || "";
+      document.getElementById("reader-lead").textContent = article.summary || "";
+      document.getElementById("reader-author").textContent = article.author || "Redacción El Diario Gamer";
+      document.getElementById("reader-date").textContent = currentEdition.dateLabel || "";
+      document.getElementById("reader-readtime").textContent = article.readTime || "2 min de lectura";
+
+      const imgWrap = document.getElementById("reader-image-wrap");
+      const imgEl = document.getElementById("reader-image");
+      if (article.imageUrl) {
+        imgEl.src = article.imageUrl;
+        imgEl.alt = article.title || "";
+        imgWrap.classList.remove("hidden");
+      } else {
+        imgWrap.classList.add("hidden");
+      }
+
+      const bodyEl = document.getElementById("reader-body");
+      bodyEl.innerHTML = "";
+      const paragraphs = Array.isArray(article.body) && article.body.length > 0 ? article.body : [article.summary || ""];
+      paragraphs.forEach((p) => {
+        const el = document.createElement("p");
+        el.textContent = p;
+        bodyEl.appendChild(el);
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function closeArticle() {
+      document.getElementById("sec-article-reader").classList.add("hidden");
+      document.getElementById("frontpage-grid").classList.remove("hidden");
+      document.getElementById("sec-news").classList.remove("hidden");
+      document.getElementById("sec-deals").classList.remove("hidden");
+      document.getElementById("sec-games").classList.remove("hidden");
+      document.getElementById("sec-puzzles").classList.remove("hidden");
+    }
+
+    function renderNews() {
+      const leadSlot = document.getElementById("lead-story-slot");
+      const secSlot = document.getElementById("secondary-stories-slot");
+      leadSlot.innerHTML = "";
+      secSlot.innerHTML = "";
+
+      const news = currentEdition.news || [];
+      if (news.length === 0) return;
+
+      const lead = news[0];
+      const leadEl = document.createElement("article");
+      leadEl.className = "group cursor-pointer overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#202227] dark:hover:border-[#1BD96A]";
+      leadEl.innerHTML = `
+        ${lead.imageUrl ? `<div class="overflow-hidden bg-slate-100 dark:bg-[#16181C]"><img src="${escapeHtml(lead.imageUrl)}" alt="${escapeHtml(lead.title)}" class="aspect-[16/9] w-full object-cover transition duration-300 group-hover:scale-[1.02]" /></div>` : ""}
+        <div class="p-5 sm:p-6">
+          <span class="inline-block rounded-md bg-[#1BD96A]/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">${escapeHtml(lead.tag)}</span>
+          <h3 class="mt-3 text-2xl font-extrabold leading-tight text-slate-900 group-hover:text-[#0E9F4D] dark:text-white dark:group-hover:text-[#1BD96A] sm:text-3xl">${escapeHtml(lead.title)}</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300 sm:text-base">${escapeHtml(lead.summary)}</p>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Leer nota completa →</p>
+        </div>
+      `;
+      leadEl.addEventListener("click", () => openArticle(lead));
+      leadSlot.appendChild(leadEl);
+
+      news.slice(1).forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "group flex cursor-pointer flex-col justify-between overflow-hidden rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#202227] dark:hover:border-[#1BD96A]";
+        card.innerHTML = `
+          <div>
+            ${item.imageUrl ? `<div class="mb-2.5 overflow-hidden rounded-lg bg-slate-100 dark:bg-[#16181C]"><img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.title)}" class="aspect-[16/9] w-full object-cover transition duration-300 group-hover:scale-[1.02]" /></div>` : ""}
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">${escapeHtml(item.tag)}</span>
+            <h3 class="mt-1 text-base font-extrabold leading-snug text-slate-900 group-hover:text-[#0E9F4D] dark:text-white dark:group-hover:text-[#1BD96A]">${escapeHtml(item.title)}</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">${escapeHtml(item.summary)}</p>
+          </div>
+          <p class="mt-3 text-[11px] font-bold uppercase tracking-wider text-[#0E9F4D] dark:text-[#1BD96A]">Leer nota →</p>
+        `;
+        card.addEventListener("click", () => openArticle(item));
+        secSlot.appendChild(card);
+      });
+    }
+
+    function renderGames() {
+      const container = document.getElementById("games-container");
+      container.innerHTML = "";
+      (currentEdition.games || []).forEach((g, idx) => {
+        const imgUrl = g.coverUrl || steamHeaderUrl(g.appId);
+        const steamLink = g.steamUrl || (g.appId ? `https://store.steampowered.com/app/${encodeURIComponent(g.appId)}/` : "#");
+
+        const card = document.createElement("article");
+        card.className = "flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-[#1BD96A] dark:border-[#2C2F36] dark:bg-[#202227] dark:hover:border-[#1BD96A]" + (idx === 0 ? " border-2 border-[#1BD96A]/60" : "");
+        card.innerHTML = `
+          <div class="relative aspect-[460/215] w-full overflow-hidden bg-slate-800">
+            <img src="${escapeHtml(imgUrl)}" alt="Carátula de ${escapeHtml(g.title)}" class="h-full w-full object-cover transition duration-300 hover:scale-105" />
+            <span class="absolute top-2.5 left-2.5 rounded-md bg-[#16181C]/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#1BD96A]">${escapeHtml(g.category)}</span>
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-4">
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">${escapeHtml(g.title)}</h3>
+              <p class="mt-0.5 text-xs font-semibold text-slate-500 dark:text-slate-400">${escapeHtml(g.platforms)}</p>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">${escapeHtml(g.description)}</p>
+            </div>
+            <div class="mt-4 flex items-center justify-between border-t border-slate-200 pt-3 dark:border-[#2C2F36]">
+              <span class="text-xs font-mono text-slate-400">AppID: ${escapeHtml(g.appId || "N/A")}</span>
+              <a href="${escapeHtml(steamLink)}" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-[#1BD96A] px-3 py-1.5 text-xs font-bold text-[#111315] hover:bg-[#17B859]">Ver en Steam</a>
+            </div>
+          </div>
+        `;
+        attachImageFallback(card.querySelector("img"), g.title, g.appId);
+        container.appendChild(card);
+      });
+    }
+
+    function renderCrossword() {
+      const cw = currentEdition.crossword;
+      const gridEl = document.getElementById("cw-grid");
+      const rows = cw.solution.length;
+      const cols = cw.solution[0].length;
+      gridEl.style.gridTemplateColumns = `repeat(${cols}, 2.6rem)`;
+      gridEl.innerHTML = "";
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const val = cw.solution[r][c];
+          const cell = document.createElement("div");
+          cell.className = "cw-cell relative h-[2.6rem] w-[2.6rem] border border-slate-300 dark:border-[#343840]";
+          if (val === "#") {
+            cell.classList.add("bg-slate-900", "dark:bg-[#101214]");
+          } else {
+            cell.classList.add("bg-white", "dark:bg-[#26292F]");
+            const num = cw.numbers[`${r},${c}`];
+            if (num) {
+              const span = document.createElement("span");
+              span.className = "pointer-events-none absolute top-0.5 left-1 text-[10px] font-bold leading-none text-slate-500 dark:text-slate-400";
+              span.textContent = num;
+              cell.appendChild(span);
+            }
+            const input = document.createElement("input");
+            input.type = "text";
+            input.maxLength = 1;
+            input.dataset.row = r;
+            input.dataset.col = c;
+            input.setAttribute("aria-label", `Fila ${r + 1} Columna ${c + 1}`);
+            input.className = "h-full w-full bg-transparent text-center text-base font-bold text-slate-900 focus:bg-[#1BD96A]/20 focus:outline-none dark:text-white";
+
+            input.addEventListener("input", (e) => {
+              e.target.value = e.target.value.replace(/[^a-zA-Z]/g, "").toUpperCase();
+              e.target.parentElement.classList.remove("bg-emerald-500/25", "bg-rose-500/25");
+              if (e.target.value.length === 1) moveCwFocus(r, c, 1);
+            });
+
+            input.addEventListener("keydown", (e) => {
+              if (e.key === "Backspace" && !e.target.value) moveCwFocus(r, c, -1);
+              else if (e.key === "ArrowRight") { cwDirection = "H"; moveCwFocus(r, c, 1); }
+              else if (e.key === "ArrowLeft") { cwDirection = "H"; moveCwFocus(r, c, -1); }
+              else if (e.key === "ArrowDown") { cwDirection = "V"; moveCwFocus(r, c, 1); }
+              else if (e.key === "ArrowUp") { cwDirection = "V"; moveCwFocus(r, c, -1); }
+            });
+
+            cell.appendChild(input);
+          }
+          gridEl.appendChild(cell);
+        }
+      }
+
+      const hList = document.getElementById("cw-clues-h");
+      const vList = document.getElementById("cw-clues-v");
+      hList.innerHTML = "";
+      vList.innerHTML = "";
+
+      cw.cluesH.forEach((cl) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<button type="button" class="text-left hover:text-[#1BD96A]"><strong>${escapeHtml(cl.num)}H:</strong> ${escapeHtml(cl.text)}</button>`;
+        li.querySelector("button").addEventListener("click", () => { cwDirection = "H"; focusCwCell(cl.row, cl.col); });
+        hList.appendChild(li);
+      });
+
+      cw.cluesV.forEach((cl) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<button type="button" class="text-left hover:text-[#1BD96A]"><strong>${escapeHtml(cl.num)}V:</strong> ${escapeHtml(cl.text)}</button>`;
+        li.querySelector("button").addEventListener("click", () => { cwDirection = "V"; focusCwCell(cl.row, cl.col); });
+        vList.appendChild(li);
+      });
+
+      document.getElementById("cw-status").textContent = "";
+    }
+
+    function focusCwCell(r, c) {
+      const inp = document.querySelector(`#cw-grid input[data-row="${r}"][data-col="${c}"]`);
+      if (inp) inp.focus();
+    }
+
+    function moveCwFocus(r, c, delta) {
+      const cw = currentEdition.crossword;
+      const nr = r + (cwDirection === "V" ? delta : 0);
+      const nc = c + (cwDirection === "H" ? delta : 0);
+      if (nr >= 0 && nr < cw.solution.length && nc >= 0 && nc < cw.solution[0].length && cw.solution[nr][nc] !== "#") {
+        focusCwCell(nr, nc);
+      }
+    }
+
+    function renderWordSearch() {
+      const ws = currentEdition.wordSearch;
+      wsStart = null;
+      wsFoundWords = new Set();
+      wsFoundCells = new Set();
+
+      const gridEl = document.getElementById("ws-grid");
+      const cols = ws.grid[0].length;
+      gridEl.style.gridTemplateColumns = `repeat(${cols}, 2rem)`;
+      gridEl.innerHTML = "";
+
+      for (let r = 0; r < ws.grid.length; r++) {
+        for (let c = 0; c < cols; c++) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.dataset.r = r;
+          btn.dataset.c = c;
+          btn.textContent = ws.grid[r][c];
+          btn.className = "ws-cell flex h-8 w-8 items-center justify-center border border-slate-200 font-mono text-sm font-bold text-slate-800 hover:bg-[#1BD96A]/20 dark:border-[#2C2F36] dark:text-slate-100";
+          btn.addEventListener("click", () => handleWsClick(r, c));
+          gridEl.appendChild(btn);
+        }
+      }
+      updateWsWordsUI();
+      document.getElementById("ws-status").textContent = "";
+    }
+
+    function handleWsClick(r, c) {
+      if (!wsStart) { wsStart = { r, c }; highlightWsSelection(); return; }
+      const r0 = wsStart.r, c0 = wsStart.c;
+      wsStart = null;
+      if (r0 === r && c0 === c) { highlightWsSelection(); return; }
+
+      const dr = Math.sign(r - r0), dc = Math.sign(c - c0);
+      if (dr !== 0 && dc !== 0 && Math.abs(r - r0) !== Math.abs(c - c0)) {
+        highlightWsSelection();
+        document.getElementById("ws-status").textContent = "Seleccioná en línea recta (horizontal, vertical o diagonal).";
+        return;
+      }
+
+      const cells = [];
+      let cr = r0, cc = c0;
+      while (true) {
+        cells.push({ r: cr, c: cc });
+        if (cr === r && cc === c) break;
+        cr += dr; cc += dc;
+      }
+
+      const grid = currentEdition.wordSearch.grid;
+      const word = cells.map((p) => grid[p.r][p.c]).join("");
+      const rev = word.split("").reverse().join("");
+      const targetList = currentEdition.wordSearch.words;
+      const matched = targetList.find((w) => w === word || w === rev);
+
+      if (matched && !wsFoundWords.has(matched)) {
+        wsFoundWords.add(matched);
+        cells.forEach((p) => wsFoundCells.add(`${p.r},${p.c}`));
+        document.getElementById("ws-status").textContent = `¡Encontraste "${matched}"!`;
+        if (wsFoundWords.size === targetList.length && typeof confetti === "function") {
+          confetti({ particleCount: 70, spread: 60, origin: { y: 0.7 } });
+          document.getElementById("ws-status").textContent = "¡Completaste toda la sopa de letras!";
+        }
+      } else if (!matched) {
+        document.getElementById("ws-status").textContent = `"${word}" no está en la lista.`;
+      }
+      highlightWsSelection();
+      updateWsWordsUI();
+    }
+
+    function highlightWsSelection() {
+      document.querySelectorAll("#ws-grid .ws-cell").forEach((btn) => {
+        const key = `${btn.dataset.r},${btn.dataset.c}`;
+        btn.classList.remove("bg-amber-400/40", "bg-[#1BD96A]/35", "text-[#1BD96A]");
+        if (wsFoundCells.has(key)) btn.classList.add("bg-[#1BD96A]/35", "text-[#1BD96A]");
+        if (wsStart && `${wsStart.r},${wsStart.c}` === key) btn.classList.add("bg-amber-400/40");
+      });
+    }
+
+    function updateWsWordsUI() {
+      const words = currentEdition.wordSearch.words;
+      document.getElementById("ws-progress").textContent = `${wsFoundWords.size} / ${words.length}`;
+      const list = document.getElementById("ws-words");
+      list.innerHTML = "";
+      words.forEach((w) => {
+        const li = document.createElement("li");
+        const found = wsFoundWords.has(w);
+        li.className = "rounded-lg px-2.5 py-1 font-mono text-xs font-bold " + (found ? "bg-[#1BD96A]/20 text-[#0E9F4D] line-through dark:text-[#1BD96A]" : "bg-slate-100 text-slate-800 dark:bg-[#26292F] dark:text-slate-200");
+        li.textContent = w;
+        list.appendChild(li);
+      });
+    }
+
+    function renderRiddle() {
+      const cluesEl = document.getElementById("riddle-clues");
+      cluesEl.innerHTML = "";
+      currentEdition.riddle.clues.forEach((c) => {
+        const li = document.createElement("li");
+        li.textContent = c;
+        cluesEl.appendChild(li);
+      });
+      document.getElementById("riddle-input").value = "";
+      document.getElementById("riddle-status").textContent = "";
+    }
+
+    function renderArchiveControls() {
+      const sel = document.getElementById("edition-selector");
+      sel.innerHTML = "";
+      editions.forEach((ed, idx) => {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        opt.textContent = `${ed.editionNumber || "Edición"} — ${ed.dateLabel || ed.id || ""}`;
+        if (idx === activeIndex) opt.selected = true;
+        sel.appendChild(opt);
+      });
+      document.getElementById("btn-prev-edition").disabled = activeIndex >= editions.length - 1;
+      document.getElementById("btn-next-edition").disabled = activeIndex <= 0;
+    }
+
+    async function selectEdition(idx) {
+      if (idx < 0 || idx >= editions.length) return;
+      const target = editions[idx];
+      if (target && target._stub && target._file && !editionCache[target.id]) {
+        try {
+          const res = await fetch("./ediciones/" + target._file);
+          if (res.ok) {
+            const fullData = await res.json();
+            fullData._fromRemote = true;
+            editionCache[target.id] = fullData;
+            editions[idx] = fullData;
+          }
+        } catch (err) {
+          showToast("No se pudo cargar esa edición.");
+          return;
+        }
+      }
+      activeIndex = idx;
+      currentEdition = editions[activeIndex];
+      if (currentEdition.id) {
+        try { history.replaceState(null, "", "#" + encodeURIComponent(currentEdition.id)); } catch (e) {}
+      }
+      closeArticle();
+      renderEdition();
+    }
+
+    function renderEdition() {
+      currentEdition = editions[activeIndex];
+      document.getElementById("edition-label").textContent = currentEdition.editionNumber || "Edición Diaria";
+      document.getElementById("date-label").textContent = currentEdition.dateLabel || "";
+      renderArchiveControls();
+      renderTrending();
+      renderDealsAndOst();
+      renderNews();
+      renderGames();
+      renderCrossword();
+      renderWordSearch();
+      renderRiddle();
+    }
+
+    // Theme Toggle
+    document.getElementById("btn-theme-toggle").addEventListener("click", () => {
+      const isDark = document.documentElement.classList.contains("dark");
+      applyTheme(isDark ? "light" : "dark");
+    });
+
+    // Navigation
+    document.querySelectorAll(".nav-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        closeArticle();
+        const tab = btn.dataset.tab;
+        document.querySelectorAll(".nav-tab").forEach((b) => {
+          b.classList.remove("bg-[#1BD96A]/15", "font-bold", "text-[#0E9F4D]", "dark:text-[#1BD96A]");
+          b.classList.add("font-semibold", "text-slate-600", "dark:text-slate-300");
+        });
+        btn.classList.add("bg-[#1BD96A]/15", "font-bold", "text-[#0E9F4D]", "dark:text-[#1BD96A]");
+        btn.classList.remove("font-semibold", "text-slate-600", "dark:text-slate-300");
+
+        if (tab === "all") {
+          document.getElementById("frontpage-grid").classList.remove("hidden");
+          document.getElementById("sec-news").classList.remove("hidden");
+          document.getElementById("sec-deals").classList.remove("hidden");
+          document.getElementById("sec-games").classList.remove("hidden");
+          document.getElementById("sec-puzzles").classList.remove("hidden");
+        } else {
+          document.getElementById("frontpage-grid").classList.toggle("hidden", tab !== "news" && tab !== "deals");
+          document.getElementById("sec-news").classList.toggle("hidden", tab !== "news");
+          document.getElementById("sec-deals").classList.toggle("hidden", tab !== "deals");
+          document.getElementById("sec-games").classList.toggle("hidden", tab !== "games");
+          document.getElementById("sec-puzzles").classList.toggle("hidden", tab !== "puzzles");
+        }
+      });
+    });
+
+    document.getElementById("btn-home-logo").addEventListener("click", closeArticle);
+    document.getElementById("btn-back-frontpage").addEventListener("click", closeArticle);
+
+    document.getElementById("edition-selector").addEventListener("change", (e) => selectEdition(Number(e.target.value)));
+    document.getElementById("btn-prev-edition").addEventListener("click", () => selectEdition(activeIndex + 1));
+    document.getElementById("btn-next-edition").addEventListener("click", () => selectEdition(activeIndex - 1));
+
+    // Puzzles
+    document.getElementById("btn-cw-check").addEventListener("click", () => {
+      const cw = currentEdition.crossword;
+      let total = 0, correct = 0;
+      document.querySelectorAll("#cw-grid input").forEach((inp) => {
+        total++;
+        const r = Number(inp.dataset.row), c = Number(inp.dataset.col);
+        inp.parentElement.classList.remove("bg-emerald-500/25", "bg-rose-500/25");
+        if (inp.value.toUpperCase() === cw.solution[r][c]) {
+          correct++;
+          inp.parentElement.classList.add("bg-emerald-500/25");
+        } else if (inp.value !== "") {
+          inp.parentElement.classList.add("bg-rose-500/25");
+        }
+      });
+      const status = document.getElementById("cw-status");
+      if (correct === total) {
+        status.textContent = "¡Excelente! Completaste el crucigrama sin errores.";
+        if (typeof confetti === "function") confetti({ particleCount: 60, spread: 55 });
+      } else {
+        status.textContent = `Tenés ${correct} de ${total} letras correctas.`;
+      }
+    });
+
+    document.getElementById("btn-cw-solve").addEventListener("click", () => {
+      const cw = currentEdition.crossword;
+      document.querySelectorAll("#cw-grid input").forEach((inp) => {
+        inp.value = cw.solution[Number(inp.dataset.row)][Number(inp.dataset.col)];
+        inp.parentElement.classList.remove("bg-rose-500/25");
+        inp.parentElement.classList.add("bg-emerald-500/25");
+      });
+      document.getElementById("cw-status").textContent = "Solución revelada.";
+    });
+
+    document.getElementById("btn-cw-clear").addEventListener("click", () => {
+      document.querySelectorAll("#cw-grid input").forEach((inp) => {
+        inp.value = "";
+        inp.parentElement.classList.remove("bg-emerald-500/25", "bg-rose-500/25");
+      });
+      document.getElementById("cw-status").textContent = "";
+    });
+
+    document.getElementById("btn-ws-reset").addEventListener("click", renderWordSearch);
+
+    document.getElementById("btn-riddle-check").addEventListener("click", () => {
+      const val = document.getElementById("riddle-input").value.trim().toLowerCase();
+      const status = document.getElementById("riddle-status");
+      if (!val) { status.textContent = "Escribí un nombre primero."; return; }
+      const ok = currentEdition.riddle.acceptedKeywords.some((k) => val.includes(k.toLowerCase()));
+      if (ok) {
+        status.textContent = `¡Correcto! Era ${currentEdition.riddle.answer}.`;
+        if (typeof confetti === "function") confetti({ particleCount: 40, spread: 50 });
+      } else {
+        status.textContent = "Mmm, todavía no. Probá de nuevo o mirá la respuesta.";
+      }
+    });
+
+    document.getElementById("btn-riddle-reveal").addEventListener("click", () => {
+      document.getElementById("riddle-status").textContent = `Respuesta: ${currentEdition.riddle.answer}`;
+    });
+
+    document.getElementById("btn-copy-share").addEventListener("click", () => {
+      const epicTitle = currentEdition.epicFree ? currentEdition.epicFree.title : "Ver en la web";
+      const summary = `📰 *EL DIARIO GAMER — ${currentEdition.editionNumber}* (${currentEdition.dateLabel})\n\n🎁 *Gratis hoy en Epic:* ${epicTitle}\n🔥 *Top ofertas Steam:* ${currentEdition.steamDeals.slice(0, 3).map((d) => `${d.title} (${d.discount} → ${d.newPrice})`).join(", ")}\n🎵 *Banger OST:* ${currentEdition.ost ? `${currentEdition.ost.track} (${currentEdition.ost.game})` : ""}\n🗞️ *Notas:* ${currentEdition.news.map((n) => n.title).slice(0, 3).join(" | ")}\n\n¡Ya están disponibles las 7 recomendaciones y los pasatiempos!`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary).then(() => showToast("Resumen copiado para pegar en Discord"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = summary;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast("Resumen copiado para pegar en Discord");
+      }
+    });
+
+    // Write Own Article Modal
+    const artModal = document.getElementById("article-modal");
+    function openArtModal() {
+      document.getElementById("art-error").classList.add("hidden");
+      artModal.classList.remove("hidden");
+      artModal.classList.add("flex");
+    }
+    function closeArtModal() {
+      artModal.classList.add("hidden");
+      artModal.classList.remove("flex");
+    }
+    document.getElementById("btn-write-article").addEventListener("click", openArtModal);
+    document.getElementById("btn-close-article-modal").addEventListener("click", closeArtModal);
+    document.getElementById("btn-cancel-article").addEventListener("click", closeArtModal);
+
+    document.getElementById("btn-save-article").addEventListener("click", () => {
+      const tag = document.getElementById("art-tag").value.trim() || "Nota de la Comunidad";
+      const author = document.getElementById("art-author").value.trim() || "Redacción El Diario Gamer";
+      const title = document.getElementById("art-title").value.trim();
+      const summary = document.getElementById("art-summary").value.trim();
+      const bodyRaw = document.getElementById("art-body").value.trim();
+      const imageUrl = document.getElementById("art-img").value.trim();
+      const err = document.getElementById("art-error");
+
+      if (!title || !bodyRaw) {
+        err.textContent = "Completá al menos el título y el cuerpo de la nota.";
+        err.classList.remove("hidden");
+        return;
+      }
+
+      const body = bodyRaw.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+      const newArticle = {
+        id: "nota-" + Date.now(),
+        tag,
+        author,
+        readTime: Math.max(1, Math.ceil(bodyRaw.split(/\s+/).length / 180)) + " min de lectura",
+        title,
+        summary: summary || body[0],
+        imageUrl,
+        body
+      };
+
+      currentEdition.news.unshift(newArticle);
+      saveEditions();
+      renderNews();
+      closeArtModal();
+      showToast("¡Nota publicada en portada!");
+    });
+
+    // Member Modal
+    const memberModal = document.getElementById("member-modal");
+    document.getElementById("btn-member-cta").addEventListener("click", () => {
+      memberModal.classList.remove("hidden");
+      memberModal.classList.add("flex");
+    });
+    document.getElementById("btn-close-member").addEventListener("click", () => memberModal.classList.add("hidden"));
+    document.getElementById("btn-ok-member").addEventListener("click", () => memberModal.classList.add("hidden"));
+
+    // JSON Modal
+    const modal = document.getElementById("json-modal");
+    const jsonTextarea = document.getElementById("json-textarea");
+    const jsonError = document.getElementById("json-error");
+
+    function openJsonModal() {
+      jsonTextarea.value = JSON.stringify(currentEdition, null, 2);
+      jsonError.classList.add("hidden");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+    function closeJsonModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+    document.getElementById("btn-open-json").addEventListener("click", openJsonModal);
+    document.getElementById("btn-close-json").addEventListener("click", closeJsonModal);
+    document.getElementById("btn-cancel-json").addEventListener("click", closeJsonModal);
+
+    document.getElementById("json-file-input").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => { jsonTextarea.value = ev.target.result; };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("btn-download-template").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(currentEdition, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "edicion_diario_gamer.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("btn-download-archive").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(editions, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "archivo_diario_gamer.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("btn-apply-json").addEventListener("click", () => {
+      try {
+        const parsed = JSON.parse(jsonTextarea.value);
+        if (Array.isArray(parsed)) {
+          if (parsed.length === 0) throw new Error("El archivo de ediciones está vacío.");
+          editions = parsed;
+          activeIndex = 0;
+        } else {
+          if (!parsed.news || !parsed.games || !parsed.crossword || !parsed.wordSearch) {
+            throw new Error("Faltan secciones obligatorias (news, games, crossword o wordSearch).");
+          }
+          if (!parsed.id) parsed.id = "ed-" + Date.now();
+          const existingIdx = editions.findIndex((e) => e.id === parsed.id);
+          if (existingIdx >= 0) {
+            editions[existingIdx] = parsed;
+            activeIndex = existingIdx;
+          } else {
+            editions.unshift(parsed);
+            activeIndex = 0;
+          }
+        }
+        saveEditions();
+        selectEdition(activeIndex);
+        closeJsonModal();
+        showToast("¡Nueva edición sumada al archivo!");
+      } catch (err) {
+        jsonError.textContent = "Error en el JSON: " + err.message;
+        jsonError.classList.remove("hidden");
+      }
+    });
+
+    async function initArchive() {
+      applyTheme(loadTheme());
+      const localSaved = loadLocalEditions();
+      try {
+        const idxRes = await fetch("./ediciones/indice.json");
+        if (idxRes.ok) {
+          const list = await idxRes.json();
+          if (Array.isArray(list) && list.length > 0) {
+            const stubs = list.map(item => ({
+              id: item.id,
+              editionNumber: item.editionNumber,
+              dateLabel: item.dateLabel,
+              _stub: true,
+              _file: item.file,
+              _fromRemote: true
+            }));
+            const stubIds = new Set(stubs.map(s => s.id));
+            const extraLocal = localSaved.filter(l => !stubIds.has(l.id));
+            editions = [...extraLocal, ...stubs];
+          }
+        }
+      } catch (e) {
+        if (localSaved.length > 0) editions = [...localSaved, JSON.parse(JSON.stringify(FALLBACK_EDITION))];
+      }
+      const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+      if (hashId) {
+        const idx = editions.findIndex((e) => e.id === hashId);
+        if (idx >= 0) activeIndex = idx;
+      }
+      await selectEdition(activeIndex);
+    }
+
+    // Init
+    initArchive();
+  </script>
+</body>
+</html>

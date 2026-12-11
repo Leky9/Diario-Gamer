@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-09",
+  "editionNumber": "Edición N.º 1",
+  "dateLabel": "Miércoles 9 de diciembre de 2026",
+  "trending": [
+    "Epic Gratis",
+    "Ofertas Steam",
+    "The Game Awards",
+    "Path of Exile 2",
+    "Banger OST"
+  ],
+  "epicFree": {
+    "title": "Strange Antiquities",
+    "appId": 2885870,
+    "coverUrl": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-2a6ef856b44a4833ab7363fe5789f471?resize=1&w=854&h=480&quality=medium",
+    "until": "Gratis hasta el jueves 10/12 (17:00 ARG)",
+    "description": "Atendé una tienda de antigüedades arcanas en la sombría ciudad de Undermere, catalogá artefactos y acariciá a tu gato. 95% de reseñas positivas.",
+    "claimUrl": "https://store.epicgames.com/free-games"
+  },
+  "ost": {
+    "track": "The Only Thing They Fear Is You",
+    "game": "DOOM Eternal",
+    "composer": "Mick Gordon",
+    "vibe": "Metal Industrial",
+    "note": "Uno de los riffs más pesados de los shooters modernos. Ideal para arrancar el día con todo.",
+    "listenUrl": "https://www.youtube.com/results?search_query=DOOM+Eternal+The+Only+Thing+They+Fear+Is+You+Mick+Gordon"
+  },
+  "steamDeals": [
+    {
+      "title": "Rainbow Six Siege — Elite",
+      "appId": 359550,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg",
+      "discount": "-50%",
+      "oldPrice": "$19.99",
+      "newPrice": "$9.99",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege_X/"
+    },
+    {
+      "title": "Strange Antiquities",
+      "appId": 2885870,
+      "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/header.jpg",
+      "discount": "-40%",
+      "oldPrice": "$17.99",
+      "newPrice": "$10.79",
+      "ends": "Oferta Steam",
+      "steamUrl": "https://store.steampowered.com/app/2885870/Strange_Antiquities/"
+    },
+    {
+      "title": "Star Trek: Voyager",
+      "appId": 2643390,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/63543fe69614564854ce601828805250c1778030/header_alt_assets_6.jpg",
+      "discount": "-30%",
+      "oldPrice": "$34.99",
+      "newPrice": "$24.49",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2643390/Star_Trek_Voyager_Across_the_Unknown"
+    },
+    {
+      "title": "We Were Here Tomorrow",
+      "appId": 2315050,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2315050/1e74865089e86e73fe7abefec0f5b59c1ce48305/header_alt_assets_3.jpg",
+      "discount": "-20%",
+      "oldPrice": "$19.99",
+      "newPrice": "$15.99",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2315050/We_Were_Here_Tomorrow/"
+    },
+    {
+      "title": "Dumpster Gang",
+      "appId": 2870790,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+      "discount": "-15%",
+      "oldPrice": "$9.99",
+      "newPrice": "$8.49",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
+    }
+  ],
+  "news": [
+    {
+      "id": "tga-2026",
+      "tag": "La gran cita del año • Previa",
+      "title": "The Game Awards 2026: GTA VI llega como favorito en una noche cargada de anuncios",
+      "summary": "La gala de Los Ángeles se transmite mañana jueves por la noche con nueve nominaciones para el gigante de Rockstar y adelantos confirmados de The Witcher 4, Resident Evil y EXODUS.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min de lectura",
+      "imageUrl": "./assets/tga-stage.jpg",
+      "body": [
+        "La industria del videojuego vuelve a detenerse mañana jueves 10 de diciembre frente al Peacock Theater de Los Ángeles. Con Geoff Keighley nuevamente al frente, The Game Awards 2026 promete cerca de cuatro horas de premiación, estrenos mundiales y cruces inesperados entre estudios grandes e independientes.",
+        "En la carrera por los premios, Grand Theft Auto VI parte con nueve nominaciones tras haber sacudido el calendario de noviembre. Al mismo tiempo, hoy cierra la votación popular de Players' Voice, donde compiten títulos tan distintos como GTA 6, The Legend of Zelda: Ocarina of Time, PRAGMATA, Resident Evil Requiem y Wuthering Waves.",
+        "Más allá de las estatuillas, el plato fuerte para quienes seguimos el día a día serán los avances confirmados: ya tienen lugar asegurado nuevos vistazos a The Witcher 4, Resident Evil, EXODUS, Atomic Heart: THE CUBE y Marvel Rivals. Para Argentina, la transmisión arranca alrededor de las 21:30 hs."
+      ]
+    },
+    {
+      "id": "b4b2-leak",
+      "tag": "Anticipo exclusivo",
+      "title": "Aparecen rastros de Back 4 Blood 2 y una beta cerrada antes de la gala",
+      "summary": "Un registro en SteamDB dejó al descubierto una nueva página vinculada a Turtle Rock Studios, replicando la estrategia de anuncio de la primera entrega.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min de lectura",
+      "imageUrl": "./assets/gaming-setup.jpg",
+      "body": [
+        "A horas de que arranque The Game Awards, una ficha detectada en SteamDB encendió las alarmas entre los fanáticos de los shooters cooperativos: todo apunta a que Turtle Rock Studios tiene listo el anuncio de Back 4 Blood 2 junto con una prueba beta cerrada.",
+        "La maniobra recuerda exactamente a lo ocurrido en la edición 2020 de la ceremonia, cuando el estudio presentó el primer juego con dos tráilers y abrió una alfa para PC pocos días después."
+      ]
+    },
+    {
+      "id": "ps-plus-dic",
+      "tag": "Suscripciones",
+      "title": "PlayStation Plus suma a Astro Bot, Mass Effect y Dynasty Warriors: Origins",
+      "summary": "Sony renovó hoy su catálogo de diciembre con títulos de peso justo antes de las fiestas.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min de lectura",
+      "imageUrl": "",
+      "body": [
+        "Diciembre llega con movimiento en los servicios por suscripción: Sony anunció hoy la llegada de Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins al catálogo de PlayStation Plus.",
+        "Una incorporación clave para cerrar el año con uno de los plataformas mejor valorados de la generación sin costo extra para suscriptores."
+      ]
+    },
+    {
+      "id": "steam-next-fest",
+      "tag": "PC & Valve",
+      "title": "Valve cancela el Steam Next Fest de febrero 2027 por avalancha de basura con IA",
+      "summary": "La compañía ajustó su calendario tras detectar una saturación de demos de baja calidad generadas con inteligencia artificial.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min de lectura",
+      "imageUrl": "",
+      "body": [
+        "Valve sorprendió al confirmar la cancelación del Steam Next Fest de febrero de 2027 luego de los problemas registrados en la edición de octubre de 2026 por la proliferación de proyectos de baja calidad generados con IA.",
+        "Mientras tanto, lo más inmediato en la tienda será las Rebajas de Invierno de Steam, confirmadas del 17 de diciembre de 2026 al 4 de enero de 2027."
+      ]
+    },
+    {
+      "id": "industria-2026",
+      "tag": "Industria y Negocios",
+      "title": "Activision adquiere Methodical Games para el próximo Halo y Twitch estrena CEO",
+      "summary": "El mercado global proyecta cerrar 2026 en USD 216.900 millones en un diciembre cargado de movimientos corporativos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min de lectura",
+      "imageUrl": "",
+      "body": [
+        "Según Newzoo, el mercado global de videojuegos cerrará 2026 con 216.900 millones de dólares en ingresos (+7,6 % interanual). En paralelo, Activision concretó la compra de Methodical Games para liderar el próximo Halo, y Twitch nombró a Stephen Gillett como nuevo CEO tras la salida de Dan Clancy."
+      ]
+    }
+  ],
+  "games": [
+    {
+      "category": "Juego del Momento",
+      "title": "Path of Exile 2",
+      "appId": 2694490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
+      "platforms": "PC • PS5 • Xbox Series",
+      "description": "Este viernes 11 de diciembre sale su versión 1.0 con campaña de seis actos, más de 600 monstruos y 100 jefes.",
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+      "category": "Indie Recién Salido • 95% Positivas",
+      "title": "Dumpster Gang",
+      "appId": 2870790,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+      "platforms": "PC (Steam)",
+      "description": "Recién salido el 3 de diciembre con reseñas Extremadamente Positivas: sandbox cooperativo de 1 a 4 mapaches ladrones.",
+      "steamUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
+    },
+    {
+      "category": "Recomendado #1 • Indie 96%",
+      "title": "Cult of the Lamb",
+      "appId": 1313140,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg",
+      "platforms": "PC • Consolas",
+      "description": "96% de reseñas Extremadamente Positivas: fundá tu propia secta, gestioná seguidores adorables y explorá mazmorras.",
+      "steamUrl": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/"
+    },
+    {
+      "category": "Recomendado #2 • Aventura Cozy",
+      "title": "Hela: of Mice & Magic",
+      "appId": 3161310,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
+      "platforms": "PC • PS5 • Xbox Series • Switch 2",
+      "description": "Estrenado el 1 de diciembre: aventura cooperativa de puzles y exploración en bosques nórdicos.",
+      "steamUrl": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/"
+    },
+    {
+      "category": "Recomendado #3 • Clásico / Retro",
+      "title": "Thief: The Dark Project Remastered",
+      "appId": 4200960,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg",
+      "platforms": "PC • PS4/PS5 • Xbox • Switch 1/2",
+      "description": "El padre del sigilo de 1998 remasterizado con motor KEX y todas las misiones extra de Thief Gold.",
+      "steamUrl": "https://store.steampowered.com/app/4200960/"
+    },
+    {
+      "category": "Recomendado #4 • Roguelike 96%",
+      "title": "Hades II",
+      "appId": 1145350,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg",
+      "platforms": "PC (Steam)",
+      "description": "Supergiant Games supera al original con combates de brujería, dioses olímpicos y una rejugabilidad infinita.",
+      "steamUrl": "https://store.steampowered.com/app/1145350/Hades_II/"
+    },
+    {
+      "category": "Recomendado #5 • Póker Adictivo",
+      "title": "Balatro",
+      "appId": 2379780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
+      "platforms": "PC • Consolas • Móviles",
+      "description": "El roguelike de póker con 150 comodines que rompe todas las reglas y convierte cada partida en un vicio.",
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "S",
+        "T",
+        "E",
+        "A",
+        "M"
+      ],
+      [
+        "E",
+        "#",
+        "#",
+        "#",
+        "A"
+      ],
+      [
+        "G",
+        "A",
+        "M",
+        "E",
+        "R"
+      ],
+      [
+        "A",
+        "#",
+        "#",
+        "#",
+        "I"
+      ],
+      [
+        "#",
+        "H",
+        "A",
+        "L",
+        "O"
+      ]
+    ],
+    "numbers": {
+      "0,0": "1",
+      "0,4": "2",
+      "2,0": "3",
+      "4,1": "4"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Tienda digital de PC creada por Valve (5)",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": "3",
+        "text": "Persona aficionada a los videojuegos (5)",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": "4",
+        "text": "Icónica saga de ciencia ficción del Jefe Maestro (4)",
+        "row": 4,
+        "col": 1
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "1",
+        "text": "Compañía japonesa creadora de Sonic y Mega Drive (4)",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": "2",
+        "text": "El fontanero más famoso de Nintendo (5)",
+        "row": 0,
+        "col": 4
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "SRTKMQAP",
+      "OINDIELI",
+      "NWVCUFGX",
+      "IKJHYTRE",
+      "CMBOSSQL",
+      "APDUNVWK",
+      "ZELDAMRT",
+      "QXFGHJCY"
+    ],
+    "words": [
+      "INDIE",
+      "PIXEL",
+      "ZELDA",
+      "SONIC",
+      "BOSS"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Salió originalmente en 1998 para Nintendo 64 y cambió para siempre los juegos de aventura en 3D.",
+      "Su protagonista viaja en el tiempo usando un instrumento musical.",
+      "Esta semana volvió a estar en boca de todos como finalista de Players' Voice en The Game Awards 2026."
+    ],
+    "acceptedKeywords": [
+      "ocarina",
+      "zelda"
+    ],
+    "answer": "The Legend of Zelda: Ocarina of Time"
+  }
+}

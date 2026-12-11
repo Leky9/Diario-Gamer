@@ -1,0 +1,426 @@
+{
+  "id": "2026-12-10",
+  "editionNumber": "Edición N.º 2",
+  "dateLabel": "Jueves 10 de diciembre de 2026",
+  "trending": [
+    "TGA 2026 Hoy",
+    "Juego Misterioso Epic",
+    "Drunken Goddess Reflux",
+    "Ofertas Steam",
+    "Banger OST"
+  ],
+  "epicFree": {
+    "title": "Strange Antiquities",
+    "appId": 2885870,
+    "coverUrl": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-2a6ef856b44a4833ab7363fe5789f471?resize=1&w=854&h=480&quality=medium",
+    "until": "Gratis hasta hoy 10/12 (13:00 ARG) • Luego Juego Misterioso",
+    "description": "Atendé una tienda de antigüedades arcanas en la sombría ciudad de Undermere, catalogá artefactos y acariciá a tu gato (95% reseñas positivas). A las 13:00 ARG se revela el primer Juego Misterioso navideño.",
+    "claimUrl": "https://store.epicgames.com/free-games"
+  },
+  "ost": {
+    "track": "Bury the Light",
+    "game": "Devil May Cry 5",
+    "composer": "Casey Edwards",
+    "vibe": "Metal / Rock Electrónico",
+    "note": "El tema de batalla de Vergil: uno de los temas más explosivos del hack-and-slash moderno, ideal para arrancar el día con todo.",
+    "listenUrl": "https://www.youtube.com/watch?v=9gjva-z7E7w"
+  },
+  "steamDeals": [
+    {
+      "title": "Rainbow Six Siege — Elite",
+      "appId": 359550,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg",
+      "discount": "-50%",
+      "oldPrice": "$19.99",
+      "newPrice": "$9.99",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege_X/"
+    },
+    {
+      "title": "Strange Antiquities",
+      "appId": 2885870,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/header.jpg",
+      "discount": "-40%",
+      "oldPrice": "$17.99",
+      "newPrice": "$10.79",
+      "ends": "Oferta especial",
+      "steamUrl": "https://store.steampowered.com/app/2885870/Strange_Antiquities/"
+    },
+    {
+      "title": "Star Trek: Voyager",
+      "appId": 2643390,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/63543fe69614564854ce601828805250c1778030/header_alt_assets_6.jpg",
+      "discount": "-30%",
+      "oldPrice": "$34.99",
+      "newPrice": "$24.49",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2643390/Star_Trek_Voyager_Across_the_Unknown"
+    },
+    {
+      "title": "We Were Here Tomorrow",
+      "appId": 2315050,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2315050/1e74865089e86e73fe7abefec0f5b59c1ce48305/header_alt_assets_3.jpg",
+      "discount": "-20%",
+      "oldPrice": "$19.99",
+      "newPrice": "$15.99",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2315050/We_Were_Here_Tomorrow/"
+    },
+    {
+      "title": "Dirt Town",
+      "appId": 5275590,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
+      "discount": "-20%",
+      "oldPrice": "$24.99",
+      "newPrice": "$19.99",
+      "ends": "Lanzamiento (96% pos.)",
+      "steamUrl": "https://store.steampowered.com/app/5275590/"
+    }
+  ],
+  "news": [
+    {
+      "id": "tga-2026-hoy",
+      "tag": "Evento del Año • Esta Noche",
+      "title": "The Game Awards 2026 es hoy: GTA VI parte como favorito y se esperan primicias pesadas",
+      "summary": "La 13.ª gala arranca hoy jueves 10 de diciembre a las 21:30 (ARG) por YouTube, Twitch y Disney+, con GTA VI liderando con 9 nominaciones y adelantos confirmados de The Witcher 4, EXODUS y Resident Evil Veronica.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min",
+      "image": "./assets/tga-stage.jpg",
+      "imageCaption": "Todo listo en Los Ángeles para una nueva noche de estatuillas y estrenos mundiales.",
+      "body": [
+        "Llegó el gran día para la industria: hoy jueves 10 de diciembre se celebra la 13.ª edición de The Game Awards desde Los Ángeles, con transmisión en vivo por YouTube, Twitch y, por primera vez, Disney+.",
+        "Grand Theft Auto VI llega como el gran favorito de la noche con nueve nominaciones en total, incluyendo Juego del Año, donde compite frente a Resident Evil: Requiem, Control Resonant, 007 First Light, Phantom Blade Zero y The Legend of Zelda: Ocarina of Time.",
+        "En materia de anuncios ya están confirmadas primicias mundiales de The Witcher 4, EXODUS, Resident Evil Veronica, Tomb Raider: Legacy of Atlantis, Vindictus: Defying Fate y Marvel Rivals, además de conciertos en vivo de la banda sonora de GTA VI y un homenaje por los 30 años de Persona."
+      ]
+    },
+    {
+      "id": "epic-misterioso-2026",
+      "tag": "PC • Regalos Navideños",
+      "title": "Epic Games Store activa hoy su primer Juego Misterioso de las fiestas",
+      "summary": "A las 13:00 (ARG) finaliza el regalo de Strange Antiquities y se desbloquea el primer título secreto de diciembre; pistas en la web apuntan a The Witcher 3.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "image": "./assets/gaming-setup.jpg",
+      "imageCaption": "Arranca la clásica temporada de juegos misteriosos en la tienda de Epic.",
+      "body": [
+        "Últimas horas para sumar Strange Antiquities gratis a tu biblioteca de Epic Games Store: la promoción cierra hoy jueves 10 de diciembre a las 13:00 (hora argentina).",
+        "Inmediatamente después se habilitará el primer Juego Misterioso de la temporada navideña 2026. Según pistas detectadas en el código de la tienda por la comunidad, el candidato más fuerte sería un RPG ganador del GOTY de gran calibre, con The Witcher 3 encabezando las apuestas."
+      ]
+    },
+    {
+      "id": "drunken-goddess-reflux",
+      "tag": "Fenómeno Indie • Steam",
+      "title": "Drunken Goddess Reflux supera las 500.000 copias en 24 horas y lidera Steam",
+      "summary": "El título indie de ruleta rusa y supervivencia alcanzó el puesto #1 de ventas globales y un pico de casi 110.000 jugadores simultáneos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "El lanzamiento indie del momento es Drunken Goddess Reflux (Alliance Arts / WHO YOU), que en apenas un día desde su salida el 8 de diciembre trepó al primer lugar de recaudación global en Steam.",
+        "Con más de 500.000 copias vendidas, un pico de 109.939 jugadores simultáneos y más de 8.000 reseñas con calificación Extremadamente Positiva, el juego dirigido por Fuyuki Hayashi se convirtió en la sorpresa viral de cierre de año."
+      ]
+    },
+    {
+      "id": "ggst-nexus-2026",
+      "tag": "Fighting Games • Actualización",
+      "title": "Guilty Gear -Strive- estrena hoy el nuevo modo de control NEXUS",
+      "summary": "Arc System Works suma una alternativa intuitiva para encadenar combos y estrategias rápidas sin reemplazar el esquema clásico.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Arc System Works lanza hoy jueves 10 de diciembre el nuevo tipo de control NEXUS para Guilty Gear -Strive-, pensado para que quienes recién arrancan puedan ejecutar secuencias ofensivas y defensivas veloces con pulsaciones repetidas.",
+        "Quienes prefieran la experiencia tradicional pueden seguir usando el modo CLASSIC sin cambios, manteniendo intacto el techo competitivo del juego."
+      ]
+    },
+    {
+      "id": "dawn-of-war-iv-ventas",
+      "tag": "Estrategia • PC",
+      "title": "Warhammer 40,000: Dawn of War IV encabeza las ventas semanales de Steam",
+      "summary": "A una semana de su salida, el regreso al RTS clásico de KING Art con más de 70 misiones y el debut del Adeptus Mechanicus lidera el ranking global.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "El regreso a las raíces del género RTS le funcionó de maravilla a Warhammer 40,000: Dawn of War IV, que ocupa el puesto #1 en el ranking semanal de ingresos de Steam.",
+        "Con más de 70 misiones de campaña, cuatro facciones jugables —incluyendo el estreno del Adeptus Mechanicus— y la vuelta del clásico modo Last Stand, el título de KING Art ya supera las 14.000 reseñas."
+      ]
+    }
+  ],
+  "recommended": [
+    {
+      "badge": "Juego del Momento",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "appId": 2272360,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1624417/757efa668cb13fc541bd8d2f031f1a86320e7007/capsule_616x353.jpg",
+      "genre": "Estrategia RTS",
+      "reason": "#1 semanal en Steam tras su estreno: 70+ misiones, cuatro facciones y el regreso de Last Stand.",
+      "steamUrl": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "badge": "Indie Recién Salido",
+      "title": "Drunken Goddess Reflux",
+      "appId": 4150720,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg",
+      "genre": "Indie / Arcade",
+      "reason": "Salió el 8/12 y ya superó las 500.000 copias con reseñas Extremadamente Positivas.",
+      "steamUrl": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "badge": "Simulación Física",
+      "title": "Dirt Town",
+      "appId": 5275590,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
+      "genre": "Simulación Co-op",
+      "reason": "96% Extremadamente Positivas: excavá, armá circuitos off-road con amigos y aprovechá el -20%.",
+      "steamUrl": "https://store.steampowered.com/app/5275590/"
+    },
+    {
+      "badge": "Co-op Caótico",
+      "title": "Dumpster Gang",
+      "appId": 2870790,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+      "genre": "Acción Co-op",
+      "reason": "Recién lanzado con 95% de reseñas positivas y descuento del -15% en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/2870790/Dumpster_Gang/"
+    },
+    {
+      "badge": "ARPG",
+      "title": "Path of Exile 2",
+      "appId": 2694490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
+      "genre": "Action RPG",
+      "reason": "Mañana 11 de diciembre llega su versión 1.0 definitiva; ideal para preparar personaje.",
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+      "badge": "Gestión / Roguelite",
+      "title": "Cult of the Lamb",
+      "appId": 1313140,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg",
+      "genre": "Roguelite",
+      "reason": "96% Extremadamente Positivas; mezcla adictiva de mazmorras y gestión de secta.",
+      "steamUrl": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/"
+    },
+    {
+      "badge": "Clásico Moderno",
+      "title": "Balatro",
+      "appId": 2379780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
+      "genre": "Deckbuilder",
+      "reason": "96% Extremadamente Positivas; imposible jugar una sola partida de este roguelike de póker.",
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "G",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "Z",
+        "E",
+        "L",
+        "D",
+        "A",
+        "#",
+        "S",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "U",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "I",
+        "N",
+        "D",
+        "I",
+        "E",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "G",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "I",
+        "D",
+        "O",
+        "O",
+        "M",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "S",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "0,5": "5",
+      "2,1": "1",
+      "2,3": "2",
+      "2,7": "4",
+      "4,3": "3",
+      "6,4": "6",
+      "6,5": "7"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Saga de Nintendo nominada con Ocarina of Time (5)",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "num": "3",
+        "text": "Juego independiente como Balatro o Hades (5)",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "num": "6",
+        "text": "Clásico shooter infernal de id Software (4)",
+        "row": 6,
+        "col": 4
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "2",
+        "text": "Hermano de Mario, maestro de las mansiones (5)",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "num": "4",
+        "text": "Plataforma de Valve con ofertas diarias (5)",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "num": "5",
+        "text": "Saga de Rockstar que lidera los TGA 2026 (3)",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": "7",
+        "text": "Sigla en inglés de banda sonora original (3)",
+        "row": 6,
+        "col": 5
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "RWITCHERJP",
+      "PHVENJJDZL",
+      "BALATRORWE",
+      "UVWWFORYSH",
+      "BQRUSTEAMA",
+      "CHODKMPAMD",
+      "SEPICMKNIE",
+      "NKSMBLZMTS",
+      "HZZELDAGDP",
+      "ILDIEOAMPN"
+    ],
+    "words": [
+      "WITCHER",
+      "BALATRO",
+      "STEAM",
+      "EPIC",
+      "HADES",
+      "ZELDA"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Salió en 2015 y ganó el Juego del Año.",
+      "Su protagonista es un brujo cazador de monstruos llamado Geralt de Rivia.",
+      "Hoy los rumores dicen que podría ser el primer Juego Misterioso de Epic."
+    ],
+    "answer": "The Witcher 3: Wild Hunt",
+    "accepted": [
+      "the witcher 3",
+      "witcher 3",
+      "the witcher 3 wild hunt"
+    ]
+  }
+}

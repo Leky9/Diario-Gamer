@@ -1,0 +1,426 @@
+{
+  "id": "2026-12-11",
+  "editionNumber": "Edición N.º 3",
+  "dateLabel": "Viernes 11 de diciembre de 2026",
+  "trending": [
+    "TGA 2026 Ganadores",
+    "Skull and Bones Gratis",
+    "Path of Exile 2 v1.0",
+    "Cyberpunk -70%",
+    "Banger OST"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "appId": 2853730,
+    "coverUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-first-mystery-game-of-2026.jpg",
+    "until": "Primer Juego Misterioso • Gratis hasta el 17/12",
+    "description": "RPG naval en mundo abierto ambientado en el Océano Índico. Incluye el Legendary Kingpin Boost con tres barcos equipados y recursos de endgame.",
+    "claimUrl": "https://store.epicgames.com/free-games"
+  },
+  "ost": {
+    "track": "Life Will Change",
+    "game": "Persona 5",
+    "composer": "Shoji Meguro",
+    "vibe": "Acid Jazz / Funk",
+    "note": "El himno de los Ladrones Fantasma: imposible escucharlo sin querer salir a dar un golpe maestro.",
+    "listenUrl": "https://www.youtube.com/watch?v=f1wxY_WgblI"
+  },
+  "steamDeals": [
+    {
+      "title": "Dying Light 2: Reloaded",
+      "appId": 534380,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$59.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/"
+    },
+    {
+      "title": "Warhammer 40,000: Darktide",
+      "appId": 1361210,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$39.99",
+      "newPrice": "$9.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/"
+    },
+    {
+      "title": "Warhammer 40K: Rogue Trader",
+      "appId": 2186680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$49.99",
+      "newPrice": "$12.49",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/"
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "appId": 1091500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$59.99",
+      "newPrice": "$17.99",
+      "ends": "Oferta destacada",
+      "steamUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "appId": 3764200,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+      "discount": "-43%",
+      "oldPrice": "$69.99",
+      "newPrice": "$39.89",
+      "ends": "Hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/3764200/"
+    }
+  ],
+  "news": [
+    {
+      "id": "tga-2026-ganadores",
+      "tag": "The Game Awards 2026 • Ganadores",
+      "title": "GTA VI arrasa en The Game Awards 2026 y se queda con el Juego del Año",
+      "summary": "El gigante de Rockstar ganó Juego del Año, Dirección, Narrativa, Diseño Sonoro y Mejor Actuación para Manni L. Perez (Lucía), mientras Zelda: Ocarina of Time y Mina the Hollower también festejaron.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min",
+      "image": "./assets/tga-stage.jpg",
+      "imageCaption": "Grand Theft Auto VI se consagró como el gran ganador de la noche en Los Ángeles.",
+      "body": [
+        "La 13.ª edición de The Game Awards en el Peacock Theater de Los Ángeles tuvo un claro protagonista: Grand Theft Auto VI se consagró como Juego del Año y sumó además las estatuillas a Mejor Dirección, Mejor Narrativa, Mejor Diseño Sonoro y Mejor Actuación para Manni L. Perez en el papel de Lucía.",
+        "En el resto de las ternas principales, The Legend of Zelda: Ocarina of Time se llevó Mejor Dirección de Arte, The Blood of Dawnwalker ganó Mejor RPG y Big Walk se quedó con Mejor Multijugador.",
+        "En la escena independiente, Mina the Hollower ganó Mejor Juego Indie y Orbitals se llevó el premio a Mejor Debut Indie."
+      ]
+    },
+    {
+      "id": "tga-2026-anuncios",
+      "tag": "The Game Awards 2026 • Anuncios",
+      "title": "Ace Attorney: Next Chapter y Star Wars KOTOR Remake sacuden la gala de anuncios",
+      "summary": "Shu Takumi confirmó el regreso de Phoenix Wright para cerrar el evento, junto con nuevo gameplay del remake de KOTOR, fecha para Humankind II y beta abierta de Monster Hunter Wilds: Ascendance.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "3 min",
+      "image": "./assets/gaming-setup.jpg",
+      "imageCaption": "Una noche cargada de anuncios mundiales y regresos esperados.",
+      "body": [
+        "El cierre de The Game Awards 2026 dejó una de las mayores sorpresas de la noche: Shu Takumi presentó un teaser oficial de Ace Attorney: Next Chapter, confirmando que una nueva entrega principal con Phoenix Wright está en marcha.",
+        "También se mostró un nuevo adelanto con gameplay de Star Wars: Knights of the Old Republic Remake al ritmo del icónico tema de la Fuerza, mientras que Humankind II fijó su fecha de estreno para el 16 de marzo y Monster Hunter Wilds: Ascendance habilitó su beta abierta hasta el 14 de diciembre.",
+        "La transmisión sumó además novedades de The Witcher 4, The Fall of Sil Myrrha (de los creadores de Chants of Sennaar) y Besiege Together."
+      ]
+    },
+    {
+      "id": "poe2-v1-lanzamiento",
+      "tag": "ARPG • Estreno Hoy",
+      "title": "Path of Exile 2 lanza hoy su versión 1.0 y pasa a ser gratis para jugar",
+      "summary": "A las 16:00 (ARG) arranca la versión completa free-to-play en PC, Steam, Mac, Epic, PS5 y Xbox Series con los Actos 5 y 6, las clases Duelist y Shadow y la liga Conquerors of Wraeclast.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Grinding Gear Games da el salto definitivo hoy viernes 11 de diciembre a las 16:00 (hora argentina): Path of Exile 2 deja el Acceso Anticipado y se convierte en free-to-play en todas las plataformas.",
+        "La actualización 1.0 suma los Actos 5 y 6 con 24 zonas y 18 jefes nuevos, las clases Duelist y Shadow (con dos Ascendencias cada una), espadas y dagas, 25 logros en Steam y la nueva liga de desafío Conquerors of Wraeclast."
+      ]
+    },
+    {
+      "id": "epic-skull-and-bones",
+      "tag": "PC • Regalos Navideños",
+      "title": "Skull and Bones Deluxe Edition es el primer Juego Misterioso de Epic Games",
+      "summary": "A pesar de los rumores previos sobre The Witcher 3, Epic desbloqueó gratis el RPG naval de Ubisoft con el Legendary Kingpin Boost hasta el 17 de diciembre.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Epic Games Store inauguró su maratón festiva de fin de año con Skull and Bones Deluxe Edition disponible gratis hasta el próximo jueves 17 de diciembre.",
+        "Esta edición incluye el Legendary Kingpin Boost, que desbloquea tres barcos equipados y recursos iniciales para encarar actividades de endgame en el Océano Índico. La promoción navideña de Epic continuará con nuevos regalos hasta el 7 de enero de 2027."
+      ]
+    },
+    {
+      "id": "mina-the-hollower-indie",
+      "tag": "Indie • TGA 2026",
+      "title": "Mina the Hollower corona su gran año tras ganar Mejor Juego Indie",
+      "summary": "La aventura pixel art de los creadores de Shovel Knight superó a Mewgenics, Cairn, Big Walk y Denshattack! en The Game Awards 2026.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "2 min",
+      "body": [
+        "Yacht Club Games volvió a demostrar por qué es referente del pixel art moderno: Mina the Hollower se alzó anoche con el premio a Mejor Juego Independiente en The Game Awards 2026.",
+        "Lanzado en mayo, el título combina exploración interconectada, un combate exigente con ADN souls-like usando el látigo Nightstar y la habilidad de excavar bajo tierra, además de una banda sonora chiptune elogiada por toda la comunidad."
+      ]
+    }
+  ],
+  "recommended": [
+    {
+      "badge": "Juego del Momento",
+      "title": "Path of Exile 2",
+      "appId": 2694490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg",
+      "genre": "ARPG Free-to-Play",
+      "reason": "Estrena hoy su v1.0 gratis para todos con Actos 5 y 6, Duelist, Shadow y nueva liga.",
+      "steamUrl": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+      "badge": "Indie Premiado",
+      "title": "Mina the Hollower",
+      "appId": 1875580,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg",
+      "genre": "Acción / Pixel Art",
+      "reason": "Ganador a Mejor Indie en TGA 2026, de los creadores de Shovel Knight.",
+      "steamUrl": "https://store.steampowered.com/app/1875580/Mina_the_Hollower/"
+    },
+    {
+      "badge": "Ganga al -90%",
+      "title": "Dying Light 2 Stay Human",
+      "appId": 534380,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+      "genre": "Supervivencia / Parkour",
+      "reason": "Edición Reloaded a solo $5.99 en Steam (-90%), ideal para el fin de semana en co-op.",
+      "steamUrl": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/"
+    },
+    {
+      "badge": "CRPG Táctico",
+      "title": "Warhammer 40K: Rogue Trader",
+      "appId": 2186680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+      "genre": "RPG por Turnos",
+      "reason": "Cientos de horas de rol profundo en el universo Warhammer 40k al -75%.",
+      "steamUrl": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/"
+    },
+    {
+      "badge": "Mundo Abierto",
+      "title": "Cyberpunk 2077",
+      "appId": 1091500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+      "genre": "RPG / Acción",
+      "reason": "Al -70% ($17.99) en Steam, Night City en su mejor versión.",
+      "steamUrl": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    },
+    {
+      "badge": "Survival Horror",
+      "title": "Resident Evil Requiem",
+      "appId": 3764200,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+      "genre": "Survival Horror",
+      "reason": "Nominado a GOTY 2026 en TGA y con 43% de descuento hasta el 17/12.",
+      "steamUrl": "https://store.steampowered.com/app/3764200/"
+    },
+    {
+      "badge": "Clásico Moderno",
+      "title": "Balatro",
+      "appId": 2379780,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/header.jpg",
+      "genre": "Deckbuilder Roguelike",
+      "reason": "96% Extremadamente Positivas; imposible jugar una sola partida.",
+      "steamUrl": "https://store.steampowered.com/app/2379780/Balatro/"
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "M",
+        "I",
+        "N",
+        "A",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "E",
+        "P",
+        "I",
+        "C",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "X",
+        "O",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "U",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "S",
+        "T",
+        "E",
+        "A",
+        "M",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "G",
+        "T",
+        "A",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "1,2": "1",
+      "1,4": "2",
+      "2,4": "3",
+      "2,5": "4",
+      "5,4": "5",
+      "5,8": "6",
+      "6,6": "7"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Ganadora a Mejor Indie en TGA 2026: ___ the Hollower (4)",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "num": "3",
+        "text": "Tienda que regala Skull and Bones Deluxe Edition (4)",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": "5",
+        "text": "Plataforma de Valve con ofertas como Cyberpunk al -70% (5)",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "num": "7",
+        "text": "Saga que ganó el GOTY 2026 con su sexta entrega (3)",
+        "row": 6,
+        "col": 6
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "2",
+        "text": "Nuevo esquema de control de Guilty Gear -Strive- (5)",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "num": "4",
+        "text": "Sigla de Path of Exile, hoy estrena su v1.0 gratis (3)",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "num": "6",
+        "text": "Clásico personaje de Nintendo (5)",
+        "row": 5,
+        "col": 8
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "PEEXILEDJJ",
+      "XMUNEUGNTZ",
+      "GGTAVIPGXW",
+      "KXEPLEUVYM",
+      "CJIZSKULLI",
+      "LZJBLIYZJN",
+      "KOTORXFWEA",
+      "GUTFJPPXLN",
+      "MPGZELDAMK",
+      "UCQJZYPHWZ"
+    ],
+    "words": [
+      "EXILE",
+      "GTAVI",
+      "SKULL",
+      "KOTOR",
+      "MINA",
+      "ZELDA"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Anoche gané el premio a Mejor Juego Indie en The Game Awards 2026.",
+      "Me crearon los autores de Shovel Knight.",
+      "Me muevo cavando bajo tierra y ataco con mi látigo Nightstar."
+    ],
+    "answer": "Mina the Hollower",
+    "accepted": [
+      "mina the hollower",
+      "mina"
+    ]
+  }
+}

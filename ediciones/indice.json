@@ -1,0 +1,20 @@
+[
+  {
+    "id": "2026-12-11",
+    "editionNumber": "Edición N.º 3",
+    "dateLabel": "Viernes 11 de diciembre de 2026",
+    "file": "2026-12-11.json"
+  },
+  {
+    "id": "2026-12-10",
+    "editionNumber": "Edición N.º 2",
+    "dateLabel": "Jueves 10 de diciembre de 2026",
+    "file": "2026-12-10.json"
+  },
+  {
+    "id": "2026-12-09",
+    "editionNumber": "Edición N.º 1",
+    "dateLabel": "Miércoles 9 de diciembre de 2026",
+    "file": "2026-12-09.json"
+  }
+]
