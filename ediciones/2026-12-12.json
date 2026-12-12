@@ -1,0 +1,630 @@
+{
+  "id": "2026-12-12",
+  "editionNumber": 4,
+  "dateLabel": "Sábado 12 de diciembre de 2026",
+  "trending": [
+    "#Silksong Sea of Sorrow",
+    "#Stage Tour 95 Canciones",
+    "#Steam Free Weekend",
+    "#Drunken Goddess 24K",
+    "#Steam Winter Sale"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "originalPrice": "$59.99",
+    "until": "Gratis hasta el jueves 17/12 (13:00 AR)",
+    "description": "Primer Juego Misterioso navideño de Epic Games Store: incluye el Legendary Kingpin Boost con tres barcos equipados para arrancar directo en alta mar.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Wizard with a Gun",
+      "appId": 1150530,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150530/header.jpg",
+      "discount": "-80%",
+      "oldPrice": "$24.99",
+      "newPrice": "$4.99",
+      "ends": "Hasta el 17/12 (+ prueba gratis)",
+      "steamUrl": "https://store.steampowered.com/app/1150530/Wizard_with_a_Gun/"
+    },
+    {
+      "title": "ARK: Survival Ascended",
+      "appId": 2399830,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2399830/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$44.99",
+      "newPrice": "$11.24",
+      "ends": "Gratis para probar hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/"
+    },
+    {
+      "title": "Abyssus",
+      "appId": 1721110,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1721110/header.jpg",
+      "discount": "-50%",
+      "oldPrice": "$24.99",
+      "newPrice": "$12.49",
+      "ends": "Hasta el 17/12 (+ prueba gratis)",
+      "steamUrl": "https://store.steampowered.com/app/1721110/Abyssus/"
+    },
+    {
+      "title": "Descenders Next",
+      "appId": 2375530,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2375530/header.jpg",
+      "discount": "-50%",
+      "oldPrice": "$29.99",
+      "newPrice": "$14.99",
+      "ends": "Hasta el 17/12 (+ prueba gratis)",
+      "steamUrl": "https://store.steampowered.com/app/2375530/Descenders_Next/"
+    },
+    {
+      "title": "Palworld",
+      "appId": 1623730,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
+      "discount": "-30%",
+      "oldPrice": "$29.99",
+      "newPrice": "$20.99",
+      "ends": "Hasta el 17/12 (95% Positivas)",
+      "steamUrl": "https://store.steampowered.com/app/1623730/Palworld/"
+    }
+  ],
+  "ost": {
+    "track": "Lace",
+    "game": "Hollow Knight: Silksong",
+    "composer": "Christopher Larkin",
+    "why": "Cuerdas veloces y duelo coreografiado al milímetro: uno de los temas de jefe más electrizantes que volvió a sonar fuerte con el estreno gratuito de Sea of Sorrow.",
+    "listenUrl": "https://www.youtube.com/watch?v=dpkmeY0V36Y"
+  },
+  "news": [
+    {
+      "id": "silksong-sea-of-sorrow",
+      "tag": "Lanzamiento • Expansión Gratis",
+      "title": "Hollow Knight: Silksong estrena gratis Sea of Sorrow en todas las plataformas",
+      "summary": "Team Cherry sorprendió ayer con la llegada sin costo de su expansión marítima para PC, consolas y Switch 2, acompañada de un descuento del 25% en el juego base.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "body": [
+        "Team Cherry volvió a hacer gala de su política histórica con la comunidad: ayer viernes 11 de diciembre publicó sin costo adicional Sea of Sorrow, la gran expansión marítima para Hollow Knight: Silksong, disponible simultáneamente en PC, Mac, Linux, PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch y Nintendo Switch 2.",
+        "Lejos de ser un simple agregado cosmético o un modo desafío aislado, Sea of Sorrow abre una nueva región completa por encima y por debajo del océano olvidado de Pharloom. Quienes ya dominaban las rutas de Telalejana se encuentran ahora navegando entre islas azotadas por la sal, fortalezas abandonadas y cavernas sumergidas bajo las olas.",
+        {
+          "type": "image",
+          "src": "https://preview.redd.it/the-manual-actually-has-new-sea-of-sorrow-artwork-v0-9yyh4bomj01i1.jpeg?width=640&crop=smart&auto=webp&s=64b04c2e7222cd9f8d228e495057c9daf6275277",
+          "caption": "Arte promocional de Sea of Sorrow, la expansión gratuita que amplía el mapa de Pharloom."
+        },
+        "El estudio australiano explicó que dedicó el año entero a llenar esta travesía de personajes excéntricos, jefes épicos con patrones inéditos y nuevas herramientas pensadas para el movimiento ágil de Hornet. A nivel técnico, el parche también migró el manejo de controles al Unity Input System para mejorar la respuesta con mandos modernos y sumó ajustes de traducción.",
+        "Uno de los puntos más celebrados por los fanáticos en las primeras horas tras el estreno es la música original compuesta por Christopher Larkin. El compositor australiano volvió a escribir piezas orquestales cargadas de melancolía y tensión marítima que acompañan tanto la exploración silenciosa de los abismos como los enfrentamientos de ritmo frenético.",
+        "Para quienes todavía no habían dado el salto al reino de Pharloom, el lanzamiento vino acompañado de un descuento del 25% en Steam —dejando el juego base en 19,99 dólares— y verificación completa en Steam Deck. En apenas unas horas, miles de jugadores regresaron a sus partidas guardadas para descubrir hasta el último secreto bajo el mar."
+      ]
+    },
+    {
+      "id": "stage-tour-lanzamiento",
+      "tag": "Ritmo • Guitar Hero",
+      "title": "Stage Tour debuta con 95 canciones y busca revivir la fiebre de las guitarras plásticas",
+      "summary": "Veteranos de RedOctane, Neversoft y Harmonix lanzaron el heredero espiritual de Guitar Hero con campaña roguelite y soporte tanto para instrumentos como para teclado y mando.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.dlcompare.com/others_jpg/upload/news/image/stage-tour-launch-90-songs-modes-bc1ac7ac-image-95017c79b.jpg.webp",
+      "image": "https://cdn.dlcompare.com/others_jpg/upload/news/image/stage-tour-launch-90-songs-modes-bc1ac7ac-image-95017c79b.jpg.webp",
+      "body": [
+        "Durante más de una década, los fanáticos de Guitar Hero y Rock Band mantuvieron viva la escena a fuerza de mods comunitarios y periféricos de segunda mano. Esa espera terminó esta semana con el lanzamiento oficial de Stage Tour en PC, PlayStation 5, Xbox Series X|S y Nintendo Switch 2.",
+        "Detrás del proyecto está RedOctane Games, un equipo integrado por desarrolladores veteranos de la RedOctane original, Neversoft y Harmonix junto a referentes de la comunidad moderna de juegos de ritmo. El objetivo declarado desde su presentación fue claro: recuperar la mística de tocar en banda en el living sin quedar atrapado en el pasado.",
+        "El paquete de lanzamiento sorprende por su volumen de contenido: incluye 95 canciones con licencia oficial que abarcan seis décadas de música, desde clásicos de los setenta como Boston hasta propuestas contemporáneas como Polyphia o Two Door Cinema Club. A eso se suman más de 180 guitarras auténticas de Gibson, Epiphone y Kramer desbloqueables dentro del juego y más de 50 integrantes personalizables para armar tu banda.",
+        "La gran novedad jugable es su modo Tour con estructura roguelite, donde cada gira cambia modificadores, recompensas y desafíos en vivo para cuatro jugadores en cooperativo local u online con crossplay. Y para quienes no tienen guitarra o batería plástica a mano, el Modo Arcade adapta los carriles de notas de forma nativa al gamepad tradicional o al teclado de PC."
+      ]
+    },
+    {
+      "id": "steam-6-pruebas-gratis",
+      "tag": "PC • Steam",
+      "title": "Steam activa 6 pruebas gratuitas de fin de semana y estrena Task Bar Deads",
+      "summary": "Palworld, ARK: Survival Ascended, Wizard with a Gun, Abyssus y Descenders Next se pueden jugar gratis estos días con descuentos de hasta el 80%.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://i.ytimg.com/vi/p-rPsA18j8c/mqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/p-rPsA18j8c/mqdefault.jpg",
+      "body": [
+        "El fin de semana arrancó movido en la tienda de Valve con seis pruebas gratuitas simultáneas pensadas para todos los gustos. Hasta el lunes 14 de diciembre podés descargar y jugar sin costo completo a Palworld —que mantiene un 95% de reseñas positivas y bajó un 30% a 20,99 dólares—, el sandbox cooperativo Wizard with a Gun (al 80% de descuento por 4,99 dólares), el roguelike submarino Abyssus, el título de deportes extremos Descenders Next y Real VR Fishing.",
+        "A ese quinteto se suma ARK: Survival Ascended, cuya prueba gratuita y rebaja del 75% se extenderán tres días más, hasta el jueves 17 de diciembre. Es una oportunidad ideal para testear el rendimiento de Unreal Engine 5 en tu PC antes de comprometerte con la compra definitiva.",
+        "Por si fuera poco, ayer viernes también debutó en Acceso Anticipado gratuito Task Bar Deads de Royue Games: un curioso RPG de supervivencia zombi en pixel art diseñado para correr en una franja angosta justo arriba de la barra de tareas de Windows mientras trabajás, estudiás o mirás videos, con árboles de habilidades y botín intercambiable en el mercado de Steam."
+      ]
+    },
+    {
+      "id": "drunken-goddess-24k",
+      "tag": "Fenómeno Indie • Steam",
+      "title": "Drunken Goddess Reflux supera las 24.000 reseñas en Steam con 97% de aprobación",
+      "summary": "El roguelite de ruleta rusa etílica en un bar infernal se convirtió en uno de los fenómenos virales más explosivos de diciembre.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.dlcompare.com/others_jpg/upload/news/image/en-drunken-goddess-reflux-the-5-6bd791d7-image-6bd791c6.jpg.webp",
+      "image": "https://cdn.dlcompare.com/others_jpg/upload/news/image/en-drunken-goddess-reflux-the-5-6bd791d7-image-6bd791c6.jpg.webp",
+      "body": [
+        "Lo que empezó como un video musical viral titulado Demon's Shot —que acumuló cuatro millones de visualizaciones en apenas cinco días— terminó convirtiéndose en el fenómeno indie más comentado de esta semana en PC. Estrenado el 8 de diciembre por Alliance Arts y WHO YOU, Drunken Goddess Reflux ya superó las 24.000 reseñas en Steam manteniendo un 97% de calificaciones positivas.",
+        "La premisa mezcla la tensión psicológica de juegos como Buckshot Roulette con estética anime expresiva y humor negro: en el bar infernal Pandemonium, te sentás frente a un demonio obsesivo para jugar una ruleta rusa de tragos donde cada ronda altera las reglas de la mesa. Cuanto más bebido está el tablero, más trucos sucios podés desplegar para sobrevivir sin entregar tu alma.",
+        "Curiosamente, el estudio había cancelado su demo pública en octubre ante el temor de clones generados con inteligencia artificial, reemplazándola por pruebas cerradas que dispararon todavía más la expectativa hasta superar el medio millón de listas de deseados antes del lanzamiento."
+      ]
+    },
+    {
+      "id": "winter-sale-y-ps-plus",
+      "tag": "Ofertas • Calendario",
+      "title": "Valve confirma las fechas de la Steam Winter Sale 2026 y PlayStation Plus renueva diciembre",
+      "summary": "La gran rebaja invernal de Steam durará 18 días del 17 de diciembre al 4 de enero, mientras Sony entrega Tony Hawk's Pro Skater 3+4 y Amnesia: The Bunker.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030670/99e0506023aee8b4e0f363235c8615683becbbba/header.jpg",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5030670/99e0506023aee8b4e0f363235c8615683becbbba/header.jpg",
+      "body": [
+        "Con diciembre avanzando hacia la recta final, conviene ir preparando la lista de deseados: Valve confirmó oficialmente que la Steam Winter Sale 2026 se celebrará del jueves 17 de diciembre al lunes 4 de enero de 2027, convirtiéndose en el evento de descuentos más largo del calendario anual con 18 días completos de rebajas.",
+        "En paralelo, los suscriptores de PlayStation Plus ya pueden sumar a su biblioteca los juegos mensuales de diciembre —disponibles hasta el 4 de enero— encabezados por Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y el inquietante survival horror en primera persona Amnesia: The Bunker.",
+        "Si a eso se suma la campaña diaria de juegos misteriosos en Epic Games Store que arranca el mismo 17 de diciembre, las próximas tres semanas prometen ser las más cargadas del año para ampliar bibliotecas en PC y consolas sin gastar de más."
+      ]
+    }
+  ],
+  "games": [
+    {
+      "title": "Hollow Knight: Silksong",
+      "appId": 1030300,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • Switch 2 • Consoles",
+      "description": "Acaba de recibir gratis la expansión marítima Sea of Sorrow y está al -25% ($19.99) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-3240 / AMD FX-4300",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 560 Ti / Radeon HD 7750",
+          "storage": "8 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-3470 / AMD Ryzen 3 1200",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 1050 / Radeon R9 280",
+          "storage": "8 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Wizard with a Gun",
+      "appId": 1150530,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150530/header.jpg",
+      "category": "Co-op en Oferta (-80%)",
+      "platforms": "PC • Steam Deck • Consoles",
+      "description": "Sandbox mágico de supervivencia para 1 a 4 jugadores con prueba gratis este finde y rebaja histórica a $4.99.",
+      "steamUrl": "https://store.steampowered.com/app/1150530/Wizard_with_a_Gun/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-4160 / AMD FX-4350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 660 / Radeon HD 7850",
+          "storage": "2 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1600",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 970 / Radeon RX 570",
+          "storage": "2 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Palworld",
+      "appId": 1623730,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
+      "category": "Supervivencia (95% Pos.)",
+      "platforms": "PC • Xbox • PS5",
+      "description": "95% Extremadamente Positivas en casi 200.000 reseñas; gratis para probar hasta el lunes y al -30%.",
+      "steamUrl": "https://store.steampowered.com/app/1623730/Palworld/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-3570K",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 1050 (2 GB)",
+          "storage": "40 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i9-9900K",
+          "ram": "32 GB RAM",
+          "gpu": "NVIDIA GeForce RTX 2070",
+          "storage": "40 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt",
+      "appId": 292030,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
+      "category": "RPG Imprescindible",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Referente absoluto del RPG de mundo abierto, ideal para rejugar mientras se acerca The Witcher 4.",
+      "steamUrl": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD A10-5800K",
+          "ram": "6 GB RAM",
+          "gpu": "NVIDIA GTX 660 / Radeon HD 7870",
+          "storage": "50 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-3770 / AMD FX-8350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 770 / Radeon R9 290",
+          "storage": "50 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Terraria",
+      "appId": 105600,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg",
+      "category": "Clásico Sandbox",
+      "platforms": "PC • Móvil • Consoles",
+      "description": "97% Extremadamente Positivas en más de un millón de reseñas: aventura, construcción y jefes infinitos.",
+      "steamUrl": "https://store.steampowered.com/app/105600/Terraria/",
+      "specs": {
+        "min": {
+          "os": "Windows XP/7/10",
+          "cpu": "2.0 GHz",
+          "ram": "2.5 GB RAM",
+          "gpu": "128 MB VRAM, Shader Model 2.0+",
+          "storage": "200 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Dual Core 3.0 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "256 MB VRAM, Shader Model 2.0+",
+          "storage": "200 MB"
+        }
+      }
+    },
+    {
+      "title": "Outer Wilds",
+      "appId": 753640,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/753640/header.jpg",
+      "category": "Exploración Espacial",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Un sistema solar atrapado en un bucle de 22 minutos que solo podés resolver con curiosidad.",
+      "steamUrl": "https://store.steampowered.com/app/753640/Outer_Wilds/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-2300 / AMD FX-4350",
+          "ram": "6 GB RAM",
+          "gpu": "NVIDIA GTX 660 / Radeon HD 7870",
+          "storage": "8 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600X",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / Radeon RX 580",
+          "storage": "8 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Disco Elysium - The Final Cut",
+      "appId": 632470,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg",
+      "category": "Clásico Moderno RPG",
+      "platforms": "PC • Switch • Consoles",
+      "description": "La cumbre del RPG narrativo contemporáneo: un detective amnésico y 24 voces en su cabeza.",
+      "steamUrl": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core 2 Duo",
+          "ram": "2 GB RAM",
+          "gpu": "DirectX 11 compatible 512 MB",
+          "storage": "20 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7 / equivalente",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 o equivalente",
+          "storage": "20 GB SSD"
+        }
+      }
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "P",
+        "#",
+        "#",
+        "#",
+        "P",
+        "H",
+        "A",
+        "R",
+        "L",
+        "O",
+        "O",
+        "M"
+      ],
+      [
+        "A",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "L",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#",
+        "H",
+        "O",
+        "R",
+        "N",
+        "E",
+        "T"
+      ],
+      [
+        "W",
+        "I",
+        "T",
+        "H",
+        "E",
+        "R",
+        "#",
+        "#",
+        "K",
+        "#",
+        "#",
+        "E"
+      ],
+      [
+        "O",
+        "#",
+        "#",
+        "#",
+        "F",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#",
+        "#",
+        "R"
+      ],
+      [
+        "R",
+        "#",
+        "S",
+        "I",
+        "L",
+        "K",
+        "S",
+        "O",
+        "N",
+        "G",
+        "#",
+        "R"
+      ],
+      [
+        "L",
+        "#",
+        "T",
+        "#",
+        "U",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#",
+        "A"
+      ],
+      [
+        "D",
+        "#",
+        "E",
+        "#",
+        "X",
+        "#",
+        "#",
+        "#",
+        "#",
+        "B",
+        "#",
+        "R"
+      ],
+      [
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "S",
+        "#",
+        "I"
+      ],
+      [
+        "#",
+        "#",
+        "M",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#",
+        "A"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "N",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "0,0": "1",
+      "0,4": "2",
+      "0,8": "3",
+      "2,4": "4",
+      "2,6": "5",
+      "2,11": "6",
+      "3,0": "7",
+      "5,2": "8",
+      "5,9": "9"
+    },
+    "cluesH": [
+      {
+        "num": "2",
+        "text": "Reino embrujado donde transcurre la aventura de Hornet (8)",
+        "row": 0,
+        "col": 4
+      },
+      {
+        "num": "5",
+        "text": "Cazadora letal que protagoniza la expansión Sea of Sorrow (6)",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "num": "7",
+        "text": "Efecto clásico de RPG (no confundir con The Witcher) (6)",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": "8",
+        "text": "Secuela de Team Cherry que ayer lanzó la expansión gratuita Sea of Sorrow (8)",
+        "row": 5,
+        "col": 2
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "1",
+        "text": "Juego de supervivencia y captura con 95% de reseñas positivas y prueba gratis (8)",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": "3",
+        "text": "Apellido del compositor de la banda sonora de Hollow Knight: Silksong (6)",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "num": "4",
+        "text": "Subtítulo del roguelite de ruleta rusa que superó las 24.000 reseñas (6)",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": "6",
+        "text": "Clásico sandbox 2D con más de 97% de reseñas positivas en Steam (8)",
+        "row": 2,
+        "col": 11
+      },
+      {
+        "num": "8",
+        "text": "Plataforma que inicia su Winter Sale de 18 días el 17 de diciembre (5)",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": "9",
+        "text": "Marca clásica de guitarras presente entre los 180 modelos de Stage Tour (6)",
+        "row": 5,
+        "col": 9
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "EODBERTKGEMXWV",
+      "BXPALWORLDKCMI",
+      "RUQDMOOLRAHPAT",
+      "RUMTJPOMKCOMKY",
+      "DEOZSFAYBPBZQO",
+      "RDFTAIZICUPKJS",
+      "AWQLEILVSKBYXU",
+      "ZYMSUGRKIEPIPS",
+      "INDAAXAASINIIS",
+      "WWITUYUTROPMOY",
+      "XRRKWYRGSRNSAB",
+      "MVIARDHRZKEGYA",
+      "BTHZGAONZSHTAM",
+      "XODYSLLSQXLRSZ"
+    ],
+    "words": [
+      "SILKSONG",
+      "PHARLOOM",
+      "STAGETOUR",
+      "PALWORLD",
+      "ABYSSUS",
+      "LARKIN",
+      "WIZARD",
+      "TERRARIA",
+      "AMNESIA",
+      "REFLUX"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Originalmente nací como un DLC planeado para un metroidvania indie de 2017, pero crecí tanto que me convertí en una secuela completa lanzada en 2025.",
+      "Ayer recibí gratis la expansión Sea of Sorrow para explorar islas y cavernas bajo el océano olvidado de Pharloom.",
+      "Mi protagonista se llama Hornet y mi banda sonora corre por cuenta de Christopher Larkin."
+    ],
+    "answer": "Hollow Knight: Silksong",
+    "accepted": [
+      "hollow knight: silksong",
+      "hollow knight silksong",
+      "silksong"
+    ]
+  }
+}
