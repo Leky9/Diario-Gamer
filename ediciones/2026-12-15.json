@@ -1,0 +1,1053 @@
+{
+  "id": "2026-12-15",
+  "editionNumber": 7,
+  "dateLabel": "Martes 15 de diciembre de 2026",
+  "trending": [
+    "#TGA2026Record",
+    "#ArmoredCoreVigil",
+    "#DeadRisingWreckoning",
+    "#Frostpunk2TheSurge",
+    "#SteamWinterSale"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "originalPrice": "$59.99",
+    "until": "Gratis hasta el jueves 17/12 (13:00 AR)",
+    "description": "Últimas 48 horas para sumar gratis a tu biblioteca el juego de piratería naval de Ubisoft junto al paquete Legendary Kingpin Boost en Epic Games Store.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Witchfire",
+      "appId": 3156770,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3156770/header.jpg",
+      "discount": "-30%",
+      "oldPrice": "$39.99",
+      "newPrice": "$27.99",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/3156770/Witchfire/"
+    },
+    {
+      "title": "Dropnauts",
+      "appId": 5533400,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/5533400/header.jpg",
+      "discount": "-20%",
+      "oldPrice": "$24.99",
+      "newPrice": "$19.99",
+      "ends": "Oferta de lanzamiento (14/12)",
+      "steamUrl": "https://store.steampowered.com/app/5533400/Dropnauts/"
+    },
+    {
+      "title": "Chuzzle 2",
+      "appId": 4157840,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/4157840/header.jpg",
+      "discount": "-35%",
+      "oldPrice": "$14.99",
+      "newPrice": "$9.74",
+      "ends": "Oferta de lanzamiento (12/12)",
+      "steamUrl": "https://store.steampowered.com/app/4157840/Chuzzle_2/"
+    },
+    {
+      "title": "10 Million Pixels",
+      "appId": 4738100,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/4738100/header.jpg",
+      "discount": "-25%",
+      "oldPrice": "$7.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta de lanzamiento (10/12)",
+      "steamUrl": "https://store.steampowered.com/app/4738100/10_Million_Pixels/"
+    },
+    {
+      "title": "DataCenter Tycoon",
+      "appId": 5458740,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/5458740/header.jpg",
+      "discount": "-40%",
+      "oldPrice": "$10.99",
+      "newPrice": "$6.59",
+      "ends": "Oferta de lanzamiento (10/12)",
+      "steamUrl": "https://store.steampowered.com/app/5458740/DataCenter_Tycoon/"
+    }
+  ],
+  "ost": {
+    "track": "Weight of the World (English Version)",
+    "game": "NieR:Automata",
+    "composer": "Keiichi Okabe (voz: J'Nique Nicole)",
+    "why": "Una pieza vocal que transforma los créditos finales en un momento inolvidable de cooperación y emoción pura dentro del gaming moderno.",
+    "listenUrl": "https://www.youtube.com/watch?v=Yza2l5sWYzg"
+  },
+  "games": [
+    {
+      "title": "Witchfire",
+      "appId": 3156770,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3156770/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • Steam",
+      "description": "91% Muy Positivas (y 92% recientes): FPS roguelite de fantasía oscura con gunplay impecable y extracción de botín rumbo a su versión 1.0.",
+      "steamUrl": "https://store.steampowered.com/app/3156770/Witchfire/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1500X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 1050 Ti / AMD RX 470 (4 GB VRAM)",
+          "storage": "55 GB disponibles (SSD recomendado)"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / AMD RX 5700 XT",
+          "storage": "55 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "10 Million Pixels",
+      "appId": 4738100,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/4738100/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Steam",
+      "description": "Estrenado el 10 de diciembre con 87% de reseñas Muy Positivas: dispará miles de pelotas con habilidades únicas para excavar un mundo de 10 millones de píxeles.",
+      "steamUrl": "https://store.steampowered.com/app/4738100/10_Million_Pixels/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5 o equivalente AMD",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 750 Ti / Radeon R7 260X / Intel UHD 630",
+          "storage": "4 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-10400 / Ryzen 5 3600",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 1060 o superior",
+          "storage": "4 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Frostpunk 2",
+      "appId": 1601580,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1601580/header.jpg",
+      "category": "Estrategia y Supervivencia",
+      "platforms": "PC • macOS • Consolas",
+      "description": "Recién ampliado ayer con el DLC The Surge: gestioná una metrópoli helada, redes eléctricas y facciones políticas implacables.",
+      "steamUrl": "https://store.steampowered.com/app/1601580/Frostpunk_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "AMD Ryzen 5 1600 / Intel Core i5-8400",
+          "ram": "8 GB RAM",
+          "gpu": "AMD RX 550 / NVIDIA GTX 1050 Ti (4 GB VRAM)",
+          "storage": "30 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "AMD Ryzen 7 3700X / Intel Core i7-10700",
+          "ram": "16 GB RAM",
+          "gpu": "AMD RX 5700 / NVIDIA RTX 2060 Super (8 GB VRAM)",
+          "storage": "30 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "appId": 846870,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/846870/header.jpg",
+      "category": "Plataformas 2.5D",
+      "platforms": "PC • PS5 • Switch 2",
+      "description": "Hoy estrena su Edición Definitiva con mejoras visuales y 120 FPS en consolas nuevas: plataformas de precisión heredero directo de Donkey Kong Country.",
+      "steamUrl": "https://store.steampowered.com/app/846870/YookaLaylee_and_the_Impossible_Lair_Definitive_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i3-2125 / AMD A8-6600K",
+          "ram": "6 GB RAM",
+          "gpu": "GeForce GTX 650 / Radeon HD 5770",
+          "storage": "6 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-2550 / AMD FX-8120",
+          "ram": "7 GB RAM",
+          "gpu": "GeForce GTX 660 / Radeon R9 270",
+          "storage": "8 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "Sanitarium",
+      "appId": 284050,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/284050/header.jpg",
+      "category": "Clásico / Retro",
+      "platforms": "PC • Consolas",
+      "description": "93% Muy Positivas: obra maestra del terror psicológico point-and-click de 1998 que hoy vuelve a ser noticia con su versión mejorada.",
+      "steamUrl": "https://store.steampowered.com/app/284050/Sanitarium/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Pentium 4 2.4 GHz",
+          "ram": "1 GB RAM",
+          "gpu": "Intel HD Graphics",
+          "storage": "3 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Dual Core 2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA GeForce GT 640",
+          "storage": "3 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "NieR:Automata",
+      "appId": 524220,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/524220/header.jpg",
+      "category": "RPG de Acción",
+      "platforms": "PC • PS4 • Xbox • Switch",
+      "description": "95% Extremadamente Positivas en español: PlatinumGames y Yoko Taro firman una odisea filosófica de androides, hack-and-slash y música inolvidable.",
+      "steamUrl": "https://store.steampowered.com/app/524220/NieRAutomata/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-2100 / AMD A8-6500",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 770 / AMD Radeon R9 270X",
+          "storage": "50 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-4670 / AMD A10-7850K",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 980 / AMD Radeon R9 380X",
+          "storage": "50 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Undertale",
+      "appId": 391540,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/391540/header.jpg",
+      "category": "Clásico Indie",
+      "platforms": "PC • Consolas",
+      "description": "98% Extremadamente Positivas y al 80% de descuento ($1.99): el RPG de Toby Fox donde cada monstruo puede ser perdonado y cada decisión pesa.",
+      "steamUrl": "https://store.steampowered.com/app/391540/Undertale/",
+      "specs": {
+        "min": {
+          "os": "Windows 10",
+          "cpu": "Cualquier procesador x86/x64",
+          "ram": "2 GB RAM",
+          "gpu": "128 MB VRAM",
+          "storage": "200 MB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "2 GHz+",
+          "ram": "3 GB RAM",
+          "gpu": "512 MB VRAM",
+          "storage": "200 MB disponibles"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "tga-2026-record-armored-core",
+      "tag": "Industria • Récord Histórico",
+      "title": "The Game Awards 2026 rompe todos los récords con 5,4 millones de espectadores y FromSoftware presenta Armored Core: Prisoner's Vigil",
+      "summary": "La gala superó los 21,3 millones de horas vistas y dejó el anuncio de un nuevo Armored Core centrado en el combate manual, la exploración penitenciaria y el cooperativo para dos pilotos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://media.ixbt.games/984x384/smart/ixbt-images/1753588/15379e8f-6bc5-4df1-819b-54ab4cf6cac2.jpg",
+      "image": "https://media.ixbt.games/984x384/smart/ixbt-images/1753588/15379e8f-6bc5-4df1-819b-54ab4cf6cac2.jpg",
+      "body": [
+        "A medida que terminan de decantar las cifras oficiales de la última edición de The Game Awards, la industria del videojuego confirma un fenómeno que ya se palpaba en redes sociales: la transmisión de 2026 se convirtió en la más vista de toda la historia del certamen. De acuerdo con los registros de audiencia consolidados en las últimas horas, la ceremonia alcanzó un pico simultáneo de 5,4 millones de espectadores en vivo, pulverizando la marca de 4,3 millones registrada el año pasado y dejando muy atrás los 3,4 millones de 2022.",
+        "El volumen total de consumo también escaló a niveles inéditos. A lo largo de sus cuatro horas y cincuenta minutos de duración, la gala acumuló 21,3 millones de horas vistas repartidas entre más de 5.800 canales de retransmisión y co-streaming en todo el mundo. Solo el canal oficial de YouTube llegó a reunir cerca de dos millones de espectadores concurrentes, mientras que Twitch aportó más de 406.000 personas conectadas en simultáneo durante los tramos de mayor tensión.",
+        "Más allá del desfile de premios y los números de audiencia, uno de los anuncios que mayor repercusión generó en las últimas veinticuatro horas fue el regreso de FromSoftware a su franquicia de mechas con Armored Core: Prisoner's Vigil. El estudio japonés confirmó que el proyecto llegará en 2027 para PC, PlayStation 5 y Xbox Series X|S, y detalló en entrevistas recientes por qué esta entrega busca ir bastante más allá de lo visto en Armored Core VI.",
+        {
+          "type": "image",
+          "src": "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1754560/6c9a851b-56dc-42c3-a5d3-f92ec30c8706.jpg",
+          "caption": "Armored Core: Prisoner's Vigil propone una historia independiente con un piloto convertido en prisionero dentro de su propio mecha."
+        },
+        "La premisa narrativa de Prisoner's Vigil se despega por completo de Rubicon para presentar un escenario inédito y personajes nuevos, de modo que no hará falta haber jugado la sexta entrega para seguir el hilo de la campaña. El protagonista es un convicto integrado a la fuerza en un sistema penitenciario estatal tras cometer un crimen: su propio mecha funciona literalmente como una celda de aislamiento móvil, y cada batalla diaria en la arena o en misiones de riesgo representa el único camino posible para acercarse a la libertad.",
+        "En el plano jugable, el productor Yasunori Ogura explicó que la base sigue siendo una campaña para un jugador extensa y con fuerte peso narrativo, cuya duración por partida rondará la de Armored Core VI, pero con una cantidad mayor de misiones y rutas argumentales ramificadas que amplían de forma notable el contenido total. La gran novedad estructural es la incorporación de un modo cooperativo para dos personas —donde un jugador pilota y el otro actúa como compañero táctico— pensado para diversificar las incursiones sin reemplazar la experiencia en solitario.",
+        {
+          "type": "image",
+          "src": "https://media.ixbt.games/1368x576/smart/ixbt-images/1754398/0c1f87bf-5f3c-449f-8eb5-2e7c5faad858.jpg",
+          "caption": "FromSoftware rediseñó el sistema de apuntado manual y sumó un radar de escenarios multinivel para corregir críticas de la entrega anterior."
+        },
+        "Otro cambio clave nace directamente de escuchar a los veteranos de la saga. En Armored Core VI, el estudio priorizó un sistema de fijación automática de objetivos para facilitar la entrada de nuevos jugadores, pero dejó en segundo plano a quienes prefieren el apuntado manual libre. En Prisoner's Vigil se rediseñó ese comportamiento para permitir apuntar con total libertad en cualquier dirección sin perder movilidad omnidireccional, acompañado por un radar en la esquina inferior derecha pensado para leer combates en mapas verticales de múltiples niveles y soporte multiplataforma para compartir configuraciones y emblemas en PvP."
+      ]
+    },
+    {
+      "id": "dead-rising-wreckoning-cinecadia",
+      "tag": "Anuncios • Acción y Zombis",
+      "title": "Frank West regresa con Dead Rising Wreckoning: una isla cinematográfica invadida por muertos vivos rumbo a 2028",
+      "summary": "Capcom sorprendió al confirmar el retorno del fotoperiodista original en una superproducción que llegará a PC, PS5, Xbox Series y Nintendo Switch 2.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://ni.yam.com/20261212/dead-rising-wreckoning-movie-set-lighting-1024x576-2ba7881ade9a54a1.webp",
+      "image": "https://ni.yam.com/20261212/dead-rising-wreckoning-movie-set-lighting-1024x576-2ba7881ade9a54a1.webp",
+      "body": [
+        "Entre las revelaciones que siguen dando que hablar esta semana sobresale el regreso de una de las franquicias más queridas del catálogo moderno de Capcom. La compañía japonesa anunció oficialmente Dead Rising Wreckoning, una nueva entrega principal prevista para 2028 que marcará el retorno de Frank West como protagonista absoluto luego de años de espera por parte de los seguidores de la primera época.",
+        "El proyecto está confirmado para PC vía Steam, PlayStation 5, Xbox Series X|S y también Nintendo Switch 2, una señal clara de que Capcom apunta a un lanzamiento verdaderamente multiplataforma desde el primer día. La elección del escenario acompaña el tono satírico que siempre caracterizó a la serie: en lugar de un centro comercial tradicional o un pueblo costero, la acción se traslada a Cinecadia, una isla artificial construida íntegramente como complejo de estudios cinematográficos.",
+        "La historia arranca justo en la antesala de una gran gala de premios dentro de la propia isla, cuando el clímax de la ceremonia se transforma en una pesadilla desatada por un nuevo brote. Para Frank West, acostumbrado a cubrir catástrofes cámara en mano y sobrevivir improvisando armas con lo que encuentra en el entorno, el contraste entre los decorados de Hollywood, la iluminación de sets de rodaje y las hordas de zombis promete un terreno fértil para la comedia negra y el caos físico.",
+        "Uno de los puntos más interesantes del anuncio es la oportunidad que tiene Capcom de combinar la tecnología actual del RE Engine con el diseño clásico de contrarreloj, fotografía táctica y combinación de objetos absurdos. Durante los últimos años, la recepción entusiasta de remasterizaciones recientes demostró que el público sigue valorando la mezcla de tensión cronometrada y humor irreverente que hizo único al primer Dead Rising frente a otros títulos de supervivencia.",
+        "Si bien todavía quedan casi dos años de desarrollo por delante antes de su llegada en 2028, el adelanto dejó ver el foco puesto en la iluminación dramática de los estudios nocturnos y en la densidad de enemigos en pantalla. Para los fanáticos de la vieja escuela, volver a ponerse en la piel del fotoperiodista original representa la promesa de recuperar el espíritu más auténtico de la franquicia."
+      ]
+    },
+    {
+      "id": "frostpunk-2-the-surge-lanzamiento",
+      "tag": "Estrategia • Expansión",
+      "title": "Frostpunk 2 cierra su viaje narrativo con The Surge: electricidad, tormentas blancas y decisiones límite en Tesla Valley",
+      "summary": "La tercera gran expansión de 11 bit studios ya está disponible en PC y consolas con un nuevo sistema de red eléctrica, turbinas eólicas y expediciones subterráneas.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/4124760/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/4124760/header.jpg",
+      "body": [
+        "Ayer lunes 14 de diciembre aterrizó en Steam y consolas Frostpunk 2: The Surge, la tercera y última gran expansión argumental para el aclamado constructor de ciudades y supervivencia social de 11 bit studios. Con un precio individual de 12,99 dólares y un paquete completo junto al juego base, el contenido adicional pone punto final a una travesía de quince años a través de los páramos congelados de Norteamérica.",
+        "Ambientada en 1899, la campaña nos coloca nuevamente en el rol de Conductor al mando de los sobrevivientes que viajaron desde Filadelfia a bordo del colosal acorazado terrestre The Titan. La llegada a Tesla Valley no trae alivio sino un dilema tecnológico y moral inédito: las facciones de la ciudad se disputan el control de una misteriosa máquina legada por Nikola Tesla mientras las tormentas blancas amenazan con sepultar cualquier intento de reconstrucción.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1601580/header.jpg",
+          "caption": "Frostpunk 2 amplía su propuesta de supervivencia urbana con redes eléctricas, baterías y turbinas que aprovechan las tormentas."
+        },
+        "La gran revolución mecánica de The Surge pasa por la infraestructura eléctrica avanzada. Por primera vez, la gestión térmica tradicional cede protagonismo a un Generador Tesla que exige planificar centrales eléctricas, postes conductores de cobre, bancos de baterías y turbinas eólicas. Lejos de ser un mero adorno visual, estas turbinas permiten convertir el peor enemigo del juego —las tormentas blancas catastróficas— en una fuente de energía renovable capaz de sostener la red cuando todo lo demás falla.",
+        "En paralelo a la gestión en superficie, la expansión introduce expediciones de excavación hacia ruinas subterráneas que revelan ciudades enterradas, experimentos abandonados y a la enigmática comunidad de los Grinners. Cada descubrimiento habilita nuevas ramas de investigación vinculadas a la evolución de la Máquina, obligando al jugador a elegir entre el pragmatismo científico, la preservación social o el autoritarismo extremo en la Cámara del Consejo.",
+        "Para quienes disfrutan de la rejugabilidad infinita, The Surge también suma dos mapas inéditos y herramientas ampliadas para el modo Constructor de Utopía, consolidando un cierre ambicioso para una de las sagas estratégicas más exigentes y atmosféricas de la última década."
+      ]
+    },
+    {
+      "id": "lanzamientos-15-diciembre-yooka-commandos-sanitarium",
+      "tag": "Estrenos de Hoy • Multiplataforma",
+      "title": "Martes de estrenos: Yooka-Laylee Definitive Edition a 120 FPS, Commandos: Origins en Switch 2 y el regreso de Sanitarium",
+      "summary": "La agenda de lanzamientos de hoy martes 15 de diciembre reúne plataformas clásicos renovados, táctica en tiempo real con control tipo mouse y terror psicológico de culto.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/846870/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/846870/header.jpg",
+      "body": [
+        "Aunque la semana posterior a The Game Awards suele traer un respiro frente a los grandes lanzamientos AAA, este martes 15 de diciembre ofrece una cartelera sorprendentemente variada para quienes buscan plataformas exigentes, táctica militar y aventuras de culto. El plato principal del día es Yooka-Laylee and the Impossible Lair: Definitive Edition, que debuta en PlayStation 5, Nintendo Switch 2 y PC con una puesta a punto técnica pensada para aprovechar el hardware actual.",
+        "Desarrollado por veteranos clave de Donkey Kong Country en Playtonic Games, el título combina niveles en 2.5D de altísima precisión con un mapa del mundo tridimensional repleto de rompecabezas que alteran el estado de cada fase (inundándolas, congelándolas o electrificándolas). Esta edición definitiva incorpora soporte para resolución 4K, modo de hasta 120 cuadros por segundo, oclusión ambiental mejorada, sombras de mayor fidelidad, pistas orquestales adicionales y el paquete de Tónicos de Trowzer incluido de serie.",
+        "También hoy desembarca en Nintendo Switch 2 Commandos: Origins Deluxe Edition, la entrega táctica ambientada en la Segunda Guerra Mundial creada por Claymore Game Studios y Kalypso Media. El detalle más celebrado de esta versión es la compatibilidad nativa con el modo mouse de los nuevos Joy-Con 2, una función ideal para seleccionar integrantes del escuadrón, coordinar acciones simultáneas y trazar rutas de infiltración con la precisión propia de una PC.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/284050/header.jpg",
+          "caption": "Sanitarium, la joya de terror psicológico de 1998, vuelve hoy a la actualidad con su edición mejorada para consolas y PC."
+        },
+        "El tercer estreno destacado de la jornada mira hacia fines de los años noventa con Sanitarium Enhanced, disponible para PC, PS4, PS5 y Xbox Series X|S. Considerado por la crítica de 1998 como una de las aventuras gráficas más perturbadoras e inolvidables jamás escritas, el juego nos pone en la piel de un hombre que despierta con la cabeza vendada dentro de un manicomio siniestro tras un accidente automovilístico, alternando capítulos surrealistas cargados de acertijos y terror psicológico.",
+        "Finalmente, la jornada se completa con la actualización gratuita Side by Side de Palworld —que habilita reclutar a los Jefes de Torre como aliados en combate— y contenido adicional para simuladores como American Truck Simulator, cerrando un martes ideal tanto para nostálgicos como para jugadores cooperativos."
+      ]
+    },
+    {
+      "id": "steam-winter-sale-2026-guia-previa",
+      "tag": "PC Gaming • Guía de Ofertas",
+      "title": "Cuenta regresiva para las Rebajas de Invierno de Steam 2026: fechas confirmadas, qué esperar y las ofertas ocultas de hoy",
+      "summary": "El gran evento estacional de Valve arranca este jueves 17 de diciembre hasta el 4 de enero, mientras la tienda ya anticipa descuentos fuertes en indies y clásicos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3156770/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3156770/header.jpg",
+      "body": [
+        "Faltan apenas cuarenta y ocho horas para uno de los momentos más esperados del calendario de PC: según la documentación oficial de Steamworks, las Rebajas de Invierno de Steam 2026 comenzarán este jueves 17 de diciembre a las 10:00 del Pacífico (15:00 de Argentina) y se extenderán hasta el lunes 4 de enero de 2027. Se trata del último gran evento estacional antes de las Rebajas de Primavera programadas para marzo del año próximo, y suele concentrar los mínimos históricos más agresivos de todo el año.",
+        "Para quienes planean renovar su biblioteca antes de las fiestas, la regla de oro en estas 48 horas previas es armar una lista de deseados prolija y revisar los precios actuales con cabeza fría. Muchos títulos lanzados durante la segunda mitad de 2026 —desde indies virales hasta producciones AA— suelen repetir o mejorar sus descuentos de lanzamiento durante el evento principal, mientras que las sagas veteranas alcanzan rebajas del 75% al 90%.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/409710/header.jpg",
+          "caption": "Clásicos como BioShock Remastered ya muestran rebajas agresivas del 80% en la antesala del evento de Valve."
+        },
+        "Sin embargo, no hace falta esperar al jueves para encontrar oportunidades concretas en la portada de Steam. Esta misma semana destacan rebajas especiales muy atractivas, encabezadas por Witchfire con un 30% de descuento ($27,99) en plena recta final hacia su versión 1.0, junto a estrenos recientes de diciembre como DataCenter Tycoon (-40%, a $6,59), Chuzzle 2 (-35%, a $9,74), 10 Million Pixels (-25%, a $5,99) y Dropnauts (-20%, a $19,99).",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/391540/header.jpg",
+          "caption": "Juegos de culto como Undertale también figuran con descuentos del 80% que difícilmente bajen más durante las fiestas."
+        },
+        "A esto se suman promociones de editoras que ya están activas hasta el 17 o 18 de diciembre, como la franquicia BioShock con BioShock: Legacy Edition al 80% de descuento ($4,00) o Undertale al 80% ($1,99). En todos esos casos, la política de Steam permite comprar sin miedo: si un juego llega a bajar todavía más en las Rebajas de Invierno dentro de la ventana de devolución (14 días y menos de dos horas jugadas), siempre es posible solicitar el reembolso y recomprarlo al nuevo precio."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "B",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "W",
+        "I",
+        "T",
+        "C",
+        "H",
+        "F",
+        "I",
+        "R",
+        "E",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "P",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "S",
+        "#",
+        "#",
+        "#",
+        "V",
+        "I",
+        "G",
+        "I",
+        "L",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "H",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "C",
+        "#",
+        "#"
+      ],
+      [
+        "F",
+        "R",
+        "O",
+        "S",
+        "T",
+        "P",
+        "U",
+        "N",
+        "K",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "P",
+        "#",
+        "C",
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "S",
+        "#",
+        "K",
+        "#",
+        "A",
+        "R",
+        "M",
+        "O",
+        "R",
+        "E",
+        "D",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "S",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "A",
+        "P",
+        "T",
+        "U",
+        "R",
+        "E",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "O",
+        "L",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "S",
+        "T",
+        "E",
+        "A",
+        "M",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Shooter roguelite de fantasía oscura de The Astronauts en oferta (9 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "WITCHFIRE"
+      },
+      {
+        "num": 3,
+        "clue": "Ciudad-supervivencia glacial que lanzó ayer la expansión The Surge (9 letras)",
+        "row": 5,
+        "col": 0,
+        "answer": "FROSTPUNK"
+      },
+      {
+        "num": 5,
+        "clue": "Subtítulo del nuevo Armored Core anunciado por FromSoftware (5 letras)",
+        "row": 3,
+        "col": 6,
+        "answer": "VIGIL"
+      },
+      {
+        "num": 7,
+        "clue": "Ciudad submarina en ruinas donde transcurre BioShock (7 letras)",
+        "row": 9,
+        "col": 4,
+        "answer": "RAPTURE"
+      },
+      {
+        "num": 8,
+        "clue": "Primera palabra de la saga de mechas de FromSoftware: ___ Core (7 letras)",
+        "row": 7,
+        "col": 4,
+        "answer": "ARMORED"
+      },
+      {
+        "num": 11,
+        "clue": "Plataforma de Valve que inicia sus Rebajas de Invierno el 17 de diciembre (5 letras)",
+        "row": 11,
+        "col": 0,
+        "answer": "STEAM"
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Clásico FPS narrativo de 2K ambientado en una metrópoli submarina (8 letras)",
+        "row": 0,
+        "col": 2,
+        "answer": "BIOSHOCK"
+      },
+      {
+        "num": 4,
+        "clue": "Tienda que regala Skull and Bones Deluxe Edition hasta el 17/12 (4 letras)",
+        "row": 1,
+        "col": 9,
+        "answer": "EPIC"
+      },
+      {
+        "num": 6,
+        "clue": "Clásico de puzles de Valve con pistola de portales (6 letras)",
+        "row": 5,
+        "col": 5,
+        "answer": "PORTAL"
+      },
+      {
+        "num": 9,
+        "clue": "Sigla en inglés para banda sonora original de un videojuego (3 letras)",
+        "row": 7,
+        "col": 7,
+        "answer": "OST"
+      },
+      {
+        "num": 10,
+        "clue": "Archivo de memoria de solo lectura usado en emulación retro (3 letras)",
+        "row": 9,
+        "col": 4,
+        "answer": "ROM"
+      },
+      {
+        "num": 12,
+        "clue": "Género de disparos en primera persona como Witchfire o BioShock (3 letras)",
+        "row": 5,
+        "col": 0,
+        "answer": "FPS"
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "N",
+        "E",
+        "U",
+        "F",
+        "U",
+        "N",
+        "D",
+        "E",
+        "R",
+        "T",
+        "A",
+        "L",
+        "E",
+        "I"
+      ],
+      [
+        "C",
+        "S",
+        "R",
+        "D",
+        "Z",
+        "U",
+        "R",
+        "W",
+        "Q",
+        "Q",
+        "N",
+        "B",
+        "W",
+        "E"
+      ],
+      [
+        "H",
+        "M",
+        "U",
+        "I",
+        "R",
+        "A",
+        "T",
+        "I",
+        "N",
+        "A",
+        "S",
+        "G",
+        "Z",
+        "A"
+      ],
+      [
+        "C",
+        "D",
+        "Y",
+        "O",
+        "P",
+        "C",
+        "H",
+        "U",
+        "Z",
+        "Z",
+        "L",
+        "E",
+        "R",
+        "F"
+      ],
+      [
+        "O",
+        "C",
+        "C",
+        "V",
+        "W",
+        "I",
+        "E",
+        "S",
+        "Z",
+        "F",
+        "H",
+        "M",
+        "R",
+        "Q"
+      ],
+      [
+        "M",
+        "W",
+        "I",
+        "T",
+        "C",
+        "H",
+        "F",
+        "I",
+        "R",
+        "E",
+        "O",
+        "O",
+        "V",
+        "S"
+      ],
+      [
+        "M",
+        "K",
+        "O",
+        "F",
+        "U",
+        "A",
+        "K",
+        "D",
+        "H",
+        "R",
+        "S",
+        "E",
+        "T",
+        "G"
+      ],
+      [
+        "A",
+        "C",
+        "G",
+        "O",
+        "U",
+        "G",
+        "K",
+        "R",
+        "E",
+        "T",
+        "Y",
+        "U",
+        "P",
+        "C"
+      ],
+      [
+        "N",
+        "O",
+        "Z",
+        "G",
+        "I",
+        "Y",
+        "B",
+        "D",
+        "P",
+        "H",
+        "A",
+        "Z",
+        "Y",
+        "I"
+      ],
+      [
+        "D",
+        "H",
+        "O",
+        "J",
+        "L",
+        "T",
+        "J",
+        "U",
+        "B",
+        "N",
+        "L",
+        "Y",
+        "I",
+        "B"
+      ],
+      [
+        "O",
+        "S",
+        "E",
+        "Y",
+        "B",
+        "T",
+        "N",
+        "L",
+        "P",
+        "T",
+        "W",
+        "R",
+        "A",
+        "K"
+      ],
+      [
+        "S",
+        "O",
+        "B",
+        "E",
+        "Q",
+        "K",
+        "D",
+        "O",
+        "N",
+        "K",
+        "B",
+        "W",
+        "B",
+        "Q"
+      ],
+      [
+        "X",
+        "I",
+        "Y",
+        "A",
+        "H",
+        "O",
+        "R",
+        "E",
+        "O",
+        "M",
+        "B",
+        "I",
+        "F",
+        "I"
+      ],
+      [
+        "M",
+        "B",
+        "L",
+        "X",
+        "T",
+        "D",
+        "H",
+        "Y",
+        "J",
+        "U",
+        "D",
+        "A",
+        "S",
+        "V"
+      ]
+    ],
+    "words": [
+      "WITCHFIRE",
+      "FROSTPUNK",
+      "SANITARIUM",
+      "UNDERTALE",
+      "BIOSHOCK",
+      "DROPNAUTS",
+      "CHUZZLE",
+      "COMMANDOS",
+      "ARMORED",
+      "JUDAS"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Mi creador es el mismo detrás del clásico BioShock, pero esta vez la historia transcurre a bordo de una nave espacial llamada Mayflower.",
+      "En este mundo, los tres líderes conocidos como los Big 3 resultaron ser robots, desencadenando una revolución que dejó la nave en ruinas.",
+      "La inteligencia artificial de la nave decide reimprimir al criminal más odiado de todos para darle una última oportunidad: ¿qué juego soy, confirmado para 2027?"
+    ],
+    "answer": "JUDAS",
+    "accepted": [
+      "judas"
+    ]
+  }
+}

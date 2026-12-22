@@ -1,0 +1,1032 @@
+{
+  "id": "2026-12-17",
+  "editionNumber": 9,
+  "dateLabel": "Jueves 17 de diciembre de 2026",
+  "trending": [
+    "#SteamWinterSale2026",
+    "#ThePrecinctSwitch2",
+    "#EchoGeneration2",
+    "#EpicMysteryGame2",
+    "#GTA6Metacritic98"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition (Cambia hoy 13:00 AR)",
+    "originalPrice": "$59.99",
+    "until": "Disponible hasta hoy jueves 17/12 a las 13:00 AR (luego rota al Regalo Misterioso #2)",
+    "description": "Últimas horas de la mañana para reclamar sin costo el juego naval de Ubisoft en Epic Games Store antes de que se revele el segundo juego misterioso navideño a las 13:00.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Cuphead",
+      "appId": 268910,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/268910/header.jpg",
+      "discount": "-30%",
+      "oldPrice": "$19.99",
+      "newPrice": "$13.99",
+      "ends": "Promoción especial en Steam",
+      "steamUrl": "https://store.steampowered.com/app/268910/Cuphead/"
+    },
+    {
+      "title": "Unpacking",
+      "appId": 1135690,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1135690/header.jpg",
+      "discount": "-60%",
+      "oldPrice": "$19.99",
+      "newPrice": "$7.99",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/1135690/Unpacking/"
+    },
+    {
+      "title": "The Precinct",
+      "appId": 490110,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/490110/header.jpg",
+      "discount": "-33%",
+      "oldPrice": "$29.99",
+      "newPrice": "$20.09",
+      "ends": "Promoción especial en Steam",
+      "steamUrl": "https://store.steampowered.com/app/490110/The_Precinct/"
+    },
+    {
+      "title": "It Takes Two",
+      "appId": 1426210,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/header.jpg",
+      "discount": "-80%",
+      "oldPrice": "$39.99",
+      "newPrice": "$7.99",
+      "ends": "Oferta cooperativa en Steam",
+      "steamUrl": "https://store.steampowered.com/app/1426210/It_Takes_Two/"
+    },
+    {
+      "title": "Sea of Thieves: 2026 Edition",
+      "appId": 1172620,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1172620/header.jpg",
+      "discount": "-65%",
+      "oldPrice": "$39.99",
+      "newPrice": "$13.99",
+      "ends": "Promoción destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/1172620/Sea_of_Thieves_2026_Edition/"
+    }
+  ],
+  "ost": {
+    "track": "Snake Eater",
+    "game": "Metal Gear Solid 3: Snake Eater",
+    "composer": "Norihiko Hibino (voz: Cynthia Harrell)",
+    "why": "El tema vocal de espionaje estilo Bond más icónico de los videojuegos, imposible de olvidar tras subir aquella escalera interminable.",
+    "listenUrl": "https://www.youtube.com/watch?v=8CO4dmojR7c"
+  },
+  "games": [
+    {
+      "title": "Schedule I",
+      "appId": 3164500,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3164500/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • Steam",
+      "description": "97% Extremadamente Positivas (sobre 206,000 reseñas) y recién actualizado en diciembre con español y otros 6 idiomas en beta abierta.",
+      "steamUrl": "https://store.steampowered.com/app/3164500/Schedule_I/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Quad-Core 3.0 GHz",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 6 GB / AMD RX 580",
+          "storage": "8 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "6-Core 3.5 GHz",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 3060 / AMD RX 6700",
+          "storage": "10 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "The Precinct",
+      "appId": 490110,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/490110/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Switch 2 • PS5 • Xbox",
+      "description": "Estrena hoy 17 de diciembre su versión para Nintendo Switch 2 y está al 33% de descuento en Steam ($20.09): simulador policial sandbox en vista cenital.",
+      "steamUrl": "https://store.steampowered.com/app/490110/The_Precinct/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-7600K / AMD Ryzen 5 1600",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+          "storage": "8 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-9700K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / AMD RX 5700",
+          "storage": "8 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Sekiro: Shadows Die Twice - GOTY Edition",
+      "appId": 814380,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg",
+      "category": "Acción / Soulslike",
+      "platforms": "PC • PS4 • Xbox One",
+      "description": "96% Extremadamente Positivas recientes y nominado al Salón de la Fama de los Steam Awards 2026: el combate de espadas más preciso de FromSoftware.",
+      "steamUrl": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice_GOTY_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i3-2100 / AMD FX-6300",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 760 / AMD Radeon HD 7950",
+          "storage": "25 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD Ryzen 5 1400",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 / AMD RX 570",
+          "storage": "25 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "SIGNALIS",
+      "appId": 1262350,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1262350/header.jpg",
+      "category": "Survival Horror",
+      "platforms": "PC • PS4 • Xbox • Switch",
+      "description": "96% Extremadamente Positivas (y 98% en español): terror de supervivencia clásico con estética retro-anime y puzles memorables.",
+      "steamUrl": "https://store.steampowered.com/app/1262350/SIGNALIS/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2300 / AMD FX-4350",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTS 450 / AMD HD 6570 (1 GB)",
+          "storage": "2 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-3470 / AMD FX-6300",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 760 / AMD HD 7870 (2 GB)",
+          "storage": "2 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "Cuphead",
+      "appId": 268910,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/268910/header.jpg",
+      "category": "Run & Gun / Indie",
+      "platforms": "PC • PS4 • Xbox • Switch",
+      "description": "96% Extremadamente Positivas y al 30% de descuento ($13.99): animación artesanal cuadro por cuadro inspirada en los años 30 y jefes implacables.",
+      "steamUrl": "https://store.steampowered.com/app/268910/Cuphead/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core2 Duo E8400 / AMD Athlon 64 X2 6000+",
+          "ram": "3 GB RAM",
+          "gpu": "GeForce 9600 GT / Radeon HD 3870 (512 MB)",
+          "storage": "4 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i3 / AMD Ryzen 3",
+          "ram": "4 GB RAM",
+          "gpu": "GTX 650 / Radeon HD 7750",
+          "storage": "4 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "SILENT HILL 2",
+      "appId": 2124490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2124490/header.jpg",
+      "category": "Terror Psicológico",
+      "platforms": "PC • PS5",
+      "description": "94% Muy Positivas: la brillante reimaginación de Bloober Team y Konami con audio envolvente, cámara al hombro y niebla opresiva.",
+      "steamUrl": "https://store.steampowered.com/app/2124490/SILENT_HILL_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i7-6700K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1070 Ti / AMD RX 5700 / Arc A750",
+          "storage": "50 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2080 / AMD RX 6800 XT",
+          "storage": "50 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
+      "appId": 1133760,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1133760/header.jpg",
+      "category": "Clásico / Retro",
+      "platforms": "PC • PS4 • Xbox • Switch",
+      "description": "Clásico JRPG de 1999 remasterizado en HD con más de 40 personajes reclutables, mundos paralelos y la novela Radical Dreamers incluida.",
+      "steamUrl": "https://store.steampowered.com/app/1133760/CHRONO_CROSS_THE_RADICAL_DREAMERS_EDITION/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-3210 / AMD A8-7600",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 750 / AMD RX 460",
+          "storage": "4 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i3-3210 / AMD A8-7600",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1050 / AMD RX 560",
+          "storage": "4 GB disponibles"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "steam-winter-sale-2026-y-salon-de-la-fama",
+      "tag": "PC Gaming • Evento del Día",
+      "title": "Hoy comienzan las Rebajas de Invierno de Steam 2026 con los Premios Steam y un Salón de la Fama por su décimo aniversario",
+      "summary": "A las 15:00 de Argentina arranca el evento de 18 días hasta el 4 de enero junto a tres categorías nuevas y la votación histórica entre los mejores GOTY de la década.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg",
+      "body": [
+        "Llegó el día más esperado del calendario de PC: hoy jueves 17 de diciembre a las 10:00 del Pacífico (15:00 en Argentina) se abren oficialmente las Rebajas de Invierno de Steam 2026, dando inicio a dieciocho días ininterrumpidos de descuentos masivos que se extenderán hasta el 4 de enero de 2027. A diferencia de las promociones semanales o de Black Friday donde cada editora elige su ventana, el Winter Sale abarca prácticamente todo el catálogo de la plataforma con rebajas fijas desde el primer minuto.",
+        "Vale recordar un detalle clave para comprar sin ansiedad: Valve eliminó hace años las ofertas relámpago diarias, por lo que el porcentaje que veas hoy a la tarde en tu lista de deseados será exactamente el mismo hasta el 4 de enero. Además, el pasado 15 de diciembre ya quedó habilitado Steam Replay 2026, la radiografía anual de horas jugadas y géneros favoritos que sirve como recordatorio ideal antes de abrir la billetera.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1135690/header.jpg",
+          "caption": "Indies celebrados como Unpacking ya muestran rebajas agresivas del 60% en la antesala de las ofertas invernales."
+        },
+        "La gran novedad de esta edición pasa por el décimo aniversario de los Premios Steam, cuya votación arranca hoy mismo y cerrará el 2 de enero. Para celebrarlo, Valve sumó tres ternas inéditas: 'Este es ahora mi trabajo' (para simuladores laborales), 'Desafía toda descripción' (juegos que cruzan géneros difíciles de encasillar) y 'Solo 5 minutos más' (experiencias adictivas). Sin embargo, el plato fuerte es la categoría especial Salón de la Fama, donde la comunidad elegirá al mejor ganador histórico de la década entre pesos pesados como Sekiro: Shadows Die Twice, Elden Ring, The Witcher 3, Red Dead Redemption 2, GTA V, Resident Evil Village y PUBG."
+      ]
+    },
+    {
+      "id": "the-precinct-llega-switch-2-y-oferta-steam",
+      "tag": "Estrenos de Hoy • Switch 2",
+      "title": "The Precinct debuta hoy en Nintendo Switch 2 con su acción policial retro mientras celebra rebaja en Steam",
+      "summary": "El sandbox policial inspirado en el cine ochentoso de Averno City desembarca en la consola híbrida de Nintendo el mismo día que mantiene un 33% de descuento en PC.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/490110/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/490110/header.jpg",
+      "body": [
+        "La agenda de lanzamientos de este jueves 17 de diciembre tiene un protagonista claro en el catálogo de Nintendo Switch 2: The Precinct. El título desarrollado como una carta de amor al cine policial clásico de los años ochenta llega hoy a la consola híbrida tras su recorrido inicial en PC, PS5 y Xbox Series, ofreciendo una mezcla particular de simulación de patrulla, persecuciones en auto con física destructible y tiroteos en vista cenital.",
+        "En The Precinct asumimos el papel del oficial novato Nick Cordell Jr., recién salido de la academia y asignado a las calles de Averno City para investigar el asesinato de su propio padre mientras responde a llamados en tiempo real. A diferencia de otros sandbox urbanos centrados en el caos libre, aquí el ritmo alterna infracciones de tránsito, robos callejeros, controles de rutina y operativos coordinados con helicópteros y barricadas policiales.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/268910/header.jpg",
+          "caption": "Junto al debut portátil de The Precinct, propuestas independientes queridas como Cuphead también mantienen descuentos activos del 30% en PC."
+        },
+        "Para quienes prefieran jugarlo en computadora, el estreno en Switch 2 coincide con una promoción del 33% en Steam que deja el título a $20.09 (frente a sus $29.99 habituales). Sumado a su demo gratuita disponible en la tienda de Valve, es una oportunidad ideal para probar una propuesta que recupera el espíritu de los GTA clásicos desde el otro lado de la ley."
+      ]
+    },
+    {
+      "id": "echo-generation-2-cierra-game-pass-2026",
+      "tag": "Xbox Game Pass • Cierre de Año",
+      "title": "Echo Generation 2 cierra hoy el calendario 2026 de Xbox Game Pass junto a seis expansiones de Bethesda",
+      "summary": "El RPG de ciencia ficción con construcción de mazos de Cococucumber marca la última incorporación del año en el servicio de Microsoft, acompañado por DLCs de Starfield, DOOM Eternal y Prey.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1115990/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1115990/header.jpg",
+      "body": [
+        "Microsoft baja el telón de sus lanzamientos anuales en Xbox Game Pass este jueves 17 de diciembre con la llegada de Echo Generation 2 al nivel Premium, completando un mes de diciembre que sumó quince títulos al catálogo antes del receso navideño. El juego de Cococucumber apuesta por una odisea de ciencia ficción con combates por turnos basados en construcción de mazos, estética voxel estilizada y un relato contado desde múltiples perspectivas temporales.",
+        "En esta secuela acompañamos a Jack —el padre de la historia— en un viaje al pasado donde unas vacaciones familiares derivan rápidamente en experimentos secretos y realidades fracturadas que oscilan entre el terror noir y el cyberpunk de neones. Su llegada coincide además con la inclusión de seis expansiones de Bethesda para celebrar el 40 aniversario del estudio, abarcando Shattered Space para Starfield, las dos partes de The Ancient Gods para DOOM Eternal, Mooncrash para Prey y el pase de temporada de Wolfenstein II.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/3164500/header.jpg",
+          "caption": "En PC, fenómenos independientes como Schedule I cierran diciembre incorporando español y seis idiomas nuevos en su beta abierta."
+        },
+        "El cierre de año también dejó en el servicio estrenos muy comentados como The Outer Worlds 2 y Hela: of Mice & Magic, mientras en PC fenómenos propios de Steam como Schedule I aprovechan diciembre para sumar soporte oficial en español y otros seis idiomas ante una comunidad que mantiene un 97% de reseñas Extremadamente Positivas."
+      ]
+    },
+    {
+      "id": "terror-psicologico-silent-hill-2-y-signalis",
+      "tag": "Análisis • Terror en PC",
+      "title": "SILENT HILL 2 y SIGNALIS coronan la edad dorada del terror psicológico en Steam con más del 94% de aprobación",
+      "summary": "Mientras los grandes lanzamientos AAA dominan los titulares, dos referentes de escalas opuestas demuestran por qué el survival horror clásico sigue más vivo que nunca.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2124490/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2124490/header.jpg",
+      "body": [
+        "Si hay un género que atraviesa un momento de madurez envidiable en PC al cerrar 2026, ese es el terror psicológico de corte clásico. Tanto en producciones de alto presupuesto como en obras independientes minimalistas, el público demostró una y otra vez que la tensión atmosférica, la escasez de recursos y los rompecabezas bien integrados pesan mucho más que los sustos fáciles.",
+        "El ejemplo más visible en el terreno AAA sigue siendo el remake de SILENT HILL 2 firmado por Bloober Team y Konami, que sostiene un sólido 94% de reseñas positivas sobre casi veinticinco mil evaluaciones en Steam. El traslado a cámara sobre el hombro, la expansión de edificios antes inaccesibles y el diseño sonoro de la niebla lograron convencer incluso a los fanáticos más escépticos del clásico de 2001.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1262350/header.jpg",
+          "caption": "SIGNALIS mantiene un 98% de aprobación en español y un 96% global en Steam gracias a su terror retro-anime."
+        },
+        "En la vereda independiente, SIGNALIS confirma la misma tendencia desde una escala artesanal: con apenas dos gigabytes de peso y estética de 32 bits mezclada con animación sci-fi, alcanza un 96% global (y un extraordinario 98% entre jugadores hispanohablantes). Ambos títulos prueban que cuando la narrativa confía en la inteligencia del jugador, el terror trasciende generaciones."
+      ]
+    },
+    {
+      "id": "epic-games-cambia-juego-misterioso-y-gta6-metacritic",
+      "tag": "Actualidad • Tiendas y Crítica",
+      "title": "Epic Games Store rota hoy a las 13:00 AR su Juego Misterioso navideño mientras GTA VI ajusta su marca histórica en Metacritic",
+      "summary": "Skull and Bones se despide tras una semana gratis para dar paso al segundo regalo festivo, en una semana donde Rockstar retiene su reinado tras una única reseña mixta.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1172620/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1172620/header.jpg",
+      "body": [
+        "Hoy jueves 17 de diciembre a las 13:00 de Argentina vence el plazo para sumar gratis a la biblioteca de Epic Games Store Skull and Bones Deluxe Edition, el primer Juego Misterioso de la temporada festiva 2026–2027. Apenas el reloj marque el recambio, la tienda revelará el segundo título gratuito de una racha que —pasando de semanal a diaria en el tramo navideño— repartirá juegos sin costo hasta el 7 de enero, impulsando al mismo tiempo el interés general por la fantasía pirata donde referentes como Sea of Thieves: 2026 Edition también celebran rebajas del 65% en Steam.",
+        "En paralelo, uno de los debates más comentados de la semana en la industria gira en torno a Grand Theft Auto VI tras su arrasadora noche de ocho estatuillas en The Game Awards. Luego de sostener desde su lanzamiento una media casi imposible de 99 puntos en Metacritic —empatada en la cima histórica con The Legend of Zelda: Ocarina of Time—, la llegada de su primera reseña mixta (un 7/10 publicado por The Jimquisition tras criticar el límite de 30 FPS en consolas y el precio de sus ediciones) bajó el promedio oficial de PS5 a 98.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1133760/header.jpg",
+          "caption": "Mientras los estrenos modernos baten récords, remasterizaciones de clásicos como Chrono Cross siguen preservando la historia del rol."
+        },
+        "Con ese ajuste mínimo, GTA VI pasa a compartir el segundo escalón histórico de Metacritic con Grand Theft Auto IV, Super Mario Galaxy 2 y SoulCalibur, dejando nuevamente en solitario a Ocarina of Time en la marca del 99. Aun así, con 160 críticas contabilizadas y ventas récord de lanzamiento, la obra de Rockstar cierra 2026 como el fenómeno cultural indiscutido del año."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "P",
+        "R",
+        "E",
+        "C",
+        "I",
+        "N",
+        "C",
+        "T",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "I",
+        "#",
+        "#",
+        "U",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "X",
+        "#",
+        "#",
+        "P",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "E",
+        "#",
+        "#",
+        "H",
+        "O",
+        "R",
+        "R",
+        "O",
+        "R",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "L",
+        "#",
+        "#",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "S",
+        "C",
+        "H",
+        "E",
+        "D",
+        "U",
+        "L",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "T",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "P",
+        "#",
+        "G",
+        "#",
+        "#"
+      ],
+      [
+        "E",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "W",
+        "I",
+        "N",
+        "T",
+        "E",
+        "R"
+      ],
+      [
+        "A",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "C",
+        "#",
+        "A",
+        "#",
+        "P"
+      ],
+      [
+        "M",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "P",
+        "I",
+        "N",
+        "G"
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Juego policial The ___ que hoy estrena versión en Switch 2 (8 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "PRECINCT"
+      },
+      {
+        "num": 4,
+        "clue": "Género de Silent Hill 2 y Signalis (en inglés) (6 letras)",
+        "row": 4,
+        "col": 4,
+        "answer": "HORROR"
+      },
+      {
+        "num": 5,
+        "clue": "___ I: fenómeno indie en Steam con 97% de reseñas positivas (8 letras)",
+        "row": 7,
+        "col": 0,
+        "answer": "SCHEDULE"
+      },
+      {
+        "num": 8,
+        "clue": "Estación del evento de ofertas que arranca hoy en Steam (en inglés) (6 letras)",
+        "row": 9,
+        "col": 6,
+        "answer": "WINTER"
+      },
+      {
+        "num": 11,
+        "clue": "Medida de latencia de red en partidas multijugador (4 letras)",
+        "row": 11,
+        "col": 8,
+        "answer": "PING"
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Unidad mínima de imagen en gráficos retro (5 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "PIXEL"
+      },
+      {
+        "num": 3,
+        "clue": "Desafiante run-and-gun con estética años 30 al 30% en Steam (7 letras)",
+        "row": 1,
+        "col": 4,
+        "answer": "CUPHEAD"
+      },
+      {
+        "num": 6,
+        "clue": "Plataforma de Valve que hoy inicia sus Rebajas de Invierno (5 letras)",
+        "row": 7,
+        "col": 0,
+        "answer": "STEAM"
+      },
+      {
+        "num": 7,
+        "clue": "Tienda que hoy cambia su Juego Misterioso de Navidad a las 13:00 AR (4 letras)",
+        "row": 7,
+        "col": 7,
+        "answer": "EPIC"
+      },
+      {
+        "num": 9,
+        "clue": "Siglas del reciente ganador del GOTY 2026 en The Game Awards (3 letras)",
+        "row": 8,
+        "col": 9,
+        "answer": "GTA"
+      },
+      {
+        "num": 10,
+        "clue": "Género de rol al que pertenece Chrono Cross (3 letras)",
+        "row": 9,
+        "col": 11,
+        "answer": "RPG"
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "O",
+        "S",
+        "W",
+        "Z",
+        "P",
+        "V",
+        "D",
+        "P",
+        "M",
+        "T",
+        "U",
+        "G",
+        "T",
+        "J"
+      ],
+      [
+        "R",
+        "I",
+        "Q",
+        "R",
+        "R",
+        "X",
+        "L",
+        "B",
+        "Y",
+        "S",
+        "W",
+        "W",
+        "H",
+        "C"
+      ],
+      [
+        "I",
+        "L",
+        "T",
+        "F",
+        "E",
+        "J",
+        "T",
+        "Q",
+        "R",
+        "C",
+        "Y",
+        "I",
+        "M",
+        "H"
+      ],
+      [
+        "K",
+        "E",
+        "A",
+        "J",
+        "C",
+        "H",
+        "L",
+        "T",
+        "V",
+        "H",
+        "R",
+        "N",
+        "M",
+        "R"
+      ],
+      [
+        "E",
+        "N",
+        "E",
+        "Y",
+        "I",
+        "P",
+        "H",
+        "I",
+        "S",
+        "E",
+        "M",
+        "T",
+        "F",
+        "O"
+      ],
+      [
+        "S",
+        "T",
+        "A",
+        "H",
+        "N",
+        "B",
+        "A",
+        "I",
+        "V",
+        "D",
+        "H",
+        "E",
+        "G",
+        "N"
+      ],
+      [
+        "E",
+        "H",
+        "U",
+        "R",
+        "C",
+        "P",
+        "G",
+        "C",
+        "T",
+        "U",
+        "M",
+        "R",
+        "A",
+        "O"
+      ],
+      [
+        "Y",
+        "I",
+        "Z",
+        "T",
+        "T",
+        "N",
+        "U",
+        "A",
+        "I",
+        "L",
+        "V",
+        "S",
+        "M",
+        "C"
+      ],
+      [
+        "W",
+        "L",
+        "H",
+        "R",
+        "A",
+        "P",
+        "L",
+        "H",
+        "Q",
+        "E",
+        "M",
+        "A",
+        "E",
+        "R"
+      ],
+      [
+        "T",
+        "L",
+        "N",
+        "L",
+        "H",
+        "H",
+        "F",
+        "W",
+        "M",
+        "H",
+        "Q",
+        "L",
+        "P",
+        "O"
+      ],
+      [
+        "F",
+        "L",
+        "I",
+        "E",
+        "Z",
+        "Q",
+        "X",
+        "Y",
+        "M",
+        "W",
+        "P",
+        "E",
+        "A",
+        "S"
+      ],
+      [
+        "F",
+        "S",
+        "A",
+        "L",
+        "P",
+        "H",
+        "S",
+        "Q",
+        "H",
+        "O",
+        "Y",
+        "D",
+        "S",
+        "S"
+      ],
+      [
+        "K",
+        "D",
+        "L",
+        "W",
+        "Y",
+        "V",
+        "E",
+        "Z",
+        "V",
+        "B",
+        "K",
+        "Z",
+        "S",
+        "U"
+      ],
+      [
+        "O",
+        "M",
+        "C",
+        "Z",
+        "T",
+        "U",
+        "N",
+        "P",
+        "A",
+        "C",
+        "K",
+        "I",
+        "N",
+        "G"
+      ]
+    ],
+    "words": [
+      "PRECINCT",
+      "SEKIRO",
+      "SIGNALIS",
+      "CUPHEAD",
+      "SILENTHILL",
+      "UNPACKING",
+      "CHRONOCROSS",
+      "SCHEDULE",
+      "WINTERSALE",
+      "GAMEPASS"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy un sandbox policial en vista cenital inspirado en el cine ochentoso donde patrullás Averno City como el oficial novato Nick Cordell Jr.",
+      "Hoy jueves 17 de diciembre estreno oficialmente mi versión para Nintendo Switch 2 mientras en Steam mantengo un 33% de descuento.",
+      "A diferencia de GTA, acá estás del lado de la ley poniendo multas, deteniendo sospechosos y pidiendo refuerzos: ¿qué juego soy?"
+    ],
+    "answer": "THE PRECINCT",
+    "accepted": [
+      "the precinct",
+      "precinct"
+    ]
+  }
+}

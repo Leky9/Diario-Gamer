@@ -1,0 +1,1013 @@
+{
+  "id": "2026-12-20",
+  "editionNumber": 12,
+  "dateLabel": "Domingo 20 de diciembre de 2026",
+  "trending": [
+    "#1000xRESISTGratis",
+    "#KingdomCome2Minimo",
+    "#FFVIIRebirth85",
+    "#KenLevineIA",
+    "#PathOfExile2Lanzamiento"
+  ],
+  "epicFree": {
+    "title": "1000xRESIST",
+    "originalPrice": "$19.99",
+    "until": "Gratis hasta hoy domingo 20/12 a las 13:00 AR (luego cambia al Juego Misterioso #5)",
+    "description": "Cuarto Juego Misterioso de las Ofertas Festivas de Epic Games Store. Aclamada aventura narrativa de ciencia ficción ganadora del premio Peabody con más de 10 horas completamente dobladas al inglés.",
+    "claimUrl": "https://store.epicgames.com/p/1000xresist-fd0537"
+  },
+  "steamDeals": [
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "appId": 1771300,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1771300/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$59.99",
+      "newPrice": "$17.99",
+      "ends": "Mínimo histórico hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/"
+    },
+    {
+      "title": "FINAL FANTASY VII REBIRTH",
+      "appId": 2909400,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2909400/header.jpg",
+      "discount": "-85%",
+      "oldPrice": "$49.99",
+      "newPrice": "$7.49",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/2909400/FINAL_FANTASY_VII_REBIRTH/"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "appId": 2358720,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2358720/header.jpg",
+      "discount": "-30%",
+      "oldPrice": "$59.99",
+      "newPrice": "$41.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/2358720/Black_Myth_Wukong/"
+    },
+    {
+      "title": "Against the Storm",
+      "appId": 1336490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1336490/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$29.99",
+      "newPrice": "$2.99",
+      "ends": "Hooded Horse Winter Sale hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1336490/Against_the_Storm/"
+    },
+    {
+      "title": "Spiritfarer: Farewell Edition",
+      "appId": 972660,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/972660/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$29.99",
+      "newPrice": "$2.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/"
+    }
+  ],
+  "ost": {
+    "track": "Advent: One-Winged Angel",
+    "game": "Final Fantasy VII: Advent Children",
+    "composer": "Nobuo Uematsu",
+    "why": "La versión definitiva de coro, orquesta y metal del tema de Sephiroth. Energía cinematográfica pura de principio a fin.",
+    "listenUrl": "https://www.youtube.com/watch?v=nNms5rOaGlk"
+  },
+  "games": [
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "appId": 1771300,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1771300/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • Steam Deck • PS5 • Xbox Series",
+      "description": "92% Muy Positivas (70.419 reseñas). El RPG medieval definitivo de Warhorse Studios con un mundo abierto ultra detallado y nuevo mínimo histórico del 70% ($17.99).",
+      "steamUrl": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1060 6GB / AMD Radeon RX 580",
+          "storage": "100 GB SSD requerido"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-13700K / Ryzen 7 7800X3D",
+          "ram": "32 GB RAM",
+          "gpu": "NVIDIA RTX 4070 / AMD RX 7800 XT",
+          "storage": "100 GB SSD requerido"
+        }
+      }
+    },
+    {
+      "title": "1000xRESIST",
+      "appId": 1675830,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1675830/header.jpg",
+      "category": "Gratis en Epic / Indie",
+      "platforms": "PC • Steam Deck",
+      "description": "Aclamado thriller narrativo de ciencia ficción de sunset visitor. Más de 10 horas con 15.000 líneas de diálogo actuadas. Gratis hoy en Epic Games Store hasta las 13:00 AR.",
+      "steamUrl": "https://store.steampowered.com/app/1675830/1000xRESIST/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5 / AMD equivalente",
+          "ram": "8 GB RAM",
+          "gpu": "Gráfica dedicada de 2 GB VRAM o equivalente",
+          "storage": "8 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 moderno / Ryzen 5",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / RX 580",
+          "storage": "8 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Against the Storm",
+      "appId": 1336490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1336490/header.jpg",
+      "category": "Estrategia / Roguelite",
+      "platforms": "PC • Steam Deck",
+      "description": "95% Extremadamente Positivas (19.557 reseñas). Un constructor de ciudades de fantasía oscura bajo lluvias apocalípticas con rejugabilidad infinita. Rebajado un 90% ($2.99).",
+      "steamUrl": "https://store.steampowered.com/app/1336490/Against_the_Storm/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-530 / Phenom II X4 965",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTS 450 1GB / Radeon HD 7750",
+          "storage": "5 GB"
+        },
+        "rec": {
+          "os": "Windows 11 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD FX-8320",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 4GB / Radeon R9 290X",
+          "storage": "5 GB"
+        }
+      }
+    },
+    {
+      "title": "Hyper Light Drifter",
+      "appId": 257850,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/257850/header.jpg",
+      "category": "Indie / Acción RPG",
+      "platforms": "PC • Mac • Linux",
+      "description": "93% Muy Positivas (10.827 reseñas). Combate preciso, exploración sin diálogos y animación pixel-art artesanal en un mundo en ruinas. Al 75% ($4.99) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/257850/Hyper_Light_Drifter/",
+      "specs": {
+        "min": {
+          "os": "Windows 7 o superior",
+          "cpu": "Procesador 1.2 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "512 MB VRAM",
+          "storage": "2 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Dual Core 2.0 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "1 GB VRAM",
+          "storage": "2 GB"
+        }
+      }
+    },
+    {
+      "title": "Spiritfarer: Farewell Edition",
+      "appId": 972660,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/972660/header.jpg",
+      "category": "Cozy / Gestión",
+      "platforms": "PC • Mac • Linux • Consolas",
+      "description": "92% Muy Positivas recientes. Construí un ferry, cuidá espíritus y aprendé a despedirte en esta joya dibujada a mano con cooperativo local. Al 90% ($2.99) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/972660/Spiritfarer_Farewell_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 7 SP1",
+          "cpu": "Dual Core 3.0 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "GPU DirectX 10 con 1 GB VRAM",
+          "storage": "7 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Dual Core 3.0 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "GPU dedicada 2 GB VRAM",
+          "storage": "7 GB"
+        }
+      }
+    },
+    {
+      "title": "Bastion",
+      "appId": 107100,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/107100/header.jpg",
+      "category": "Clásico Indie / Acción",
+      "platforms": "PC • Mac • Linux",
+      "description": "96% Extremadamente Positivas (17.752 reseñas). La ópera prima de Supergiant Games (2011) con arte pintado a mano, narrador reactivo inolvidable y banda sonora legendaria. Al 80% ($2.99).",
+      "steamUrl": "https://store.steampowered.com/app/107100/Bastion/",
+      "specs": {
+        "min": {
+          "os": "Windows XP/Vista/7/10",
+          "cpu": "Dual Core 1.7 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "512 MB DirectX 9.0c",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Dual Core 2.4 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "1 GB VRAM",
+          "storage": "1.5 GB"
+        }
+      }
+    },
+    {
+      "title": "Fallout: New Vegas",
+      "appId": 22380,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/22380/header.jpg",
+      "category": "Clásico / RPG",
+      "platforms": "PC • Consolas",
+      "description": "96% Extremadamente Positivas en español. La obra cumbre de rol occidental de Obsidian (2010) ambientada en el yermo de Mojave. Rebajada al 75% ($2.49) en la venta de Bethesda.",
+      "steamUrl": "https://store.steampowered.com/app/22380/Fallout_New_Vegas/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/Vista/XP",
+          "cpu": "Dual Core 2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA GeForce 6 / ATI 1300XT",
+          "storage": "10 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Quad Core 2.5 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "GPU dedicada 1 GB VRAM",
+          "storage": "10 GB"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "epic-games-1000xresist-gratis-misterioso-4",
+      "tag": "Epic Games Store • Regalo Diario",
+      "title": "Epic Games Store regala 1000xRESIST como Juego Misterioso número cuatro y activa la cuenta regresiva al quinto",
+      "summary": "La galardonada aventura de ciencia ficción de sunset visitor (habitualmente $19.99) se puede reclamar gratis hasta hoy domingo 20 de diciembre a las 13:00 AR.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1675830/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1675830/header.jpg",
+      "body": [
+        "La racha de regalos diarios de las Ofertas Festivas de Epic Games Store sumó ayer una de las sorpresas narrativas más respetadas de los últimos años. Luego de repartir Skull and Bones Deluxe Edition, My Time at Sandrock y PlateUp!, la tienda liberó 1000xRESIST como el cuarto Juego Misterioso de la temporada de diciembre. Tenés tiempo hasta hoy domingo 20 de diciembre a las 13:00 hora argentina para sumarlo gratis a tu cuenta y quedártelo para siempre.",
+        "Creado por el estudio independiente canadiense sunset visitor y publicado por Fellow Traveller, 1000xRESIST plantea una premisa inolvidable: mil años después de que una misteriosa invasión alienígena desatara una plaga mortal sobre la Tierra, la humanidad sobrevive únicamente como clones subterráneos de una joven inmune conocida como la ALLMOTHER. En el rol de Watcher, tu trabajo es revivir y analizar sus recuerdos mediante un proceso llamado Comunión, hasta que una revelación prohibida resquebraja todo lo que dabas por cierto.",
+        "Más allá del premio Peabody y las constantes comparaciones con la audacia estructural de NieR:Automata o el cine de Satoshi Kon, el valor del regalo radica en su factura artística: son más de diez horas de campaña con más de quince mil líneas de diálogo totalmente actuadas y constantes cambios de perspectiva entre aventura en tercera persona, novela visual y exploración en primera persona.",
+        "A las 13:00 de hoy se abrirá automáticamente el quinto Juego Misterioso de la campaña navideña, que permanecerá disponible durante las próximas 24 horas como parte de un calendario diario que recién finalizará el 7 de enero de 2027. Hasta el momento no hay filtración confirmada para la entrega de hoy, así que conviene reclamar 1000xRESIST antes de que cambie la vidriera y estar atentos a la revelación de la tarde."
+      ]
+    },
+    {
+      "id": "steam-winter-sale-kcd2-ff7-rebirth-wukong",
+      "tag": "Ofertas PC • Winter Sale 2026",
+      "title": "Mínimos históricos en Steam: Kingdom Come: Deliverance II cae al 70%, FFVII Rebirth al 85% y Black Myth: Wukong al 30%",
+      "summary": "El primer fin de semana de la Oferta de Invierno 2026 sacude la lista de deseados con recortes agresivos en pesos pesados de 2024 y 2025.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1771300/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1771300/header.jpg",
+      "body": [
+        "Si el arranque de la Oferta de Invierno de Steam 2026 ya había dejado buenas opciones para los amantes del rol y el indie, el barrido completo de precios del fin de semana confirma recortes que rara vez se ven en producciones de semejante escala. Con descuentos fijos vigentes hasta el lunes 4 de enero de 2027 a las 10:00 PT, tres gigantes del acción-RPG encabezan la conversación en la tienda de Valve.",
+        "El golpe más fuerte lo da Kingdom Come: Deliverance II, que marca un nuevo mínimo histórico del 70% para ubicarse en apenas $17.99 (su precio regular es $59.99). Con un 92% de valoraciones muy positivas sobre más de setenta mil reseñas, la epopeya medieval de Warhorse Studios ofrece cientos de horas de inmersión, combate táctico y narrativa histórica que ahora resulta imposible dejar pasar.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/2909400/header.jpg",
+          "caption": "FINAL FANTASY VII REBIRTH sorprende con un recorte del 85% ($7.49) durante la venta invernal."
+        },
+        "Más llamativo aún es el caso de FINAL FANTASY VII REBIRTH, que aparece con un descuento del 85% ($7.49 frente a los $49.99 habituales) en la edición base de PC. Más allá de las críticas recientes mixtas por rendimiento en algunos equipos, el salto de escala desde Midgar al mundo abierto de Gaia con soporte para 4K y 120 FPS lo convierte en una de las rebajas más agresivas del año.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/2358720/header.jpg",
+          "caption": "Black Myth: Wukong mantiene un sólido 93% de reseñas positivas y baja un 30% hasta $41.99."
+        },
+        "Completando el trío estelar, Black Myth: Wukong ofrece un 30% de descuento ($41.99) y reafirma su enorme salud comercial y crítica con un 93% de reseñas positivas. Y si preferís cuidar el presupuesto por debajo de los cinco dólares, Against the Storm y Spiritfarer: Farewell Edition se desplomaron ambos un 90% hasta $2.99 cada uno."
+      ]
+    },
+    {
+      "id": "ken-levine-ia-sony-ps6-estrategia",
+      "tag": "Industria & Hardware • Opinión",
+      "title": "Ken Levine opina sobre la IA en videojuegos y Sony asegura que no tiene apuro por lanzar la PS6",
+      "summary": "El cocreador de BioShock defiende usar inteligencia artificial para tareas tediosas pero no creativas, mientras Sony prioriza el gran momento comercial de PS5.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/22380/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/22380/header.jpg",
+      "body": [
+        "Dos voces de peso marcaron el debate estratégico de la industria en las últimas horas. Por un lado, Ken Levine —cocreador del BioShock original y actual director de Judas— se metió de lleno en la discusión más polarizante del desarrollo moderno: el papel de la inteligencia artificial generativa en los estudios.",
+        "Levine trazó una frontera clara y pragmática. Según explicó, la tecnología puede resultar valiosa para eliminar pasos increíblemente tediosos y repetitivos del proceso de producción, pero reconoció que tiene mucho menos interés en utilizarla como herramienta creativa. Su postura contrasta con las directivas corporativas más agresivas vistas esta semana y vuelve a poner el foco en dónde aporta verdadero valor la automatización sin desdibujar la autoría humana.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/107100/header.jpg",
+          "caption": "La identidad autoral sigue siendo el rasgo que separa a los clásicos atemporales como Bastion del resto del catálogo."
+        },
+        "En el frente del hardware, el CEO de Sony llevó tranquilidad a quienes compraron una PlayStation 5 recientemente o planean hacerlo en estas fiestas. La compañía afirmó que no tiene ninguna prisa por lanzar una PS6 ni por forzar una transición generacional agresiva, apoyándose en dos factores concretos: el sólido ritmo de ventas que todavía mantiene PS5 y la incertidumbre global en los precios de los componentes de memoria.",
+        "En la práctica, el mensaje consolida la idea de ciclos de consola cada vez más largos y solapados. Para los jugadores, esto se traduce en más años de soporte para el hardware actual y tiempo para que los estudios aprovechen al máximo el parque instalado antes de dar el salto técnico definitivo."
+      ]
+    },
+    {
+      "id": "poncle-juego-navidad-gratis-palworld-1-1",
+      "tag": "Indies & Actualizaciones • Fin de Semana",
+      "title": "poncle sorprende con un juego fiestero gratis de Navidad y Palworld despliega su actualización 1.1 Side by Side",
+      "summary": "El estudio detrás de Vampire Survivors regala una locura multijugador temporal mientras Pocketpair permite reclutar a los jefes de las torres como aliados.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/972660/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/972660/header.jpg",
+      "body": [
+        "El ecosistema independiente también tuvo su cuota de sorpresas decembrinas este fin de semana. poncle —el estudio responsable de Vampire Survivors y Vampire Crawlers— cerró su trilogía de curiosidades sin vampiros con un regalo inesperado: un party game navideño centrado en arrojar piedras a tus amigos que se puede jugar gratis por tiempo limitado.",
+        "La movida refuerza la conexión relajada y humorística que el estudio mantiene con su comunidad, convirtiendo el cierre de 2026 en una excusa perfecta para juntarse en partidas rápidas y caóticas sin pretensiones ni microtransacciones.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/257850/header.jpg",
+          "caption": "El desarrollo indie sigue apostando por la experimentación directa con la comunidad."
+        },
+        "Por el lado de los juegos en evolución constante, Pocketpair lanzó Side by Side, la actualización 1.1 de Palworld. La novedad más celebrada por los fanáticos permite finalmente reclutar como aliados a los jefes de las torres —hasta ahora algunos de los adversarios más emblemáticos del mapa—, una característica gratuita construida directamente a partir de los pedidos históricos de su base de jugadores."
+      ]
+    },
+    {
+      "id": "gta-6-ventas-reino-unido-poe2-1-0",
+      "tag": "Mercado & Lanzamientos • Cierre 2026",
+      "title": "GTA 6 impulsa las ventas minoristas del Reino Unido mientras Path of Exile 2 debuta su versión 1.0 gratuita",
+      "summary": "El impacto macroeconómico del título de Rockstar ya figura en reportes oficiales británicos, a la par del paso de PoE 2 a free-to-play en PC y consolas.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1336490/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1336490/header.jpg",
+      "body": [
+        "Ya no se trata solo de récords dentro de la industria del entretenimiento: Grand Theft Auto VI logró mover la aguja de la economía real. Según un informe de la Oficina de Estadísticas Nacionales (ONS) del Reino Unido recogido por GamesIndustry.biz, el lanzamiento de GTA 6 contribuyó directamente a impulsar un 0,3% el índice general de ventas minoristas británicas durante el mes de noviembre.",
+        "Pocas veces un videojuego alcanza una magnitud comercial capaz de reflejarse en indicadores macroeconómicos nacionales, y el dato termina de confirmar por qué las entregas más grandes del calendario ya compiten de igual a igual con los mayores fenómenos culturales del cine y la música.",
+        "En el terreno de los action-RPG gratuitos, diciembre también consolidó otro hito clave: Path of Exile 2 salió oficialmente de acceso anticipado este mes para debutar en formato free-to-play en PC, PS5 y Xbox Series, sumando nuevas clases jugables y la conclusión de su campaña principal. Entre el fenómeno económico de Rockstar, la madurez de Grinding Gear Games y las agresivas ofertas de Steam y Epic, el cierre de 2026 deja opciones de sobra para todos los perfiles de jugador."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "R",
+        "E",
+        "S",
+        "I",
+        "S",
+        "T",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "P",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "I",
+        "R",
+        "I",
+        "S",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "U",
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "S",
+        "E",
+        "P",
+        "H",
+        "I",
+        "R",
+        "O",
+        "T",
+        "H",
+        "",
+        "W"
+      ],
+      [
+        "",
+        "",
+        "M",
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "A"
+      ],
+      [
+        "",
+        "",
+        "A",
+        "",
+        "",
+        "F",
+        "A",
+        "L",
+        "L",
+        "O",
+        "U",
+        "T"
+      ],
+      [
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "A",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "C"
+      ],
+      [
+        "",
+        "",
+        "S",
+        "",
+        "",
+        "R",
+        "E",
+        "B",
+        "I",
+        "R",
+        "T",
+        "H"
+      ],
+      [
+        "",
+        "",
+        "U",
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "E"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "R"
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Palabra clave del juego gratis de hoy en Epic: 1000x___.",
+        "answer": "RESIST",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "num": 3,
+        "clue": "Nombre original de la ALLMOTHER en 1000xRESIST.",
+        "answer": "IRIS",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "num": 5,
+        "clue": "Antagonista de FFVII al que acompaña Advent: One-Winged Angel.",
+        "answer": "SEPHIROTH",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 7,
+        "clue": "Saga postapocalíptica cuya entrega New Vegas está al 75% en Steam.",
+        "answer": "FALLOUT",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 8,
+        "clue": "Subtítulo de la segunda parte del remake de FFVII (-85% en Steam).",
+        "answer": "REBIRTH",
+        "row": 9,
+        "col": 5
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Emotivo juego de gestión sobre un ferry al más allá (-90% en Steam).",
+        "answer": "SPIRITFARER",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "num": 4,
+        "clue": "Legendario compositor de Final Fantasy VII: Nobuo ___.",
+        "answer": "UEMATSU",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 6,
+        "clue": "Tu rol como clon en 1000xRESIST, gratis hoy en Epic Games Store.",
+        "answer": "WATCHER",
+        "row": 5,
+        "col": 11
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "N",
+        "U",
+        "M",
+        "D",
+        "I",
+        "F",
+        "Q",
+        "B",
+        "Q",
+        "W",
+        "D",
+        "X",
+        "E",
+        "I"
+      ],
+      [
+        "E",
+        "K",
+        "X",
+        "T",
+        "Ñ",
+        "D",
+        "J",
+        "U",
+        "D",
+        "A",
+        "S",
+        "T",
+        "B",
+        "X"
+      ],
+      [
+        "W",
+        "U",
+        "J",
+        "Y",
+        "R",
+        "N",
+        "E",
+        "H",
+        "Y",
+        "X",
+        "H",
+        "U",
+        "M",
+        "O"
+      ],
+      [
+        "V",
+        "L",
+        "S",
+        "D",
+        "A",
+        "R",
+        "B",
+        "A",
+        "S",
+        "T",
+        "I",
+        "O",
+        "N",
+        "P"
+      ],
+      [
+        "E",
+        "W",
+        "H",
+        "P",
+        "G",
+        "N",
+        "O",
+        "K",
+        "U",
+        "W",
+        "Y",
+        "W",
+        "R",
+        "S"
+      ],
+      [
+        "G",
+        "S",
+        "A",
+        "Q",
+        "I",
+        "F",
+        "A",
+        "L",
+        "L",
+        "O",
+        "U",
+        "T",
+        "E",
+        "U"
+      ],
+      [
+        "A",
+        "K",
+        "T",
+        "T",
+        "T",
+        "R",
+        "J",
+        "C",
+        "O",
+        "X",
+        "P",
+        "B",
+        "B",
+        "D"
+      ],
+      [
+        "S",
+        "J",
+        "Y",
+        "G",
+        "C",
+        "V",
+        "I",
+        "H",
+        "R",
+        "Y",
+        "E",
+        "I",
+        "I",
+        "R"
+      ],
+      [
+        "Ñ",
+        "I",
+        "B",
+        "R",
+        "Y",
+        "H",
+        "T",
+        "T",
+        "B",
+        "W",
+        "Y",
+        "R",
+        "R",
+        "I"
+      ],
+      [
+        "N",
+        "U",
+        "S",
+        "T",
+        "A",
+        "M",
+        "E",
+        "U",
+        "F",
+        "P",
+        "F",
+        "Z",
+        "T",
+        "F"
+      ],
+      [
+        "G",
+        "T",
+        "S",
+        "I",
+        "S",
+        "E",
+        "R",
+        "R",
+        "I",
+        "A",
+        "G",
+        "T",
+        "H",
+        "T"
+      ],
+      [
+        "H",
+        "T",
+        "O",
+        "R",
+        "I",
+        "H",
+        "P",
+        "E",
+        "S",
+        "C",
+        "R",
+        "I",
+        "N",
+        "E"
+      ],
+      [
+        "P",
+        "C",
+        "J",
+        "I",
+        "U",
+        "F",
+        "J",
+        "F",
+        "D",
+        "W",
+        "Ñ",
+        "E",
+        "F",
+        "R"
+      ],
+      [
+        "C",
+        "Z",
+        "P",
+        "O",
+        "N",
+        "C",
+        "L",
+        "E",
+        "E",
+        "O",
+        "O",
+        "C",
+        "R",
+        "Y"
+      ]
+    ],
+    "words": [
+      "RESIST",
+      "SEPHIROTH",
+      "WUKONG",
+      "REBIRTH",
+      "HENRY",
+      "SPIRITFARER",
+      "BASTION",
+      "FALLOUT",
+      "NEWVEGAS",
+      "DRIFTER",
+      "PONCLE",
+      "UEMATSU",
+      "JUDAS",
+      "WATCHER"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el cuarto Juego Misterioso de las Ofertas Festivas de Epic Games Store, gratis hasta hoy domingo 20 de diciembre a las 13:00 AR.",
+      "Gané un premio Peabody contando la historia de una sociedad subterránea de clones que sirven a la ALLMOTHER mil años después de una invasión alienígena.",
+      "Combinando aventura en tercera persona, novela visual y más de 15.000 líneas actuadas, te ponés en la piel de Watcher: ¿qué juego soy?"
+    ],
+    "answer": "1000XRESIST",
+    "accepted": [
+      "1000xresist",
+      "1000x resist"
+    ]
+  }
+}

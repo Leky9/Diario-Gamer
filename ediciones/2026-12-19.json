@@ -1,0 +1,1050 @@
+{
+  "id": "2026-12-19",
+  "editionNumber": 11,
+  "dateLabel": "Sábado 19 de diciembre de 2026",
+  "trending": [
+    "#PlateUpGratisEpic",
+    "#HaloPeliculaSkydance",
+    "#PSBlogGOTY2026",
+    "#BluePrinceMinimoHistorico",
+    "#SteamWinterSale2026"
+  ],
+  "epicFree": {
+    "title": "PlateUp!",
+    "originalPrice": "$19.99",
+    "until": "Gratis hasta hoy sábado 19/12 a las 13:00 AR (luego cambia al Juego Misterioso #4)",
+    "description": "Tercer Juego Misterioso de las Ofertas Festivas de Epic Games Store. Un adictivo roguelite de gestión de restaurantes y cocina cooperativa para hasta cuatro jugadores: diseñá el salón, automatizá la cocina y sobreviví al caos de las horas pico.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Divinity: Original Sin 2 - Definitive Edition",
+      "appId": 435150,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/435150/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$44.99",
+      "newPrice": "$11.24",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/435150/Divinity_Original_Sin_2_Definitive_Edition/"
+    },
+    {
+      "title": "Deus Ex: Human Revolution - Director's Cut",
+      "appId": 238010,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/238010/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$19.99",
+      "newPrice": "$1.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/238010/Deus_Ex_Human_Revolution__Directors_Cut/"
+    },
+    {
+      "title": "Return of the Obra Dinn",
+      "appId": 653530,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/653530/header.jpg",
+      "discount": "-33%",
+      "oldPrice": "$19.99",
+      "newPrice": "$13.39",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/"
+    },
+    {
+      "title": "RimWorld",
+      "appId": 294100,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/294100/header.jpg",
+      "discount": "-20%",
+      "oldPrice": "$34.99",
+      "newPrice": "$27.99",
+      "ends": "Mínimo histórico hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/294100/RimWorld/"
+    },
+    {
+      "title": "Blue Prince",
+      "appId": 1569580,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1569580/header.jpg",
+      "discount": "-50%",
+      "oldPrice": "$29.99",
+      "newPrice": "$14.99",
+      "ends": "Raw Fury Winter Sale hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1569580/Blue_Prince/"
+    }
+  ],
+  "ost": {
+    "track": "MEGALOVANIA",
+    "game": "Undertale",
+    "composer": "Toby Fox",
+    "why": "Uno de los temas de jefe más icónicos y reconocibles del indie moderno: riffs chiptune a toda velocidad que sostienen la pelea más intensa de Undertale.",
+    "listenUrl": "https://www.youtube.com/watch?v=0FCvzsVlXpQ"
+  },
+  "games": [
+    {
+      "title": "Metaphor: ReFantazio",
+      "appId": 2679460,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2679460/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • PS5 • PS4 • Xbox Series • Switch 2",
+      "description": "Ganador de más de 50 premios incluyendo Mejor RPG y Mejor Dirección Artística en The Game Awards. La próxima evolución del JRPG de fantasía de Atlus con demo gratuita que transfiere progreso.",
+      "steamUrl": "https://store.steampowered.com/app/2679460/Metaphor_ReFantazio/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-3470 / AMD FX-6300",
+          "ram": "6 GB RAM",
+          "gpu": "NVIDIA GTX 750 Ti / AMD Radeon R7 360",
+          "storage": "93 GB SSD/HDD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-7600 / AMD Ryzen 5 2600",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 / AMD Radeon RX 480",
+          "storage": "93 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Blue Prince",
+      "appId": 1569580,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1569580/header.jpg",
+      "category": "Indie Destacado",
+      "platforms": "PC • Steam Deck • PS5 • Xbox Series",
+      "description": "Aventura de puzzles y estrategia en la cambiante mansión Mt. Holly donde cada puerta define el plano de la casa. 83% positivas recientes y en mínimo histórico del 50% ($14.99).",
+      "steamUrl": "https://store.steampowered.com/app/1569580/Blue_Prince/",
+      "specs": {
+        "min": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-2300 / Ryzen 3 1200",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+          "storage": "6 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-4690K / Ryzen 5 1500X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1080 / AMD RX 5700",
+          "storage": "6 GB"
+        }
+      }
+    },
+    {
+      "title": "PlateUp!",
+      "appId": 1599600,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1599600/header.jpg",
+      "category": "Gratis en Epic / Co-op",
+      "platforms": "PC • Steam Deck Verificado",
+      "description": "94% de reseñas positivas. Mezcla acción culinaria cooperativa con progresión roguelite y automatización de cocinas. Gratis hoy en Epic Games Store hasta las 13:00 AR.",
+      "steamUrl": "https://store.steampowered.com/app/1599600/PlateUp/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Quad Core i5 o equivalente AMD",
+          "ram": "8 GB RAM",
+          "gpu": "Intel HD Graphics 530 o equivalente",
+          "storage": "2 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Quad Core i5 / Ryzen 5",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 960 o equivalente AMD",
+          "storage": "2 GB"
+        }
+      }
+    },
+    {
+      "title": "Inscryption",
+      "appId": 1092790,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1092790/header.jpg",
+      "category": "Deckbuilder / Terror",
+      "platforms": "PC • Mac • Linux",
+      "description": "96% Extremadamente Positivas (77.611 reseñas). Una retorcida odisea de cartas que combina roguelike, escape-room y terror psicológico. Al 75% de descuento ($4.99) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/1092790/Inscryption/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-760 / Athlon II X4 645",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 550 Ti / Radeon HD 6850",
+          "storage": "3 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-3470 / AMD FX-4350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1050 / Radeon RX 460",
+          "storage": "3 GB"
+        }
+      }
+    },
+    {
+      "title": "Mass Effect Legendary Edition",
+      "appId": 1328670,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1328670/header.jpg",
+      "category": "RPG / Ciencia Ficción",
+      "platforms": "PC • Consolas",
+      "description": "Los tres juegos clásicos del comandante Shepard remasterizados en un solo paquete con más de 40 contenidos descargables. Con un brutal 90% de descuento en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-3570 / AMD FX-8350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 760 / Radeon 7970",
+          "storage": "120 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-7700 / Ryzen 7 3700X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1070 / Radeon Vega 56",
+          "storage": "120 GB"
+        }
+      }
+    },
+    {
+      "title": "Grim Fandango Remastered",
+      "appId": 316790,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/316790/header.jpg",
+      "category": "Clásico / Aventura",
+      "platforms": "PC • Mac • Linux",
+      "description": "94% Muy Positivas en español. La obra maestra noir de LucasArts con Manny Calavera, iluminación dinámica, texturas retocadas y orquesta en vivo. En oferta del 75% ($3.74).",
+      "steamUrl": "https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/",
+      "specs": {
+        "min": {
+          "os": "Windows Vista o posterior",
+          "cpu": "Intel Core 2 Duo 2.4 GHz / Athlon X2 2.8 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "Radeon HD 4650 / GeForce GT 220 / Intel HD 4000",
+          "storage": "6 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core 2 Duo 2.4 GHz o superior",
+          "ram": "4 GB RAM",
+          "gpu": "GPU compatible con OpenGL 3.3+",
+          "storage": "6 GB"
+        }
+      }
+    },
+    {
+      "title": "Half-Life",
+      "appId": 70,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/70/header.jpg",
+      "category": "Clásico / Retro FPS",
+      "platforms": "PC • Linux • SteamOS",
+      "description": "97% Extremadamente Positivas en español. El debut de Valve de 1998 que cambió para siempre la narrativa en los shooters en primera persona. Rebajado un 80% en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/70/HalfLife/",
+      "specs": {
+        "min": {
+          "os": "Windows XP / 10",
+          "cpu": "Procesador 500 MHz",
+          "ram": "96 MB RAM",
+          "gpu": "Tarjeta de video 16 MB",
+          "storage": "500 MB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Procesador 800 MHz o superior",
+          "ram": "128 MB RAM",
+          "gpu": "Tarjeta de video 32 MB o superior",
+          "storage": "4 GB"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "epic-games-plateup-gratis-cuarto-misterioso",
+      "tag": "Epic Games Store • Regalo Diario",
+      "title": "Epic Games Store acelera la Navidad: PlateUp! es el regalo número tres y ya corre la cuenta regresiva para el cuarto misterio",
+      "summary": "Tras Skull and Bones y My Time at Sandrock, la tienda libera PlateUp! hasta este sábado 19 a las 13:00 AR mientras los jugadores especulan con el próximo título oculto.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-countdown-to-fourth-giveaway.jpg",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-countdown-to-fourth-giveaway.jpg",
+      "body": [
+        "La maratón navideña de regalos diarios de Epic Games Store entró en velocidad crucero este viernes por la tarde. Luego de abrir las festividades con Skull and Bones Deluxe Edition y continuar el jueves con My Time at Sandrock, la plataforma liberó PlateUp! como el tercer Juego Misterioso de la temporada de fin de año. Quienes lo agreguen a su biblioteca antes de hoy sábado 19 de diciembre a las 13:00 hora argentina lo conservarán para siempre sin pagar un centavo.",
+        "PlateUp! es una elección ideal para las reuniones de diciembre. Desarrollado por It's happening y editado por Yogscast Games, combina el frenesí cooperativo de preparar y servir platos bajo presión con la estructura de un roguelite moderno: cada jornada completada te obliga a elegir nuevas mejoras, redistribuir mesas, automatizar procesos con cintas transportadoras o lidiar con clientes más exigentes. Además, el título ostenta un 94% de reseñas positivas y verificación completa para Steam Deck.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1599600/header.jpg",
+          "caption": "PlateUp! ofrece cocina cooperativa para hasta cuatro jugadores y automatización progresiva."
+        },
+        "Mientras tanto, la comunidad ya tiene los ojos puestos en la cuenta regresiva que desembocará en el cuarto regalo misterioso. El ritmo diario se mantendrá firme hasta el 7 de enero de 2027, alternando propuestas independientes queridas con producciones de mayor presupuesto que buscan sostener el tráfico de la tienda frente a la enorme competencia que representa la Oferta de Invierno de Steam.",
+        "Por fuera de los regalos oficiales, en foros especializados empezó a circular una pista intrigante: el conocido filtrador MeguminShiro aseguró que el cuarto juego misterioso pertenece a un catálogo restringido en Corea del Sur, lo que disparó todo tipo de teorías entre títulos de acción con clasificación adulta, RPG oscuros y survival horrors clásicos. Como siempre en estas fechas, lo mejor es no ilusionarse de más hasta ver el envoltorio rasgado a las 13:00, pero el simple hecho de mantener la tradición diaria ya convierte estas semanas en una cita obligada para cualquier usuario de PC.",
+        "La recomendación práctica para este sábado es clara: reclamá PlateUp! apenas puedas antes de que rote la vidriera, probalo en solitario o con amigos durante el fin de semana y preparate para una cadena de casi tres semanas consecutivas de incorporaciones gratuitas que prometen engrosar cualquier biblioteca digital."
+      ]
+    },
+    {
+      "id": "xbox-skydance-pelicula-halo-serie-warcraft",
+      "tag": "Cine, TV & Industria • Exclusiva",
+      "title": "Xbox y Skydance confirman la primera película oficial de Halo y una serie de televisión de Warcraft",
+      "summary": "En un anuncio histórico de cierre de año, Microsoft amplía su alianza multimedia para llevar dos de sus universos más grandes a la pantalla grande y al streaming.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://sm.ign.com/t/ign_ap/gallery/t/the-100-be/the-100-best-xbox-games-of-all-time_kd4p.600.jpg",
+      "image": "https://sm.ign.com/t/ign_ap/gallery/t/the-100-be/the-100-best-xbox-games-of-all-time_kd4p.600.jpg",
+      "body": [
+        "Microsoft decidió despedir 2026 con un golpe de efecto que lleva años resonando en la industria del entretenimiento. A través de una comunicación oficial firmada por Kayleen Walters, presidenta de Xbox XP, la compañía confirmó la ampliación de su acuerdo estratégico con Skydance para desarrollar dos adaptaciones de altísimo perfil: la primera película cinematográfica de Halo y una serie de televisión basada en el universo de Warcraft.",
+        "El movimiento no es menor si se observa el momento actual de ambas partes. Skydance —que tras los grandes acuerdos corporativos de este año agrupa bajo su paraguas tanto a Paramount como a Warner Bros.— ya venía trabajando junto a Xbox en la secuela de Una Película de Minecraft (prevista para julio de 2027) y en la adaptación cinematográfica de Call of Duty: Modern Warfare dirigida por Peter Berg para junio de 2028. Sumar Halo y Warcraft consolida una hoja de ruta audiovisual sin precedentes para la división de videojuegos de Microsoft.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1328670/header.jpg",
+          "caption": "Las grandes epopeyas de ciencia ficción y fantasía de los videojuegos buscan repetir el éxito de las adaptaciones recientes."
+        },
+        "Para Halo, el desafío es saldar una deuda histórica. Durante más de dos décadas hubo intentos fallidos por llevar al Jefe Maestro al cine, y aunque la serie de televisión tuvo momentos rescatables en su segunda temporada, nunca terminó de convencer a los fanáticos del canon original. Ahora, con un equipo renovado en el desarrollo de videojuegos y el respaldo cinematográfico de Skydance, la saga busca una película que capture la escala bélica y el misterio sci-fi que definieron a Xbox desde su debut.",
+        "En el caso de Warcraft, el regreso a la acción real o animación de alto presupuesto ocurre diez años después del estreno en cines de la cinta dirigida por Duncan Jones. Aquella película dividió a la crítica occidental pero demostró un enorme tirón global. El formato televisivo le da al universo de Azeroth algo que un largometraje de dos horas difícilmente puede ofrecer: tiempo para construir facciones, intrigas políticas, reinos enfrentados y personajes memorables sin comprimir décadas de historia.",
+        "Todavía no hay directores asignados, elencos confirmados ni ventanas de estreno para ninguno de los dos proyectos, pero el mensaje estratégico es transparente: las marcas insignia de Xbox ya no compiten únicamente en consolas y suscripciones, sino en la misma liga cultural que las franquicias más rentables del cine y la televisión contemporáneos."
+      ]
+    },
+    {
+      "id": "ps-blog-goty-2026-ganadores",
+      "tag": "Premios & Consolas • Balance 2026",
+      "title": "Los jugadores coronan lo mejor de 2026 en PlayStation Blog: GTA 6 arrasa con ocho trofeos y Capcom brilla como estudio",
+      "summary": "La votación anual de la comunidad dejó un mapa clarísimo de las preferencias del público en 19 categorías, con The Witcher 4 liderando entre los más esperados.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "9 min",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/12/217962b1b559142a0ba172a76a43309cc1688558.jpg?resize=1088%2C612&crop_strategy=smart",
+      "image": "https://blog.playstation.com/tachyon/2026/12/217962b1b559142a0ba172a76a43309cc1688558.jpg?resize=1088%2C612&crop_strategy=smart",
+      "body": [
+        "A diferencia de las galas dominadas por jurados especializados, los PlayStation Blog Game of the Year 2026 reflejan exclusivamente el voto popular de quienes juegan en PS4 y PS5. Los resultados publicados este viernes cerraron una de las votaciones más reñidas de la década en sus diecinueve categorías, pero también confirmaron una realidad abrumadora: Grand Theft Auto VI fue el fenómeno cultural indiscutible del año al alzarse con ocho trofeos Platino.",
+        "El peso del juego de Rockstar se sintió incluso en las ternas individuales de personajes, donde Lucia Caminos y Jason Duval se disputaron voto a voto el primer y segundo lugar en Mejor Personaje Nuevo. Detrás de ellos se coló un doble triunfo para Capcom gracias a Grace Ashcroft (Resident Evil Requiem) y Diana (Pragmata), dejando en claro que el survival horror y la ciencia ficción japonesa tuvieron un año extraordinario.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/2679460/header.jpg",
+          "caption": "El rol y las grandes producciones japonesas siguen marcando el pulso entre los jugadores de consola y PC."
+        },
+        "Más allá del dominio de Rockstar, la lista completa celebra una diversidad notable. En el apartado técnico y artístico brillaron Resident Evil Requiem (Oro en despliegue gráfico, diseño de audio y accesibilidad), Control Resonant de Remedy (Oro en dirección artística y Plata como estudio del año) y Ace Combat 8: Wings of Theve (Oro en banda sonora). En el terreno independiente, Hades II se quedó con el Platino seguido por BeamNG.drive, Big Walk y Mortal Shell 2.",
+        "En cuanto a juegos en curso, Fortnite volvió a liderar seguido de Genshin Impact y No Man's Sky, demostrando la vigencia de las comunidades que se actualizan mes tras mes. Y si miramos hacia adelante, el premio al Juego Más Esperado quedó en manos de The Witcher 4, escoltado por God of War Laufey (con fecha fijada para mayo de 2027), Resident Evil Veronica y Final Fantasy VII Revelation.",
+        "El cierre de la publicación también dejó novedades inmediatas para los suscriptores: Astro Bot se suma al catálogo de PS Plus Game Catalog, ya está disponible la demo de Fate/Extra Record en PS5 y Mega Man: Dual Override confirmó su desembarco para abril. En conjunto, los premios confirman que 2026 fue un año bisagra tanto en ambición técnica como en respaldo del público."
+      ]
+    },
+    {
+      "id": "steam-winter-sale-2026-minimos-historicos",
+      "tag": "Ofertas PC • Guía de Compras",
+      "title": "La Oferta de Invierno de Steam 2026 deja mínimos históricos en Divinity: Original Sin 2, Blue Prince y RimWorld",
+      "summary": "Con descuentos vigentes hasta el 4 de enero y la votación de los Steam Awards abierta hasta el 2, repasamos las rebajas más inteligentes del evento.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/435150/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/435150/header.jpg",
+      "body": [
+        "A dos días de haber comenzado, la Oferta de Invierno de Steam 2026 ya perfila cuáles son las compras más rentables de toda la temporada. Con fecha de cierre fijada para el lunes 4 de enero a las 10:00 PT y la votación de los Steam Awards 2026 abierta hasta el 2 de enero, la tienda de Valve ofrece una combinación ideal de clásicos eternos a precio simbólico y éxitos recientes que por fin tocan su piso histórico.",
+        "En el podio de valor por cada dólar invertido aparece Divinity: Original Sin 2 - Definitive Edition con un 75% de descuento ($11.24). Antes de que Baldur's Gate 3 redefiniera el estándar del RPG por turnos, Larian Studios ya había construido una obra maestra de libertad sistémica, combates elementales y cooperativo profundo que garantiza más de cien horas de juego. En un escalón similar de precio ridículo se encuentra Deus Ex: Human Revolution - Director's Cut al 90% ($1.99), una puerta de entrada impecable al immersive sim cyberpunk.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/294100/header.jpg",
+          "caption": "RimWorld rara vez se rebaja más del 20% ($27.99), lo que lo convierte en una compra segura durante la Winter Sale."
+        },
+        "Para quienes buscan experiencias de culto difíciles de replicar, RimWorld mantiene su raro mínimo histórico del 20% ($27.99). Si alguna vez esperaste un recorte mayor en el simulador de colonias de Ludeon Studios, la historia de precios demuestra que rara vez baja de esa cifra, respaldada por un 96% de reseñas recientes extremadamente positivas y una comunidad de mods inagotable.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1569580/header.jpg",
+          "caption": "Blue Prince alcanza su descuento más profundo hasta la fecha (-50%, $14.99) en la venta invernal de Raw Fury."
+        },
+        "La gran sorpresa indie del evento es Blue Prince, que cayó un 50% ($14.99) por primera vez desde su lanzamiento. Su mezcla de arquitectura modular, misterio de largo aliento y deducción pura lo convirtió en uno de los títulos más elogiados por creadores como Daniel Mullins y Localthunk. Sumando Return of the Obra Dinn al 33% ($13.39), esta Winter Sale tiene material sobrado para arrancar 2027 sin quedarse sin qué jugar."
+      ]
+    },
+    {
+      "id": "industria-palworld-epic-ioi-007-paradox-ia",
+      "tag": "Industria & Actualidad • Panorama",
+      "title": "Sacudón en la industria: Palworld sale de Epic Games Store, IO Interactive inicia secuela de 007 First Light y Paradox exige IA",
+      "summary": "Tres noticias clave marcan la agenda del fin de semana: reembolsos en Epic por la caída de una colaboración, luz verde al nuevo Bond y polémica laboral en Suecia.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/238010/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/238010/header.jpg",
+      "body": [
+        "El cierre de semana también trajo movimientos inesperados en la trastienda del desarrollo y la distribución digital. La noticia que más ruido generó entre los jugadores fue la retirada de Palworld de la Epic Games Store, acompañada por el inicio de reembolsos para quienes habían adquirido el título en dicha plataforma. Según los reportes de la jornada, la ruptura estuvo vinculada a una colaboración planificada con Fortnite que terminó cayéndose antes de concretarse, aunque la versión de Steam continúa operando con absoluta normalidad.",
+        "En paralelo, en un tono mucho más optimista, IO Interactive confirmó oficialmente el inicio del desarrollo de la secuela de 007 First Light. Tras el sólido desempeño del espía británico en su nueva etapa y el reciente reconocimiento en categorías narrativas del año, el estudio danés apuesta fuerte por convertir la licencia de James Bond en una franquicia de largo recorrido a la altura de Hitman.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/653530/header.jpg",
+          "caption": "Mientras las grandes editoras debaten sus modelos de producción, los indies de autor como Return of the Obra Dinn siguen marcando el norte creativo."
+        },
+        "La nota más controvertida de la jornada provino de Paradox Interactive, donde trascendió una directiva interna que convierte el uso de herramientas de inteligencia artificial en obligatorio para sus empleados. La medida reaviva un debate cada vez más tenso dentro de la industria sobre productividad, calidad creativa y condiciones laborales, en un año donde varios estudios han tenido que dar marcha atrás ante el rechazo de sus comunidades —como ocurrió hoy mismo con Dying Light 2, que eliminó anuncios en pantallas de carga tras las quejas de los jugadores—.",
+        "Por último, el lado más artesanal del hobby volvió a regalar una joya inesperada: un modder presentó una conversión total que transforma Fallout 3 en un RPG isométrico por turnos fiel a la era clásica de Interplay. Es el recordatorio perfecto de por qué la comunidad de PC sigue siendo el motor más creativo y resiliente del videojuego."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "P",
+        "L",
+        "A",
+        "T",
+        "E",
+        "U",
+        "P",
+        "",
+        "",
+        "C",
+        "",
+        "S"
+      ],
+      [
+        "R",
+        "",
+        "Z",
+        "",
+        "",
+        "N",
+        "",
+        "",
+        "",
+        "A",
+        "",
+        "K"
+      ],
+      [
+        "A",
+        "",
+        "E",
+        "",
+        "",
+        "D",
+        "",
+        "",
+        "",
+        "P",
+        "",
+        "Y"
+      ],
+      [
+        "G",
+        "",
+        "R",
+        "E",
+        "M",
+        "E",
+        "D",
+        "Y",
+        "",
+        "C",
+        "",
+        "D"
+      ],
+      [
+        "M",
+        "",
+        "O",
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "O",
+        "",
+        "A"
+      ],
+      [
+        "A",
+        "",
+        "T",
+        "",
+        "",
+        "T",
+        "O",
+        "B",
+        "Y",
+        "M",
+        "",
+        "N"
+      ],
+      [
+        "T",
+        "",
+        "H",
+        "",
+        "",
+        "A",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "C"
+      ],
+      [
+        "A",
+        "",
+        "",
+        "",
+        "",
+        "L",
+        "E",
+        "S",
+        "H",
+        "Y",
+        "",
+        "E"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "D",
+        "E",
+        "U",
+        "S",
+        "E",
+        "X",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "R",
+        "I",
+        "M",
+        "W",
+        "O",
+        "R",
+        "L",
+        "D",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Juego gratis del día en Epic Games Store (18-19 dic): cocina roguelite cooperativa.",
+        "answer": "PLATEUP",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 6,
+        "clue": "Estudio de Control Resonant, ganador de Plata en los PS Blog GOTY 2026.",
+        "answer": "REMEDY",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "num": 7,
+        "clue": "Compositor de Undertale y creador del Banger OST de hoy: ___ Fox.",
+        "answer": "TOBY",
+        "row": 5,
+        "col": 5
+      },
+      {
+        "num": 8,
+        "clue": "Antagonista misterioso de la cabaña de Inscryption.",
+        "answer": "LESHY",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 13,
+        "clue": "Clásico cyberpunk de Adam Jensen, rebajado un 90% ($1.99) en Steam.",
+        "answer": "DEUSEX",
+        "row": 8,
+        "col": 4
+      },
+      {
+        "num": 14,
+        "clue": "Simulador de colonias sci-fi con narradores de IA, en mínimo histórico (-20%).",
+        "answer": "RIMWORLD",
+        "row": 10,
+        "col": 3
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 1,
+        "clue": "Aventura sci-fi de Capcom con Diana, destacada en los PS Blog GOTY 2026.",
+        "answer": "PRAGMATA",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Mundo de Warcraft que llegará a la televisión junto a Skydance.",
+        "answer": "AZEROTH",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 3,
+        "clue": "RPG indie de Toby Fox célebre por el tema Megalovania.",
+        "answer": "UNDERTALE",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 4,
+        "clue": "Estudio ganador del Oro en los PS Blog Game of the Year 2026.",
+        "answer": "CAPCOM",
+        "row": 0,
+        "col": 9
+      },
+      {
+        "num": 5,
+        "clue": "Productora socia de Xbox para la película de Halo y la serie de Warcraft.",
+        "answer": "SKYDANCE",
+        "row": 0,
+        "col": 11
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "S",
+        "L",
+        "Ñ",
+        "B",
+        "Q",
+        "A",
+        "B",
+        "K",
+        "C",
+        "H",
+        "A",
+        "L",
+        "O",
+        "N"
+      ],
+      [
+        "V",
+        "N",
+        "E",
+        "C",
+        "N",
+        "I",
+        "R",
+        "P",
+        "E",
+        "U",
+        "L",
+        "B",
+        "C",
+        "N"
+      ],
+      [
+        "D",
+        "Z",
+        "Ñ",
+        "T",
+        "S",
+        "W",
+        "I",
+        "D",
+        "F",
+        "V",
+        "G",
+        "A",
+        "Z",
+        "I"
+      ],
+      [
+        "I",
+        "K",
+        "U",
+        "F",
+        "Z",
+        "I",
+        "H",
+        "P",
+        "U",
+        "Z",
+        "D",
+        "I",
+        "J",
+        "D"
+      ],
+      [
+        "V",
+        "T",
+        "Z",
+        "A",
+        "M",
+        "N",
+        "A",
+        "K",
+        "S",
+        "L",
+        "S",
+        "N",
+        "Y",
+        "A"
+      ],
+      [
+        "I",
+        "N",
+        "A",
+        "R",
+        "V",
+        "S",
+        "L",
+        "R",
+        "Y",
+        "R",
+        "D",
+        "A",
+        "E",
+        "R"
+      ],
+      [
+        "N",
+        "R",
+        "U",
+        "C",
+        "L",
+        "C",
+        "F",
+        "M",
+        "I",
+        "O",
+        "L",
+        "V",
+        "C",
+        "B"
+      ],
+      [
+        "I",
+        "W",
+        "V",
+        "R",
+        "C",
+        "R",
+        "L",
+        "O",
+        "O",
+        "H",
+        "R",
+        "O",
+        "N",
+        "O"
+      ],
+      [
+        "T",
+        "Y",
+        "W",
+        "A",
+        "X",
+        "Y",
+        "I",
+        "C",
+        "M",
+        "P",
+        "O",
+        "L",
+        "A",
+        "K"
+      ],
+      [
+        "Y",
+        "J",
+        "Q",
+        "W",
+        "E",
+        "P",
+        "F",
+        "P",
+        "W",
+        "A",
+        "W",
+        "A",
+        "D",
+        "A"
+      ],
+      [
+        "X",
+        "Z",
+        "Q",
+        "V",
+        "S",
+        "T",
+        "E",
+        "A",
+        "A",
+        "T",
+        "M",
+        "G",
+        "Y",
+        "H"
+      ],
+      [
+        "O",
+        "S",
+        "D",
+        "C",
+        "U",
+        "I",
+        "O",
+        "C",
+        "J",
+        "E",
+        "I",
+        "E",
+        "K",
+        "P"
+      ],
+      [
+        "Ñ",
+        "Z",
+        "M",
+        "R",
+        "E",
+        "O",
+        "Q",
+        "H",
+        "P",
+        "M",
+        "R",
+        "M",
+        "S",
+        "I"
+      ],
+      [
+        "S",
+        "L",
+        "S",
+        "R",
+        "D",
+        "N",
+        "P",
+        "U",
+        "E",
+        "T",
+        "A",
+        "L",
+        "P",
+        "Y"
+      ]
+    ],
+    "words": [
+      "PLATEUP",
+      "SKYDANCE",
+      "HALO",
+      "WARCRAFT",
+      "METAPHOR",
+      "INSCRYPTION",
+      "RIMWORLD",
+      "OBRADINN",
+      "DEUSEX",
+      "DIVINITY",
+      "HALFLIFE",
+      "MEGALOVANIA",
+      "CAPCOM",
+      "BLUEPRINCE"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el tercer Juego Misterioso de las Ofertas Festivas de Epic Games Store, gratis hasta hoy sábado 19 de diciembre a las 13:00 AR.",
+      "En este juego cooperativo para hasta cuatro personas no solo cocinás bajo presión: también diseñás el salón y automatizás la cocina con elementos roguelite.",
+      "Tengo un 94% de reseñas positivas en Steam y estoy verificado para Steam Deck: ¿qué juego soy?"
+    ],
+    "answer": "PLATEUP!",
+    "accepted": [
+      "plateup!",
+      "plateup",
+      "plate up"
+    ]
+  }
+}

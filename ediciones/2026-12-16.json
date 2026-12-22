@@ -1,0 +1,1043 @@
+{
+  "id": "2026-12-16",
+  "editionNumber": 8,
+  "dateLabel": "Miércoles 16 de diciembre de 2026",
+  "trending": [
+    "#MetroidRavenousDirect",
+    "#UntilDawn2_30FPS",
+    "#WatchDogsLegionCut",
+    "#DefiladeRTS",
+    "#TaintedGrail2027"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "originalPrice": "$59.99",
+    "until": "Últimas 24 horas: gratis hasta mañana jueves 17/12 (13:00 AR)",
+    "description": "Último día para reclamar gratis en Epic Games Store la aventura naval de Ubisoft junto al paquete Legendary Kingpin Boost antes del próximo regalo misterioso.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Monster Hunter Stories 3: Twisted Reflection",
+      "appId": 2852190,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2852190/header.jpg",
+      "discount": "-45%",
+      "oldPrice": "$69.99",
+      "newPrice": "$38.49",
+      "ends": "Promoción especial hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2852190/"
+    },
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "appId": 2288340,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2288340/header.jpg",
+      "discount": "-30%",
+      "oldPrice": "$69.99",
+      "newPrice": "$48.99",
+      "ends": "Oferta de mitad de semana hasta el 17/12",
+      "steamUrl": "https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/"
+    },
+    {
+      "title": "No Man's Sky",
+      "appId": 275850,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg",
+      "discount": "-60%",
+      "oldPrice": "$59.99",
+      "newPrice": "$23.99",
+      "ends": "Últimas horas de promoción especial",
+      "steamUrl": "https://store.steampowered.com/app/275850/No_Mans_Sky/"
+    },
+    {
+      "title": "Dead Cells",
+      "appId": 588650,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/588650/header.jpg",
+      "discount": "-50%",
+      "oldPrice": "$24.99",
+      "newPrice": "$12.49",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/588650/Dead_Cells/"
+    },
+    {
+      "title": "System Shock",
+      "appId": 482400,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/482400/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$39.99",
+      "newPrice": "$11.99",
+      "ends": "Promoción especial por 48 horas",
+      "steamUrl": "https://store.steampowered.com/app/482400/System_Shock/"
+    }
+  ],
+  "ost": {
+    "track": "I Really Want to Stay at Your House",
+    "game": "Cyberpunk 2077 / Cyberpunk: Edgerunners",
+    "composer": "Rosa Walton & Hallie Coggins",
+    "why": "De sonar en la radio de Night City a convertirse en el himno emocional más recordado de toda la franquicia tras Edgerunners.",
+    "listenUrl": "https://www.youtube.com/watch?v=KvMY1uzSC1E"
+  },
+  "games": [
+    {
+      "title": "Baldur's Gate 3",
+      "appId": 1086940,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • macOS • PS5 • Xbox",
+      "description": "96% Extremadamente Positivas (y 98% en los últimos 30 días): el RPG definitivo de Larian Studios con libertad táctica y narrativa inigualable.",
+      "steamUrl": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-4690 / AMD FX-8350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 / AMD RX 480 (4 GB VRAM)",
+          "storage": "150 GB SSD"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 Super / AMD RX 5700 XT (8 GB VRAM)",
+          "storage": "150 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Defilade",
+      "appId": 5246700,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • macOS • Steam",
+      "description": "Estrenado ayer 15 de diciembre con 84% de reseñas Muy Positivas (1,029 opiniones): RTS bélico con soldados de IA autónoma, trincheras y túneles.",
+      "steamUrl": "https://store.steampowered.com/app/5246700/Defilade/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1300X",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1650 / AMD RX 570 (4 GB VRAM, Vulkan)",
+          "storage": "10 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 11 64-bit",
+          "cpu": "Intel Core i7-10700 / AMD Ryzen 7 5800X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 3060 / AMD RX 6700 XT (8 GB VRAM)",
+          "storage": "10 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "ELDEN RING",
+      "appId": 1245620,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+      "category": "Action RPG",
+      "platforms": "PC • PS4 • PS5 • Xbox",
+      "description": "94% Muy Positivas (y 97% recientes): la obra cumbre de FromSoftware y George R. R. Martin en las Tierras Intermedias.",
+      "steamUrl": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-8400 / AMD Ryzen 3 3300X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 1060 3 GB / AMD RX 580 4 GB",
+          "storage": "60 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1070 8 GB / AMD RX Vega 56 8 GB",
+          "storage": "60 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Ori and the Will of the Wisps",
+      "appId": 1057090,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1057090/header.jpg",
+      "category": "Metroidvania",
+      "platforms": "PC • Xbox • Switch",
+      "description": "96% Extremadamente Positivas: plataformas y exploración pintados a mano con banda sonora orquestal inolvidable.",
+      "steamUrl": "https://store.steampowered.com/app/1057090/Ori_and_the_Will_of_the_Wisps/",
+      "specs": {
+        "min": {
+          "os": "Windows 10",
+          "cpu": "Intel Core i5-4460 / AMD Athlon X4",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 950 / AMD R7 370",
+          "storage": "20 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Intel Core i5 Skylake / AMD Ryzen 3",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 / AMD RX 570",
+          "storage": "20 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Dead Cells",
+      "appId": 588650,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/588650/header.jpg",
+      "category": "Roguelite / Acción",
+      "platforms": "PC • Consolas • Móviles",
+      "description": "96% Extremadamente Positivas y al 50% de descuento ($12.49): combate frenético 2D, cientos de armas y rejugabilidad infinita.",
+      "steamUrl": "https://store.steampowered.com/app/588650/Dead_Cells/",
+      "specs": {
+        "min": {
+          "os": "Windows 7+",
+          "cpu": "Intel i5+",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA 450 GTS / Radeon HD 5750",
+          "storage": "500 MB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Intel i5+ / Ryzen 3",
+          "ram": "4 GB RAM",
+          "gpu": "GTX 650 / Radeon HD 7750",
+          "storage": "500 MB disponibles"
+        }
+      }
+    },
+    {
+      "title": "No Man's Sky",
+      "appId": 275850,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg",
+      "category": "Exploración Espacial",
+      "platforms": "PC • PS4 • PS5 • Xbox • Switch",
+      "description": "98% Extremadamente Positivas en reseñas recientes y al 60% ($23.99): galaxia infinita sin pantallas de carga, cross-save y decenas de expansiones gratuitas.",
+      "steamUrl": "https://store.steampowered.com/app/275850/No_Mans_Sky/",
+      "specs": {
+        "min": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i3",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 3 GB / AMD RX 470 4 GB",
+          "storage": "15 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 / Ryzen 5",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / AMD RX 5700",
+          "storage": "15 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "System Shock",
+      "appId": 482400,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/482400/header.jpg",
+      "category": "Clásico / Retro",
+      "platforms": "PC • PS5 • Xbox Series",
+      "description": "Remake fiel del mito cyberpunk de 1994 al 70% de descuento ($11.99): enfrentá a la IA SHODAN en la estación Citadel.",
+      "steamUrl": "https://store.steampowered.com/app/482400/System_Shock/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2400 / AMD FX-8320",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 670 / AMD HD 7870 (2 GB VRAM)",
+          "storage": "10 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-3770 / AMD FX-8350",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 970 / AMD R9 290 (4 GB VRAM)",
+          "storage": "10 GB SSD"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "metroid-ravenous-direct-enero-switch-2",
+      "tag": "Nintendo Switch 2 • Exclusivos",
+      "title": "Nintendo anuncia un Metroid Ravenous Direct de 15 minutos para el 7 de enero rumbo a su estreno en Switch 2",
+      "summary": "La transmisión presentará novedades inéditas de la próxima aventura 2D de Samus Aran exactamente tres semanas antes de su lanzamiento mundial el 28 de enero de 2027.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://static.beebom.com/wp-content/uploads/2026/12/metroid-ravenous-direct-image.jpg?w=1168&quality=75",
+      "image": "https://static.beebom.com/wp-content/uploads/2026/12/metroid-ravenous-direct-image.jpg?w=1168&quality=75",
+      "body": [
+        "Nintendo decidió acelerar la agenda informativa de principios de 2027 antes de que termine el año. En las últimas horas, la compañía confirmó oficialmente la emisión de un Metroid Ravenous Direct programado para el próximo jueves 7 de enero de 2027 a las 6:00 PT (11:00 de la mañana en Argentina), una presentación dedicada íntegramente a mostrar quince minutos de material inédito sobre la próxima entrega principal en 2D de Samus Aran para Nintendo Switch 2.",
+        "El momento elegido no es casual: el evento digital se emitirá exactamente tres semanas antes del lanzamiento mundial del juego, fijado para el 28 de enero de 2027 en exclusiva para la nueva consola híbrida de Nintendo. Con las reservas ya abiertas y el impulso reciente del remake de Ocarina of Time en la plataforma, la gran N busca que Samus lidere la primera gran ola comercial del año calendario.",
+        "Aunque el comunicado oficial mantuvo el habitual tono enigmático —invitando a los seguidores a conectarse para descubrir detalles jugables y mecánicas frescas—, la duración de quince minutos sugiere un repaso profundo por la estructura del mapa, nuevas habilidades de combate, jefes finales y el aprovechamiento técnico del hardware de Switch 2.",
+        {
+          "type": "image",
+          "src": "https://cdn.colombia.com/sdi/2026/12/16/videojuegos-que-llegan-en-diciembre-de-2026-a-pc-y-consolas-1370149.jpg",
+          "caption": "Nintendo Switch 2 cierra diciembre con lanzamientos clave y ya prepara su gran arranque de enero con Samus Aran."
+        },
+        "Además, el anuncio llega en una semana particularmente movida para la consola, que también recibe contenidos como la segunda oleada de Fire Emblem: Fortune's Weave y adaptaciones optimizadas de títulos recientes. Para los seguidores del género metroidvania, el Direct del 7 de enero será la prueba de fuego para comprobar cómo evoluciona la fórmula clásica tras el listón altísimo que dejó la saga en la generación anterior."
+      ]
+    },
+    {
+      "id": "defilade-rts-estreno-steam-ia",
+      "tag": "PC Gaming • Estrategia",
+      "title": "Defilade debuta en Steam con soldados de IA autónoma y supera las mil reseñas Muy Positivas en apenas 24 horas",
+      "summary": "El ambicioso RTS creado por el desarrollador independiente RBGames combina combate moderno entre tres facciones, redes de túneles y físicas sin contenido generado por IA.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/header.jpg",
+      "body": [
+        "Entre los lanzamientos independientes de esta semana en PC, pocos casos llamaron tanto la atención como el estreno en Acceso Anticipado de Defilade. Publicado ayer martes 15 de diciembre por RBGames, el título de estrategia en tiempo real pasó en cuestión de horas de ser un proyecto seguido por entusiastas del género a superar las 1.029 reseñas en Steam con un sólido 84% de valoraciones positivas.",
+        "El atractivo principal detrás de ese despegue radica en su sistema de inteligencia artificial táctica para la infantería. Ambientado en conflictos contemporáneos con tres facciones diferenciadas —Oeste, Este y Rebeldes—, Defilade plantea escenarios que van desde guerra de trincheras hasta combate urbano y desiertos abiertos, donde cada soldado toma decisiones propias de cobertura, flanqueo y supervivencia sin exigir microgestión constante en cada segundo.",
+        "Lejos de limitarse a escaramuzas frontales, el juego permite excavar redes avanzadas de túneles para ejecutar emboscadas de guerrilla, plantar artefactos explosivos improvisados, desplegar drones terrestres suicidas y montar unidades antitanque o antiaéreas directamente sobre vehículos en movimiento. Esa libertad táctica ya está dando pie a partidas multijugador caóticas y muy creativas.",
+        "Otro detalle destacado por el estudio es su apuesta por la producción artesanal: alrededor del 99% de las animaciones provienen de captura de movimiento humana real y los efectos de explosiones y humo se simulan mediante software de partículas 3D propio ajustado con metraje real, aclarando explícitamente que no hay generación por IA durante la partida. Con más de 500 ajustes aplicados desde su demo de hace dos semanas, Defilade se perfila como una de las sorpresas estratégicas del cierre de 2026."
+      ]
+    },
+    {
+      "id": "ace-combat-8-y-mh-stories-3-ofertas-previas",
+      "tag": "Ofertas • Últimas Horas",
+      "title": "ACE COMBAT 8: WINGS OF THEVE y Monster Hunter Stories 3 lideran las rebajas previas al Winter Sale de Steam",
+      "summary": "A menos de 24 horas del gran evento invernal de Valve, varios lanzamientos importantes de 2026 activaron descuentos agresivos que vencen mañana 17 de diciembre.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2288340/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2288340/header.jpg",
+      "body": [
+        "La antesala de las Rebajas de Invierno de Steam 2026 está dejando oportunidades muy puntuales para quienes revisan la tienda antes del recambio general de mañana jueves 17 de diciembre. Dos de las producciones japonesas más destacadas del año, ACE COMBAT 8: WINGS OF THEVE y Monster Hunter Stories 3: Twisted Reflection, encabezan las promociones especiales de mitad de semana con rebajas que caducan justo antes de que arranque el evento invernal.",
+        "En el caso de ACE COMBAT 8: WINGS OF THEVE, Bandai Namco aplicó un descuento del 30% sobre su precio regular de $69.99, dejándolo en $48.99 dentro de la promoción Midweek Deal. La nueva entrega de combate aéreo arcade mantiene intacto el pulso cinematográfico de la franquicia, con duelos supersónicos entre nubes volumétricas, misiones de escolta nocturna y una banda sonora épica que acompaña cada maniobra límite.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/2852190/header.jpg",
+          "caption": "Monster Hunter Stories 3: Twisted Reflection bajó un 45% hasta el 17 de diciembre, posicionándose como una de las mejores ofertas JRPG de la semana."
+        },
+        "Por su parte, Capcom rebajó Monster Hunter Stories 3: Twisted Reflection en un 45%, pasando de $69.99 a $38.49 hasta mañana 17 de diciembre. La tercera entrega de la subsaga por turnos amplía el sistema de crianza de Monsties, introduce biomas más verticales y profundiza una historia centrada en el choque entre facciones, consolidándose como una alternativa accesible y profunda frente a la rama principal de acción.",
+        "En paralelo, la industria sigue sumando anuncios de cara a 2027: Questline y Awaken Realms presentaron Tainted Grail: A King Foretold como el capítulo final independiente de su universo de fantasía oscura (con 50 mazmorras y exploración vertical mediante planeo y gancho), mientras que en el terreno de consolas Sony confirmó que Until Dawn 2 llegará en enero bloqueado a 30 FPS tanto en PS5 como en PS5 Pro, y distintos reportes corroboran que Ubisoft prepara una edición Director's Cut para revitalizar Watch Dogs: Legion."
+      ]
+    },
+    {
+      "id": "no-mans-sky-98-resenas-y-system-shock-rebaja",
+      "tag": "Ciencia Ficción • PC Gaming",
+      "title": "No Man's Sky alcanza un 98% de reseñas Extremadamente Positivas y cae un 60% junto a ofertas sci-fi como System Shock",
+      "summary": "El título espacial de Hello Games corona su mejor momento histórico en Steam mientras clásicos modernos del género aprovechan la semana con descuentos de hasta el 70%.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg",
+      "body": [
+        "Pocas historias de redención en el desarrollo de videojuegos resultan tan elocuentes como la de No Man's Sky, pero lo que sorprende al cierre de 2026 es que su curva de aprobación siga subiendo diez años después de su debut original. En los últimos treinta días, casi cinco mil jugadores dejaron su evaluación en Steam y el 98% de esas reseñas fueron positivas, otorgándole la etiqueta de Extremadamente Positivas en su tramo reciente.",
+        "El respaldo coincide con una promoción especial del 60% que reduce su valor de $59.99 a $23.99 por tiempo limitado. Con soporte completo de juego cruzado y guardado compartido entre PC, PlayStation 5, PS5 Pro, Xbox Series, Switch, macOS y visores de realidad virtual, la galaxia procedural de Hello Games acumula una década de expansiones gratuitas que transformaron por completo la exploración, el comercio, la construcción de bases y las expediciones comunitarias.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/482400/header.jpg",
+          "caption": "System Shock también celebra la semana sci-fi con un 70% de descuento en Steam, quedando en apenas $11.99."
+        },
+        "Quienes prefieran una ciencia ficción más opresiva y claustrofóbica también tienen una cita obligada esta semana en Steam con el remake de System Shock al 70% de descuento ($11.99 frente a su precio habitual de $39.99). Desarrollado por Nightdive Studios, el regreso de la estación espacial Citadel y la implacable inteligencia artificial SHODAN respeta la estructura laberíntica de 1994 con una estética retrofuturista muy marcada, demostrando que hay espacio tanto para la inmensidad cósmica como para el terror cibernético clásico."
+      ]
+    },
+    {
+      "id": "baldurs-gate-3-elden-ring-ori-cierre-2026",
+      "tag": "Análisis • Referentes de PC",
+      "title": "Por qué Baldur's Gate 3, Elden Ring y Ori and the Will of the Wisps siguen dominando la conversación gamer al cierre de 2026",
+      "summary": "Con 96% a 98% de aprobación reciente en Steam, estos tres referentes demuestran que el diseño artesanal y la rejugabilidad siguen venciendo al desgaste del tiempo.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+      "body": [
+        "A medida que diciembre entra en su segunda mitad y los listados de lo mejor del año se llenan de estrenos recientes, resulta llamativo observar qué juegos siguen encabezando las métricas de satisfacción en Steam. Lejos de quedar archivados tras su lanzamiento, títulos como Baldur's Gate 3, Elden Ring y Ori and the Will of the Wisps mantienen porcentajes de aprobación que rondan entre el 94% y el 98% incluso en las reseñas publicadas durante las últimas cuatro semanas.",
+        "En el caso de Baldur's Gate 3, las cifras hablan por sí solas: más de diez mil usuarios lo evaluaron en el último mes con un 98% de votos positivos, elevando su promedio histórico al 96% sobre más de 456.000 reseñas en inglés. La combinación de siete héroes de origen con agendas propias, el sistema reactivo de Dungeons & Dragons, el soporte oficial para herramientas de mods y las partidas cooperativas de hasta cuatro jugadores siguen convirtiendo cada campaña en una experiencia irrepetible.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+          "caption": "Elden Ring alcanza un 97% de reseñas positivas recientes en Steam, impulsado por la comunidad y su mundo interconectado."
+        },
+        "Algo similar ocurre con Elden Ring, que pese a haber debutado en febrero de 2022 registra un impresionante 97% de reseñas positivas en los últimos 30 días. El diseño de las Tierras Intermedias —capaz de premiar tanto la exploración silenciosa como la experimentación constante con cenizas de guerra, hechizos y builds híbridas— conserva intacta su capacidad de asombro, mientras los anuncios recientes de FromSoftware renuevan el entusiasmo de la comunidad.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1057090/header.jpg",
+          "caption": "Ori and the Will of the Wisps conserva un 96% histórico en Steam gracias a su dirección artística y fluidez plataformera."
+        },
+        "Completa este trío de permanencia Ori and the Will of the Wisps, con un 96% de reseñas Extremadamente Positivas (y un 99% en español). En una industria muchas veces obsesionada con los servicios en vivo y las temporadas efímeras, el éxito sostenido de estos tres referentes confirma una lección clara: cuando una obra combina identidad artística fuerte, sistemas profundos y respeto por el jugador, su vigencia se mide en años y no en semanas."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "M",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "D",
+        "E",
+        "F",
+        "I",
+        "L",
+        "A",
+        "D",
+        "E",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "T",
+        "#",
+        "#",
+        "#",
+        "C",
+        "#",
+        "V",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "W",
+        "A",
+        "R",
+        "#",
+        "#",
+        "#",
+        "E",
+        "P",
+        "I",
+        "C",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "O",
+        "R",
+        "I",
+        "#",
+        "#",
+        "#",
+        "V",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "I",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "D",
+        "E",
+        "A",
+        "D",
+        "C",
+        "E",
+        "L",
+        "L",
+        "S",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#",
+        "H",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "P",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "R",
+        "C",
+        "A",
+        "D",
+        "E",
+        "D",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "S",
+        "T",
+        "E",
+        "A",
+        "M",
+        "#",
+        "#",
+        "#",
+        "N",
+        "#"
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "RTS indie estrenado ayer en Steam con soldados de IA autónoma (8 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "DEFILADE"
+      },
+      {
+        "num": 5,
+        "clue": "Palabra en inglés para guerra, presente en múltiples sagas tácticas (3 letras)",
+        "row": 3,
+        "col": 0,
+        "answer": "WAR"
+      },
+      {
+        "num": 6,
+        "clue": "Tienda que regala Skull and Bones Deluxe Edition hasta mañana (4 letras)",
+        "row": 3,
+        "col": 6,
+        "answer": "EPIC"
+      },
+      {
+        "num": 7,
+        "clue": "Protagonista del aclamado metroidvania The Will of the Wisps (3 letras)",
+        "row": 4,
+        "col": 2,
+        "answer": "ORI"
+      },
+      {
+        "num": 8,
+        "clue": "Famoso roguevania de Motion Twin con 50% de descuento en Steam (9 letras)",
+        "row": 6,
+        "col": 2,
+        "answer": "DEADCELLS"
+      },
+      {
+        "num": 11,
+        "clue": "Estilo clásico de acción directa nacido en los salones recreativos (6 letras)",
+        "row": 9,
+        "col": 4,
+        "answer": "ARCADE"
+      },
+      {
+        "num": 12,
+        "clue": "Plataforma de PC que mañana inicia sus Rebajas de Invierno (5 letras)",
+        "row": 11,
+        "col": 2,
+        "answer": "STEAM"
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Saga de Nintendo cuyo título Ravenous tendrá Direct el 7 de enero (7 letras)",
+        "row": 0,
+        "col": 2,
+        "answer": "METROID"
+      },
+      {
+        "num": 3,
+        "clue": "___ Combat 8: Wings of Theve, en oferta al 30% en Steam (3 letras)",
+        "row": 1,
+        "col": 6,
+        "answer": "ACE"
+      },
+      {
+        "num": 4,
+        "clue": "Renacimiento o regreso de una franquicia clásica como Watch Dogs: Legion (7 letras)",
+        "row": 0,
+        "col": 8,
+        "answer": "REVIVAL"
+      },
+      {
+        "num": 9,
+        "clue": "Estudio japonés detrás de Monster Hunter Stories 3 y Dead Rising (6 letras)",
+        "row": 6,
+        "col": 6,
+        "answer": "CAPCOM"
+      },
+      {
+        "num": 10,
+        "clue": "Icónica inteligencia artificial antagonista de System Shock (6 letras)",
+        "row": 6,
+        "col": 10,
+        "answer": "SHODAN"
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "R",
+        "G",
+        "R",
+        "S",
+        "A",
+        "A",
+        "C",
+        "E",
+        "C",
+        "O",
+        "M",
+        "B",
+        "A",
+        "T"
+      ],
+      [
+        "C",
+        "M",
+        "F",
+        "V",
+        "F",
+        "W",
+        "H",
+        "J",
+        "O",
+        "E",
+        "L",
+        "G",
+        "Z",
+        "T"
+      ],
+      [
+        "Q",
+        "S",
+        "N",
+        "A",
+        "D",
+        "O",
+        "H",
+        "S",
+        "X",
+        "M",
+        "I",
+        "A",
+        "X",
+        "Q"
+      ],
+      [
+        "U",
+        "D",
+        "F",
+        "X",
+        "G",
+        "N",
+        "I",
+        "R",
+        "N",
+        "E",
+        "D",
+        "L",
+        "E",
+        "F"
+      ],
+      [
+        "A",
+        "Z",
+        "J",
+        "H",
+        "S",
+        "P",
+        "Z",
+        "P",
+        "C",
+        "I",
+        "E",
+        "G",
+        "D",
+        "N"
+      ],
+      [
+        "O",
+        "Q",
+        "P",
+        "O",
+        "D",
+        "A",
+        "H",
+        "S",
+        "D",
+        "D",
+        "F",
+        "S",
+        "E",
+        "O"
+      ],
+      [
+        "V",
+        "I",
+        "M",
+        "E",
+        "T",
+        "R",
+        "O",
+        "I",
+        "D",
+        "Y",
+        "E",
+        "O",
+        "F",
+        "M"
+      ],
+      [
+        "D",
+        "E",
+        "T",
+        "N",
+        "I",
+        "A",
+        "T",
+        "S",
+        "G",
+        "N",
+        "M",
+        "C",
+        "I",
+        "A"
+      ],
+      [
+        "S",
+        "C",
+        "S",
+        "R",
+        "U",
+        "D",
+        "L",
+        "A",
+        "B",
+        "N",
+        "H",
+        "T",
+        "L",
+        "N"
+      ],
+      [
+        "F",
+        "V",
+        "S",
+        "X",
+        "V",
+        "T",
+        "R",
+        "P",
+        "G",
+        "G",
+        "P",
+        "G",
+        "A",
+        "S"
+      ],
+      [
+        "V",
+        "Q",
+        "X",
+        "L",
+        "W",
+        "F",
+        "C",
+        "S",
+        "X",
+        "S",
+        "Z",
+        "I",
+        "D",
+        "S"
+      ],
+      [
+        "T",
+        "J",
+        "T",
+        "F",
+        "X",
+        "X",
+        "W",
+        "E",
+        "X",
+        "O",
+        "F",
+        "G",
+        "E",
+        "K"
+      ],
+      [
+        "I",
+        "U",
+        "N",
+        "O",
+        "I",
+        "G",
+        "E",
+        "L",
+        "O",
+        "U",
+        "N",
+        "B",
+        "L",
+        "Y"
+      ],
+      [
+        "P",
+        "R",
+        "J",
+        "A",
+        "S",
+        "L",
+        "L",
+        "E",
+        "C",
+        "D",
+        "A",
+        "E",
+        "D",
+        "Z"
+      ]
+    ],
+    "words": [
+      "ELDENRING",
+      "BALDURS",
+      "DEFILADE",
+      "METROID",
+      "DEADCELLS",
+      "NOMANSSKY",
+      "ACECOMBAT",
+      "SHODAN",
+      "LEGION",
+      "TAINTED"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy un exclusivo de PlayStation 5 desarrollado por Firesprite que llegará el 28 de enero de 2027.",
+      "En mi historia de terror interactivo cada decisión define quién sobrevive y quién muere, con guionistas vinculados al estudio de Dispatch.",
+      "Esta semana fui noticia porque mi ficha técnica confirmó que correré bloqueado a 30 FPS incluso en PS5 Pro: ¿qué juego soy?"
+    ],
+    "answer": "UNTIL DAWN 2",
+    "accepted": [
+      "until dawn 2",
+      "until dawn"
+    ]
+  }
+}

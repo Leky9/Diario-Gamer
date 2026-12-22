@@ -1,0 +1,1032 @@
+{
+  "id": "2026-12-22",
+  "editionNumber": 14,
+  "dateLabel": "Martes 22 de diciembre de 2026",
+  "trending": [
+    "#DemonicMahjongGratis",
+    "#OneShot10Anos",
+    "#OcarinaOfTimeNavidad",
+    "#RE4RemakeMinimo",
+    "#WinterSaleSteam2026"
+  ],
+  "epicFree": {
+    "title": "Demonic Mahjong",
+    "originalPrice": "$16.99",
+    "until": "Gratis hasta hoy martes 22/12 a las 13:00 AR (luego cambia al Juego Misterioso #7)",
+    "description": "Sexto Juego Misterioso de las Ofertas Festivas de Epic Games Store. Un roguelike deckbuilder estilo Balatro que cambia el póker por fichas de Mahjong en el inframundo mitológico chino (96% de reseñas positivas en Steam).",
+    "claimUrl": "https://store.epicgames.com/p/demonic-mahjong-b2778d"
+  },
+  "steamDeals": [
+    {
+      "title": "Resident Evil 4 (2023)",
+      "appId": 2050650,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$39.99",
+      "newPrice": "$9.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
+    },
+    {
+      "title": "Sons Of The Forest",
+      "appId": 1326470,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
+      "discount": "-73%",
+      "oldPrice": "$29.99",
+      "newPrice": "$8.09",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/"
+    },
+    {
+      "title": "Crusader Kings III",
+      "appId": 1158310,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1158310/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$49.99",
+      "newPrice": "$14.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/"
+    },
+    {
+      "title": "Grand Theft Auto IV: The Complete Edition",
+      "appId": 12210,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/12210/header.jpg",
+      "discount": "-70%",
+      "oldPrice": "$19.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/"
+    },
+    {
+      "title": "Kenshi",
+      "appId": 233860,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/233860/header.jpg",
+      "discount": "-60%",
+      "oldPrice": "$29.99",
+      "newPrice": "$11.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/233860/Kenshi/"
+    }
+  ],
+  "ost": {
+    "track": "Dragonborn",
+    "artist": "Jeremy Soule",
+    "game": "The Elder Scrolls V: Skyrim",
+    "year": 2011,
+    "youtubeUrl": "https://www.youtube.com/watch?v=813-3iL5OsE",
+    "note": "El himno coral en lengua dracónica que convirtió a cada caminata por Tamriel en una épica inolvidable. Ideal para subir el volumen mientras revisás los descuentos de invierno."
+  },
+  "games": [
+    {
+      "title": "Mount & Blade II: Bannerlord",
+      "appId": 261550,
+      "category": "Juego del Momento",
+      "platforms": "PC",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/261550/Mount__Blade_II_Bannerlord/",
+      "description": "Sandbox medieval de estrategia y batallas masivas en tiempo real. Bajó un 60% en la Winter Sale ($19.99 USD, $9.99 en región LATAM) y mantiene más de 300.000 reseñas en Steam.",
+      "specs": {
+        "min": {
+          "os": "Windows 7 64-bit",
+          "cpu": "Intel Core i3-8100 / AMD Ryzen 3 1200",
+          "ram": "6 GB RAM",
+          "gpu": "GTX 660 2GB / HD 7850 2GB",
+          "storage": "60 GB HDD"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-9600K / AMD Ryzen 5 3600X",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 1060 3GB / RX 580",
+          "storage": "60 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Cast n Chill",
+      "appId": 3483740,
+      "category": "Indie Destacado",
+      "platforms": "PC, macOS, Xbox, PS5",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3483740/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/3483740/Cast_n_Chill/",
+      "description": "Relajante simulador de pesca en pixel art con 94% de reseñas positivas en Steam (más de 9.100 valoraciones) que acaba de aterrizar en consolas Xbox y PS5 este 21 de diciembre.",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-4130",
+          "ram": "4 GB RAM",
+          "gpu": "Integrada con soporte DirectX 11",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960",
+          "storage": "2 GB"
+        }
+      }
+    },
+    {
+      "title": "OneShot",
+      "appId": 420530,
+      "category": "Aventura / 10.º Aniversario",
+      "platforms": "PC, macOS, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/420530/OneShot/",
+      "description": "Rompe la cuarta pared como pocos juegos en la historia. Cumple diez años desde su lanzamiento en diciembre de 2016 y está al 40% ($5.99) con más de 66.000 reseñas abrumadoramente positivas.",
+      "specs": {
+        "min": {
+          "os": "Windows Vista",
+          "cpu": "Dual Core 2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 2.1",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10",
+          "cpu": "Dual Core 2.4 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "OpenGL 3.0",
+          "storage": "1 GB"
+        }
+      }
+    },
+    {
+      "title": "Demonic Mahjong",
+      "appId": 3444020,
+      "category": "Roguelike Deckbuilder",
+      "platforms": "PC, macOS",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3444020/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/3444020/Demonic_Mahjong/",
+      "description": "El sexto regalo misterioso de Epic Games Store: mezcla la adrenalina numérica de Balatro con combinaciones de Mahjong en el inframundo mitológico chino (96% positivas en Steam).",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Procesador 64-bit",
+          "ram": "8 GB RAM",
+          "gpu": "Compatible con DirectX 11",
+          "storage": "2 GB"
+        },
+        "rec": {
+          "os": "Windows 11 64-bit",
+          "cpu": "Intel Core i5",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 1050 o equivalente",
+          "storage": "2 GB"
+        }
+      }
+    },
+    {
+      "title": "Demon Turf: Queens Edition",
+      "appId": 1325900,
+      "category": "Plataformas 3D",
+      "platforms": "PC, Consolas",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1325900/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/1325900/Demon_Turf/",
+      "description": "Vibrante plataformas 3D protagonizado por Beebz con estética híbrida 2D/3D y un sistema de checkpoints que vos mismo colocás. Al 60% en Steam ($11.99) y protagonista de la semana en consolas.",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-4460",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 750 Ti",
+          "storage": "5 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-8400",
+          "ram": "16 GB RAM",
+          "gpu": "GTX 1060",
+          "storage": "5 GB"
+        }
+      }
+    },
+    {
+      "title": "Psychonauts",
+      "appId": 3830,
+      "category": "Clásico / Retro",
+      "platforms": "PC, macOS, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3830/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/3830/Psychonauts/",
+      "description": "La inolvidable obra maestra de culto de Tim Schafer y Double Fine. Saltar por las mentes delirantes de los personajes del campamento cuesta apenas $2.49 (-75%) en la Winter Sale.",
+      "specs": {
+        "min": {
+          "os": "Windows 10",
+          "cpu": "Pentium III 1.0 GHz",
+          "ram": "256 MB RAM",
+          "gpu": "64 MB GeForce 3",
+          "storage": "4 GB"
+        },
+        "rec": {
+          "os": "Windows 10",
+          "cpu": "Pentium 4 2.0 GHz",
+          "ram": "512 MB RAM",
+          "gpu": "128 MB GeForce FX 5600",
+          "storage": "6 GB"
+        }
+      }
+    },
+    {
+      "title": "Baldur's Gate: Enhanced Edition",
+      "appId": 228280,
+      "category": "Clásico / RPG Retro",
+      "platforms": "PC, macOS, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/228280/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/",
+      "description": "El pilar fundacional de los RPG isométricos en D&D 2.ª edición. En mínimo de temporada al 80% ($3.99 USD, $2.09 LATAM) hasta el 4 de enero.",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10",
+          "cpu": "1 GHz",
+          "ram": "512 MB RAM",
+          "gpu": "OpenGL 2.0",
+          "storage": "3 GB"
+        },
+        "rec": {
+          "os": "Windows 10",
+          "cpu": "Dual Core 2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 2.0",
+          "storage": "4 GB"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Demonic Mahjong es el sexto regalo misterioso de Epic: cómo el fenómeno Balatro conquistó el inframundo",
+      "summary": "Epic Games Store libera por 24 horas un deckbuilder roguelike de Mahjong con 96% de reseñas positivas en Steam, mientras el calendario festivo entra en su recta más picante.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3444020/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3444020/header.jpg",
+      "body": [
+        "A seis días del inicio del maratón diario de regalos de Navidad, Epic Games Store volvió a dar la sorpresa apostando por una joya de nicho con boca en boca imparable. Entre el lunes 21 y hoy martes 22 de diciembre a las 13:00 hora argentina, Demonic Mahjong puede reclamarse totalmente gratis y quedarse para siempre en tu biblioteca de PC, reemplazando a Graveyard Keeper antes de que se revele el séptimo título misterioso.",
+        "La premisa es tan sencilla de entender como difícil de soltar: en lugar de armar manos de póker con cartas francesas, Demonic Mahjong traslada la lógica multiplicadora de los deckbuilders modernos al universo clásico del Mahjong, ambientado en una versión satírica y estilizada del inframundo de la mitología china. Cada partida propone enfrentar a guardianes y deidades con reglas especiales que te obligan a improvisar combos absurdos, sacrificar fichas y alterar las tablas de puntuación a golpe de reliquias y talismanes.",
+        "Lo que llama la atención no es solo el parecido estructural con la fiebre roguelike que estalló en los últimos dos años, sino la ejecución impecable de su economía interna. En Steam ostenta un 96% de valoraciones positivas y un precio habitual de $16.99 (actualmente rebajado un 25% a $12.74 en las Ofertas de Invierno), lo que convierte a esta ventana de 24 horas en Epic en una oportunidad inmejorable para quienes todavía dudaban en sumarse al género.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/257350/header.jpg",
+          "caption": "Mientras los regalos diarios de Epic se renuevan a las 13:00 AR, la Winter Sale de Steam empuja clásicos masivos como Baldur's Gate II a precios simbólicos."
+        },
+        "Si seguimos el patrón de los primeros seis días de la campaña festiva —que abrió con Skull and Bones Deluxe Edition y siguió con My Time at Sandrock, PlateUp!, 1000xRESIST, Graveyard Keeper y ahora Demonic Mahjong—, queda clara la estrategia editorial de Epic: alternar un título de gran presupuesto o producción llamativa con indies de culto muy bien valorados que en otra época pasarían desapercibidos bajo el ruido de las grandes rebajas.",
+        "El cronómetro ya está corriendo para el Juego Misterioso #7, que se desbloquea esta misma tarde. Por lo pronto, reclamar Demonic Mahjong lleva menos de diez segundos desde el launcher o la web oficial y te asegura decenas de horas de partidas cortas, tácticas y peligrosamente adictivas para sobrevivir a la sobremesa navideña.",
+        "¿Qué hace que un roguelike de fichas resulte tan magnético? La combinación de azar controlado, escalado exponencial de números y partidas que se resuelven en quince o veinte minutos sin pedirte un manual enciclopédico. Si nunca jugaste al Mahjong tradicional, no te preocupes: los tutoriales contextuales y la lectura visual de las manos hacen que en dos rondas ya estés buscando multiplicadores imposibles."
+      ]
+    },
+    {
+      "title": "OneShot cumple diez años: el legado de una aventura que se atrevió a romper la pantalla",
+      "summary": "En diciembre de 2016 llegó a Steam una historia protagonizada por Niko que manipulaba archivos reales de tu escritorio. A una década, sigue siendo irrepetible.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
+      "body": [
+        "Hay videojuegos que se juegan dentro de un rectángulo y otros que se niegan rotundamente a quedarse encerrados ahí. En diciembre de 2016, Future Cat LLC estrenó en Steam la versión comercial de OneShot, una aventura de puzles cenital con estética pixel art que en apenas cuatro horas lograba algo que producciones cien veces más caras no consiguen ni en sesenta: hacerte sentir personalmente responsable por la supervivencia de un personaje ficticio.",
+        "La historia comienza en una casa a oscuras donde despierta Niko, un chico confundido con una bombilla gigante entre las manos que representa el sol apagado de un mundo agonizante. La diferencia radical está en el pacto narrativo: vos no sos Niko. El juego te habla directamente por tu nombre de usuario del sistema operativo, deja pistas reales en tu carpeta de Documentos, cambia temporalmente el fondo de pantalla de tu computadora y convierte los cierres inesperados de la ventana en un recurso dramático.",
+        "A diez años de su lanzamiento, la comunidad celebró el aniversario con una pequeña sorpresa conmemorativa y con un renovado interés de jugadores jóvenes que descubrieron OneShot por recomendaciones en redes o en su edición World Machine. Con más de 66.000 reseñas en Steam y un precio de oferta de $5.99 (-40%), su impacto emocional permanece intacto.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/3830/header.jpg",
+          "caption": "Al igual que clásicos de autor como Psychonauts, OneShot demostró que las ideas valientes envejecen mucho mejor que el fotorrealismo."
+        },
+        "El mérito técnico y artístico de OneShot radica en cómo administra la economía del silencio y la empatía. No hay combates frenéticos ni barras de experiencia; todo gira en torno a observar el entorno, dialogar con máquinas melancólicas que empiezan a dudar de su propia programación y aceptar que, como dice el título, ciertas decisiones no se pueden deshacer con un botón de recarga rápida.",
+        "Cuando cerrás OneShot por última vez, lo que perdura no es el ingenio de sus acertijos en el escritorio sino la sensación genuina de haber acompañado a alguien a través de la oscuridad. Diez años después, sigue siendo una clase magistral de diseño narrativo independiente y una lectura obligatoria para cualquiera que ame los videojuegos como medio expresivo."
+      ]
+    },
+    {
+      "title": "Estrenos de la semana del 21 al 27 de diciembre: pesca zen, shoot 'em ups y plataformas diabólicos",
+      "summary": "Aunque los grandes AAA se guardan para 2027, la última semana completa de 2026 trae sorpresas sólidas para PC, Xbox y PlayStation.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/3483740/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/3483740/header.jpg",
+      "body": [
+        "Históricamente, la semana de Navidad suele considerarse un desierto de lanzamientos donde la atención se concentra por completo en las ofertas digitales y en los regalos bajo el árbol. Sin embargo, el cierre de diciembre de 2026 rompe esa regla con un catálogo compacto pero muy variado que combina joyas indies ya probadas en PC con rescates arcade y propuestas originales.",
+        "A la cabeza de las llegadas consoleras aparece Cast n Chill, el relajante juego de pesca de Wombat Brawler que conquistó a más de 9.100 usuarios en Steam con un 94% de reseñas positivas y que desde este 21 de diciembre también puede disfrutarse en Xbox y PS5. Su propuesta de lagos serenos, estética artesanal y progresión tranquila encaja como anillo al dedo para desconectar durante las fiestas.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1325900/header.jpg",
+          "caption": "Demon Turf también dice presente en el calendario de la semana, apostando por plataformas 3D ágiles y estilo urbano."
+        },
+        "Para quienes buscan adrenalina pura, la agenda suma Raiden Fighters Remix Collection —tres clásicos arcade de naves con versiones japonesas e internacionales, treinta niveles renovados y filtros CRT—, además de Demon Turf para los fanáticos de los plataformas 3D rápidos y Silent Authority: Blood & Bourbon, un curioso cruce entre estrategia y RPG de acción ambientado en la Nueva York de los años veinte.",
+        "El resto de la semana se completa con SOMBRAS: negative frames ($19.99), Gold Mining Simulator: Definitive Edition, Sokobear Goo ($4.99) y la llegada de Warhounds ($34.99, con soporte Xbox Play Anywhere) este miércoles 23. En otras palabras, aunque no haya un tanque cinematográfico acaparando portadas, variedad sobra para todos los gustos."
+      ]
+    },
+    {
+      "title": "Winter Sale 2026 en profundidad: Resident Evil 4 a $9.99, Crusader Kings III y otras gangas imperdibles",
+      "summary": "Repasamos cinco descuentos nuevos de la campaña invernal de Steam (vigente hasta el 4 de enero) que ofrecen cientos de horas por menos de lo que sale una salida a comer.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+      "body": [
+        "La Oferta de Invierno de Steam 2026 transita su primera semana completa con descuentos que se mantendrán firmes hasta el próximo 4 de enero. Si ayer destacábamos precios simbólicos por debajo de los cuatro dólares, hoy el foco sube un escalón hacia obras de culto, sandboxes interminables y superproducciones recientes que tocan pisos históricos difíciles de ignorar.",
+        "El titular indiscutible de la jornada es Resident Evil 4 (2023), rebajado un 75% hasta quedar en $9.99 USD (e incluso $7.25 en la tienda regional de LATAM). El remake de Capcom no solo respeta el ritmo implacable del clásico de 2005 sino que lo refina con combates más viscerales, sigilo opcional y el regreso de un Leon Kennedy más cínico que nunca. A ese precio, incluso si querés sumar luego el DLC Separate Ways ($9.99) o saltar directamente a la Gold Edition (-70%, $14.99), la relación costo-calidad es imbatible.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
+          "caption": "Sons Of The Forest baja un 73% ($8.09) y se perfila como el plan cooperativo de terror y supervivencia ideal para jugar con amigos."
+        },
+        "En el terreno de la estrategia y los relatos emergentes, Crusader Kings III cae un 70% ($14.99 USD, $10.49 en LATAM) y Kenshi repite su 60% ($11.99 USD, $5.99 en LATAM). Son dos máquinas de generar anécdotas imposibles: en el primero gobernás dinastías medievales entre traiciones y matrimonios convenientes; en el segundo sos un don nadie tratando de sobrevivir en un páramo despiadado donde perder un brazo o terminar esclavizado es apenas el comienzo de la historia.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1158310/header.jpg",
+          "caption": "Crusader Kings III ofrece fácilmente cientos de horas de intrigas palaciegas en su precio mínimo histórico de Steam."
+        },
+        "Para cerrar el combo, Grand Theft Auto IV: The Complete Edition se desploma un 70% hasta $5.99 incluyendo las dos expansiones de Liberty City. Mientras el mundo espera el próximo salto de la industria en 2027, revisitar el arco dramático de Niko Bellic sigue siendo una lección vigente de dirección de arte, física urbana y guion."
+      ]
+    },
+    {
+      "title": "Nostalgia y presente: por qué los clásicos remasterizados dominan las listas navideñas de 2026",
+      "summary": "Con el remake de Zelda: Ocarina of Time en el podio navideño de Reino Unido y Bannerlord liderando en PC, los jugadores votan por mundos profundos antes que tendencias pasajeras.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
+      "body": [
+        "Las listas de ventas de Navidad siempre funcionan como un termómetro honesto de lo que realmente quiere jugar el público cuando saca la billetera sin depender del ruido de los lanzamientos de cada viernes. En este cierre de 2026, el dato más revelador llegó desde el Reino Unido: el remake de The Legend of Zelda: Ocarina of Time se instaló en el tercer puesto de los rankings navideños, demostrando que un diseño estructural brillante puede atravesar casi tres décadas sin perder vigencia.",
+        "Esa misma corriente atraviesa el mercado de PC. En Steam, títulos de largo aliento como Mount & Blade II: Bannerlord (-60% durante la Winter Sale) y clásicos atemporales como Baldur's Gate: Enhanced Edition (-80%, $3.99) y Psychonauts (-75%, $2.49) vuelven a colarse entre las conversaciones favoritas de la comunidad. No se trata simplemente de nostalgia: los jugadores buscan sistemas profundos, rejugabilidad genuina y mundos que respeten su tiempo e inteligencia.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/228280/header.jpg",
+          "caption": "Baldur's Gate: Enhanced Edition se consigue por menos de cuatro dólares y sigue siendo una puerta de entrada obligada al rol clásico."
+        },
+        "Frente al desgaste de los juegos como servicio que exigen tareas diarias como si fueran un segundo empleo, las obras cerradas o los sandboxes offline ofrecen una libertad cada vez más cotizada. Podés pausar tu campaña medieval en Bannerlord una semana, volver el domingo a la noche y retomar tu conquista exactamente donde la dejaste, sin haber perdido ningún pase de batalla ni ningún evento temporal.",
+        "Todo indica que 2027 seguirá premiando esta convivencia sana entre lo mejor del pasado restaurado y las propuestas independientes capaces de arriesgar en mecánicas y narrativa. Mientras tanto, estas fiestas dejan un panorama de lujo para quienes prefieren calidad duradera antes que humo promocional."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "",
+        "",
+        "S",
+        "O",
+        "U",
+        "L",
+        "E",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "K",
+        "",
+        "",
+        "",
+        "",
+        "E",
+        "P",
+        "I",
+        "C",
+        ""
+      ],
+      [
+        "S",
+        "",
+        "Y",
+        "",
+        "",
+        "",
+        "D",
+        "",
+        "",
+        "",
+        "H",
+        ""
+      ],
+      [
+        "T",
+        "U",
+        "R",
+        "F",
+        "",
+        "K",
+        "E",
+        "N",
+        "S",
+        "H",
+        "I",
+        ""
+      ],
+      [
+        "E",
+        "",
+        "I",
+        "",
+        "",
+        "",
+        "M",
+        "",
+        "",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "A",
+        "",
+        "M",
+        "A",
+        "H",
+        "J",
+        "O",
+        "N",
+        "G",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "M",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "N",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "N",
+        "I",
+        "K",
+        "O",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "C",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Apellido de Jeremy ___, compositor de Dragonborn.",
+        "answer": "SOULE",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 2,
+        "clue": "Tienda con regalos misteriosos diarios hasta enero.",
+        "answer": "EPIC",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "num": 6,
+        "clue": "Segunda palabra de Demon ___, que llega a consolas esta semana.",
+        "answer": "TURF",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 7,
+        "clue": "RPG sandbox postapocalíptico sin protagonista elegido (-60% en Steam).",
+        "answer": "KENSHI",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "num": 8,
+        "clue": "Juego de fichas tradicional reinventado en clave roguelike en el regalo #6 de Epic.",
+        "answer": "MAHJONG",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 9,
+        "clue": "Niño protagonista con orejas de gato que lleva el sol en OneShot.",
+        "answer": "NIKO",
+        "row": 7,
+        "col": 5
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 1,
+        "clue": "Entrega de The Elder Scrolls inmortalizada por el tema Dragonborn.",
+        "answer": "SKYRIM",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 3,
+        "clue": "Segunda mitad del relajante juego de pesca Cast n ___.",
+        "answer": "CHILL",
+        "row": 1,
+        "col": 10
+      },
+      {
+        "num": 4,
+        "clue": "Plataforma de Valve con la Winter Sale activa hasta el 4 de enero.",
+        "answer": "STEAM",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": 5,
+        "clue": "Primera palabra del juego gratis del 22 de diciembre en Epic Games Store.",
+        "answer": "DEMONIC",
+        "row": 2,
+        "col": 6
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "M",
+        "A",
+        "H",
+        "J",
+        "O",
+        "N",
+        "G",
+        "L",
+        "Y",
+        "Z",
+        "G",
+        "G",
+        "Q",
+        "U"
+      ],
+      [
+        "R",
+        "M",
+        "V",
+        "R",
+        "E",
+        "D",
+        "A",
+        "S",
+        "U",
+        "R",
+        "C",
+        "C",
+        "U",
+        "P"
+      ],
+      [
+        "R",
+        "D",
+        "T",
+        "O",
+        "F",
+        "M",
+        "I",
+        "R",
+        "Y",
+        "K",
+        "S",
+        "A",
+        "T",
+        "A"
+      ],
+      [
+        "N",
+        "R",
+        "O",
+        "B",
+        "N",
+        "O",
+        "G",
+        "A",
+        "R",
+        "D",
+        "Ñ",
+        "S",
+        "H",
+        "R"
+      ],
+      [
+        "S",
+        "O",
+        "V",
+        "R",
+        "F",
+        "E",
+        "J",
+        "I",
+        "A",
+        "R",
+        "I",
+        "T",
+        "O",
+        "A"
+      ],
+      [
+        "Z",
+        "L",
+        "S",
+        "Z",
+        "Z",
+        "F",
+        "Y",
+        "L",
+        "Q",
+        "Y",
+        "H",
+        "N",
+        "N",
+        "D"
+      ],
+      [
+        "D",
+        "R",
+        "M",
+        "R",
+        "K",
+        "P",
+        "R",
+        "O",
+        "F",
+        "T",
+        "S",
+        "C",
+        "E",
+        "O"
+      ],
+      [
+        "D",
+        "E",
+        "M",
+        "O",
+        "N",
+        "I",
+        "C",
+        "U",
+        "H",
+        "E",
+        "N",
+        "H",
+        "S",
+        "X"
+      ],
+      [
+        "O",
+        "N",
+        "D",
+        "P",
+        "I",
+        "A",
+        "V",
+        "I",
+        "T",
+        "F",
+        "E",
+        "I",
+        "H",
+        "L"
+      ],
+      [
+        "K",
+        "N",
+        "D",
+        "Y",
+        "R",
+        "A",
+        "R",
+        "P",
+        "J",
+        "N",
+        "K",
+        "L",
+        "O",
+        "Q"
+      ],
+      [
+        "I",
+        "A",
+        "T",
+        "I",
+        "B",
+        "D",
+        "I",
+        "C",
+        "P",
+        "S",
+        "O",
+        "L",
+        "T",
+        "B"
+      ],
+      [
+        "J",
+        "B",
+        "N",
+        "A",
+        "J",
+        "F",
+        "B",
+        "E",
+        "W",
+        "P",
+        "H",
+        "M",
+        "H",
+        "Q"
+      ],
+      [
+        "H",
+        "A",
+        "S",
+        "R",
+        "U",
+        "D",
+        "L",
+        "A",
+        "B",
+        "T",
+        "L",
+        "Q",
+        "E",
+        "N"
+      ],
+      [
+        "S",
+        "T",
+        "U",
+        "A",
+        "N",
+        "O",
+        "H",
+        "C",
+        "Y",
+        "S",
+        "P",
+        "L",
+        "N",
+        "D"
+      ]
+    ],
+    "words": [
+      "MAHJONG",
+      "DEMONIC",
+      "ONESHOT",
+      "KENSHI",
+      "BANNERLORD",
+      "SKYRIM",
+      "DRAGONBORN",
+      "CRUSADER",
+      "PSYCHONAUTS",
+      "DEMONTURF",
+      "CASTNCHILL",
+      "PARADOX",
+      "OCARINA",
+      "BALDURS"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el sexto Juego Misterioso de las Ofertas Festivas de Epic Games Store, gratis hasta hoy martes 22 de diciembre a las 13:00 AR.",
+      "Tomo la adrenalina multiplicadora de Balatro y reemplazo las cartas de póker por fichas milenarias ambientadas en el inframundo de la mitología china.",
+      "En Steam tengo un 96% de reseñas positivas y mi nombre une lo demoníaco con el clásico juego de mesa asiático: ¿qué juego soy?"
+    ],
+    "answer": "DEMONIC MAHJONG",
+    "accepted": [
+      "demonic mahjong"
+    ]
+  }
+}

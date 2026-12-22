@@ -1,0 +1,1029 @@
+{
+  "id": "2026-12-18",
+  "editionNumber": 10,
+  "dateLabel": "Viernes 18 de diciembre de 2026",
+  "trending": [
+    "#MyTimeAtSandrockGratis",
+    "#SteamWinterSaleEnVivo",
+    "#Persona4RevivalSpecs",
+    "#LostRecordsSerieTV",
+    "#XboxFreePlayDays"
+  ],
+  "epicFree": {
+    "title": "My Time at Sandrock",
+    "originalPrice": "$39.99",
+    "until": "Gratis hasta hoy viernes 18/12 a las 13:00 AR (luego cambia al Juego Misterioso #3)",
+    "description": "Segundo Juego Misterioso de las Ofertas Festivas de Epic Games Store: vuelven los regalos diarios hasta el 7 de enero. Reclama este aclamado RPG de simulación de vida postapocalíptico con taller, granja y cooperativo.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "DAVE THE DIVER",
+      "appId": 1868140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1868140/header.jpg",
+      "discount": "-50%",
+      "oldPrice": "$19.99",
+      "newPrice": "$9.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/"
+    },
+    {
+      "title": "Subnautica: Below Zero",
+      "appId": 848450,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/848450/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$29.99",
+      "newPrice": "$7.49",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/848450/Subnautica_Below_Zero/"
+    },
+    {
+      "title": "Katana ZERO",
+      "appId": 460950,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/460950/header.jpg",
+      "discount": "-40%",
+      "oldPrice": "$14.99",
+      "newPrice": "$8.99",
+      "ends": "Devolver Digital Winter Sale",
+      "steamUrl": "https://store.steampowered.com/app/460950/Katana_ZERO/"
+    },
+    {
+      "title": "Titanfall 2: Ultimate Edition",
+      "appId": 1237970,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/header.jpg",
+      "discount": "-85%",
+      "oldPrice": "$29.99",
+      "newPrice": "$4.49",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/1237970/Titanfall_2/"
+    },
+    {
+      "title": "Hotline Miami",
+      "appId": 219150,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/219150/header.jpg",
+      "discount": "-80%",
+      "oldPrice": "$9.99",
+      "newPrice": "$1.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/219150/Hotline_Miami/"
+    }
+  ],
+  "ost": {
+    "track": "Ludwig, The Holy Blade",
+    "game": "Bloodborne: The Old Hunters",
+    "composer": "Nobuyoshi Suzuki / Ryan Amon",
+    "why": "El giro orquestal más épico de FromSoftware: pasa de la locura bestial a un vals gótico coral inolvidable en plena segunda fase.",
+    "listenUrl": "https://www.youtube.com/watch?v=CEMjImmXIRs"
+  },
+  "games": [
+    {
+      "title": "Ghost of Tsushima DIRECTOR'S CUT",
+      "appId": 2215430,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • PS4 • PS5",
+      "description": "97% Extremadamente Positivas en español y al 50% en el Winter Sale ($29.99 hasta el 4/1): la epopeya samurái de Jin Sakai optimizada al detalle en PC.",
+      "steamUrl": "https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_VERSION_DEL_DIRECTOR/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-7100 / AMD Ryzen 3 1200",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960 / AMD RX 5500 XT",
+          "storage": "75 GB disponibles (SSD recomendado)"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-8600 / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / AMD RX 5600 XT",
+          "storage": "75 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "My Time at Sandrock",
+      "appId": 1084600,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1084600/header.jpg",
+      "category": "Indie Destacado",
+      "platforms": "PC • Consolas",
+      "description": "Hoy gratis en Epic Games Store (y -70% en Steam, $11.99): 96% de reseñas recientes positivas en este RPG de construcción, exploración y vida comunitaria.",
+      "steamUrl": "https://store.steampowered.com/app/1084600/My_Time_at_Sandrock/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-2100 / AMD FX-6300",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 760 / AMD Radeon 7950",
+          "storage": "50 GB disponibles (SSD recomendado)"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-9700K / AMD Ryzen 7 2700X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+          "storage": "50 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "DAVE THE DIVER",
+      "appId": 1868140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1868140/header.jpg",
+      "category": "Aventura / Gestión",
+      "platforms": "PC • macOS • PS5 • Switch",
+      "description": "96% Extremadamente Positivas (99% en español) y al 50% ($9.99): pescá de día en la Fosa Azul y gestioná un restaurante de sushi de noche.",
+      "steamUrl": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3 Dual Core",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTS 450 / AMD HD 5570",
+          "storage": "10 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 Hexa Core / i7 Quad Core",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1060 3 GB / AMD RX 480",
+          "storage": "10 GB disponibles"
+        }
+      }
+    },
+    {
+      "title": "God of War",
+      "appId": 1593500,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+      "category": "Acción / Aventura",
+      "platforms": "PC • PS4 • PS5",
+      "description": "96% Extremadamente Positivas en Steam (61,855+ reseñas): Kratos y Atreus conquistan los reinos nórdicos con gráficos 4K y DLSS en PC.",
+      "steamUrl": "https://store.steampowered.com/app/1593500/God_of_War/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD Ryzen 3 1200",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960 (4 GB) / AMD R9 290X (4 GB)",
+          "storage": "70 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-6600K / AMD Ryzen 5 2400G",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 (6 GB) / AMD RX 570 (4 GB)",
+          "storage": "70 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Katana ZERO",
+      "appId": 460950,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/460950/header.jpg",
+      "category": "Acción / Indie",
+      "platforms": "PC • Switch • Xbox",
+      "description": "97% Extremadamente Positivas y al 40% ($8.99): combates acrobáticos letales, manipulación del tiempo y narrativa neo-noir brutal.",
+      "steamUrl": "https://store.steampowered.com/app/460950/Katana_ZERO/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Pentium E2180 o equivalente",
+          "ram": "1 GB RAM",
+          "gpu": "GeForce 7600 GT (256 MB)",
+          "storage": "200 MB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i3 / AMD Ryzen 3",
+          "ram": "4 GB RAM",
+          "gpu": "GTX 650 / Intel Iris",
+          "storage": "200 MB disponibles"
+        }
+      }
+    },
+    {
+      "title": "Subnautica: Below Zero",
+      "appId": 848450,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/848450/header.jpg",
+      "category": "Supervivencia",
+      "platforms": "PC • Consolas",
+      "description": "75% de descuento en Steam ($7.49): regresá al planeta 4546B en una expedición ártica submarina llena de biomas congelados y leviatanes.",
+      "steamUrl": "https://store.steampowered.com/app/848450/Subnautica_Below_Zero/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i3 4xxx / AMD Ryzen 3 2.6 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "Intel HD 530 o superior",
+          "storage": "15 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 4xxx / AMD Ryzen 5 3 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1050 Ti / AMD RX 570 (4 GB VRAM)",
+          "storage": "15 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Hotline Miami",
+      "appId": 219150,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/219150/header.jpg",
+      "category": "Clásico / Retro",
+      "platforms": "PC • Consolas",
+      "description": "Clásico indie de 2012 al 80% ($1.99 hasta el 4/1): adrenalina pura vista cenital, sintetizadores synthwave y dificultad implacable en la Miami de 1989.",
+      "steamUrl": "https://store.steampowered.com/app/219150/Hotline_Miami/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10",
+          "cpu": "1.2 GHz processor",
+          "ram": "512 MB RAM",
+          "gpu": "DirectX 8 compatible GPU",
+          "storage": "250 MB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Dual Core 2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "DirectX 9 compatible GPU",
+          "storage": "250 MB disponibles"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "epic-my-time-at-sandrock-regalos-diarios",
+      "tag": "Epic Games Store • Gratis Hoy",
+      "title": "My Time at Sandrock es el segundo Juego Misterioso de Epic Games Store y da inicio a los regalos diarios de Navidad",
+      "summary": "La tienda despidió Skull and Bones y activó el formato diario hasta el 7 de enero, regalando el aclamado RPG de simulación de vida de Pathea Games hasta hoy a las 13:00 AR.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1084600/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1084600/header.jpg",
+      "body": [
+        "Las Ofertas Festivas de Epic Games Store entraron definitivamente en su tramo más emocionante: tras una semana con Skull and Bones Deluxe Edition como primer regalo, ayer jueves 17 de diciembre a las 13:00 de Argentina la tienda reveló su segundo Juego Misterioso —My Time at Sandrock— y confirmó el regreso de los regalos diarios que se extenderán hasta principios de enero.",
+        "Desarrollado por Pathea Games y valorado habitualmente en $39.99, My Time at Sandrock propone una aventura de rol y simulación de vida ambientada trescientos años después del Día de la Calamidad, en un desierto encantador donde asumimos el rol de un Constructor encargado de revitalizar un taller venido a menos. Con más de treinta vecinos con historias propias, minijuegos, cultivo en terrenos áridos, exploración de ruinas antiguas y cooperativo para hasta cuatro personas, el título mantiene un altísimo nivel de aprobación entre los fanáticos del género cozy.",
+        "Como siempre en la temporada navideña de Epic, el margen para reclamarlo es estricto: My Time at Sandrock permanecerá sin costo hasta hoy viernes 18 de diciembre a las 13:00 de Argentina, momento exacto en que desaparecerá del banner principal para dar paso al tercer juego misterioso. Quienes lleguen tarde igualmente lo tienen en descuento histórico del 70% ($11.99) en Steam hasta el 4 de enero, pero sumarlo gratis hoy en Epic es sin duda la mejor jugada del día."
+      ]
+    },
+    {
+      "id": "steam-winter-sale-en-vivo-y-parche-cliente",
+      "tag": "PC Gaming • Steam Winter Sale",
+      "title": "Las Rebajas de Invierno de Steam 2026 ya están en vivo junto a una actualización que acelera el inicio y arregla el modo offline",
+      "summary": "Valve abrió dieciocho días de descuentos masivos hasta el 4 de enero y actualizó su cliente estable para arrancar más rápido en bibliotecas grandes y corregir el audio espacial en Game Recording.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg",
+      "body": [
+        "Desde ayer jueves por la tarde el catálogo completo de Steam luce el cartel de las Rebajas de Invierno 2026, un evento que correrá sin interrupciones hasta el lunes 4 de enero a las 15:00 de Argentina. Entre los grandes protagonistas del primer día aparecen producciones de PlayStation como Ghost of Tsushima DIRECTOR'S CUT al 50% ($29.99), joyas independientes como DAVE THE DIVER al 50% ($9.99) y Katana ZERO al 40% ($8.99), o rebajas extremas en clásicos modernos como Titanfall 2: Ultimate Edition al 85% ($4.49) y Hotline Miami al 80% ($1.99).",
+        "Pero el descuento no fue la única noticia relevante salida de las oficinas de Valve en las últimas horas. En paralelo al despliegue comercial, la compañía lanzó una actualización automática para el cliente estable de Steam enfocada en mejorar el rendimiento diario del launcher: además de optimizar la velocidad de arranque y hacer que la interfaz aparezca de inmediato, corrige una regresión que ralentizaba la carga en PCs con bibliotecas muy extensas de juegos instalados o previamente instalados.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1868140/header.jpg",
+          "caption": "DAVE THE DIVER (99% positivo en español) lidera las recomendaciones de relación precio-calidad al 50% en el Winter Sale."
+        },
+        "El parche también pule el funcionamiento del modo sin conexión (clave para quienes viajan en las fiestas o juegan en Steam Deck) y soluciona un molesto error de Steam Game Recording en Windows que dejaba sin sonido los clips capturados en títulos que utilizan APIs de audio espacial. Como recomendación práctica, alcanza con reiniciar el cliente para asegurarse de tener la última compilación activa."
+      ]
+    },
+    {
+      "id": "persona-4-revival-requisitos-pc-atlus",
+      "tag": "JRPG • PC Requisitos",
+      "title": "Atlus revela los requisitos oficiales de Persona 4 Revival en PC y sorprende con un piso técnico exigente para 1080p",
+      "summary": "El esperado remake del clásico de 2008 debutará el 18 de febrero de 2027 en PC, PS5, Xbox Series y Game Pass pidiendo Windows 11, 16 GB de RAM y una RTX 3070 Ti para jugar en Alto a 60 FPS.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+      "body": [
+        "A exactamente dos meses de su lanzamiento mundial —fijado para el 18 de febrero de 2027 en PC, PlayStation 5 y Xbox Series X|S, con estreno día uno en Xbox Game Pass—, Atlus dio a conocer los requisitos mínimos y recomendados de Persona 4 Revival en computadora. Las cifras no tardaron en generar debate entre los seguidores del rol japonés por ubicarse bastante por encima de lo visto en entregas anteriores como Persona 3 Reload.",
+        "Para mover el remake en configuración Baja a 1080p y 30 FPS, la ficha técnica exige Windows 11 de 64 bits, procesador Intel Core i7-10700K o AMD Ryzen 5 3600, 16 GB de memoria RAM, una tarjeta gráfica NVIDIA GeForce GTX 1070 o AMD Radeon RX 590 (8 GB VRAM) y 65 GB de almacenamiento compatible con DirectX 12 y Shader Model 6.6.",
+        "El salto en requisitos recomendados es igual de contundente: alcanzar 1080p y 60 FPS en calidad Alta demanda un Intel Core i7-12700K o AMD Ryzen 7 7700X, 16 GB de RAM y una NVIDIA GeForce RTX 3070 Ti (8 GB) o AMD Radeon RX 6750 XT (12 GB). Si bien todavía queda margen para que Atlus detalle si habrá soporte para escaladores como DLSS o FSR en el lanzamiento, quienes planeen jugarlo en febrero —o esperar la versión de Nintendo Switch 2 prevista para el 20 de mayo de 2027— ya tienen una referencia clara del equipo necesario."
+      ]
+    },
+    {
+      "id": "lost-records-serie-tv-warner-bros",
+      "tag": "Adaptaciones • Televisión",
+      "title": "Warner Bros. Television prepara una serie oficial de Lost Records: Bloom & Rage junto a los creadores de Life is Strange",
+      "summary": "La aventura narrativa de DON'T NOD ambientada en el verano de 1995 dará el salto a la pantalla chica bajo la producción de 72nd Street Productions y Story Kitchen.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://gaming-cdn.com/images/news/articles/23633/cover/lost-records-bloom-and-rage-tendra-serie-de-tv-cortesia-de-warner-bros-cover6b23a3752a9d1.jpg",
+      "image": "https://gaming-cdn.com/images/news/articles/23633/cover/lost-records-bloom-and-rage-tendra-serie-de-tv-cortesia-de-warner-bros-cover6b23a3752a9d1.jpg",
+      "body": [
+        "Las adaptaciones televisivas de videojuegos siguen sumando proyectos de alto perfil al cierre de 2026. DON'T NOD confirmó oficialmente que Warner Bros. Television adquirió los derechos para desarrollar una serie basada en Lost Records: Bloom & Rage, la aventura narrativa en dos partes publicada en febrero de 2025 por el estudio responsable de la saga original Life is Strange.",
+        "Según trascendió en la prensa especializada estadounidense, el proyecto se encuentra en fase inicial de desarrollo con Lee Toland Krieger (72nd Street Productions) confirmado como productor ejecutivo y director del episodio piloto, acompañado por Story Kitchen —una productora cada vez más activa en adaptaciones de videojuegos—. La sinopsis oficial adelanta que la historia seguirá a un grupo de amigas distanciadas que regresan a su pueblo natal cuando un misterioso paquete reabre los recuerdos de su banda punk adolescente y de un extraño ritual en el bosque.",
+        "Se trata además de la segunda propiedad intelectual de DON'T NOD en conseguir adaptación televisiva en poco tiempo, siguiendo los pasos de Life is Strange, cuyo rodaje concluyó meses atrás. Aunque todavía no hay elenco ni fecha de estreno definidos, la estética noventosa de cintas VHS y el drama sobrenatural de Bloom & Rage encajan de forma natural en el formato episódico."
+      ]
+    },
+    {
+      "id": "xbox-free-play-days-y-ofertas-indie-invierno",
+      "tag": "Consolas & PC • Fin de Semana",
+      "title": "Fin de semana cargado: Xbox abre Free Play Days con ARK y Palworld mientras Steam desploma precios en clásicos indie",
+      "summary": "Hasta el domingo 20 de diciembre se pueden probar gratis siete juegos en Xbox, a la par de recortes de hasta el 85% en Titanfall 2, Hotline Miami y Subnautica: Below Zero.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/header.jpg",
+      "body": [
+        "El último fin de semana previo a las fiestas arranca con opciones gratuitas y precios mínimos para todos los bolsillos tanto en consolas como en PC. Por el lado de Microsoft, los Free Play Days de Xbox (vigentes desde ayer jueves 17 hasta el domingo 20 de diciembre) habilitan acceso sin costo a NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended —que acaba de estrenar el mapa aéreo Dragontopia con doce dragones nuevos y naves voladoras—, SLEEP AWAKE, Wildgate, Stellaris: Console Edition y Thomas & Friends: Wonders of Sodor.",
+        "En PC, el arranque del Winter Sale de Steam dejó varias gangas imposibles de ignorar por debajo de los diez dólares. Entre las más comentadas destacan Titanfall 2: Ultimate Edition con un 85% de descuento ($4.49), Hotline Miami al 80% ($1.99), Subnautica: Below Zero al 75% ($7.49) y Katana ZERO al 40% ($8.99), cuatro experiencias con campañas memorables que siguen brillando por su ritmo y personalidad.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/848450/header.jpg",
+          "caption": "Subnautica: Below Zero cayó un 75% ($7.49) y se posiciona como una de las mejores opciones de supervivencia del evento."
+        },
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/460950/header.jpg",
+          "caption": "Katana ZERO (97% Extremadamente Positivas) lidera la rebaja invernal de Devolver Digital en Steam."
+        },
+        "Con los regalos diarios de Epic Games Store activos en paralelo y la primera semana de descuentos fijos en Steam, este viernes 18 de diciembre ofrece el escenario ideal para probar algo distinto sin gastar de más."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "S",
+        "A",
+        "N",
+        "D",
+        "R",
+        "O",
+        "C",
+        "K",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "T",
+        "#",
+        "#",
+        "A",
+        "R",
+        "E",
+        "N",
+        "A",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "E",
+        "#",
+        "#",
+        "V",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "A",
+        "#",
+        "#",
+        "E",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "M",
+        "I",
+        "A",
+        "M",
+        "I",
+        "#",
+        "#",
+        "N",
+        "E",
+        "O",
+        "N"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "A",
+        "#",
+        "#",
+        "O"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "R"
+      ],
+      [
+        "#",
+        "T",
+        "I",
+        "T",
+        "A",
+        "N",
+        "F",
+        "A",
+        "L",
+        "L",
+        "#",
+        "S"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#",
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "E"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "K",
+        "R",
+        "A",
+        "T",
+        "O",
+        "S",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "T",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "My Time at ___: segundo juego misterioso gratis en Epic (8 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "SANDROCK"
+      },
+      {
+        "num": 5,
+        "clue": "Escenario cerrado de combate en shooters y juegos competitivos (5 letras)",
+        "row": 2,
+        "col": 4,
+        "answer": "ARENA"
+      },
+      {
+        "num": 6,
+        "clue": "Ciudad del clásico indie Hotline ___ (-80% en Steam) (5 letras)",
+        "row": 5,
+        "col": 1,
+        "answer": "MIAMI"
+      },
+      {
+        "num": 7,
+        "clue": "Estilo lumínico característico de Hotline Miami y Katana ZERO (4 letras)",
+        "row": 5,
+        "col": 8,
+        "answer": "NEON"
+      },
+      {
+        "num": 9,
+        "clue": "Saga de mechas y pilotos cuya segunda entrega cuesta $4.49 (9 letras)",
+        "row": 8,
+        "col": 1,
+        "answer": "TITANFALL"
+      },
+      {
+        "num": 11,
+        "clue": "Icónico protagonista espartano de God of War (6 letras)",
+        "row": 10,
+        "col": 4,
+        "answer": "KRATOS"
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Tienda de Valve que ayer inició sus Rebajas de Invierno (5 letras)",
+        "row": 1,
+        "col": 1,
+        "answer": "STEAM"
+      },
+      {
+        "num": 3,
+        "clue": "___ the Diver: buceo y sushi con 99% positivo en español (4 letras)",
+        "row": 1,
+        "col": 4,
+        "answer": "DAVE"
+      },
+      {
+        "num": 4,
+        "clue": "___ ZERO: acción neo-noir al 40% en Steam (6 letras)",
+        "row": 1,
+        "col": 8,
+        "answer": "KATANA"
+      },
+      {
+        "num": 8,
+        "clue": "Mitología nórdica que protagoniza God of War en PC (en inglés) (5 letras)",
+        "row": 5,
+        "col": 11,
+        "answer": "NORSE"
+      },
+      {
+        "num": 10,
+        "clue": "___: Survival Ascended, en Free Play Days de Xbox con Dragontopia (3 letras)",
+        "row": 8,
+        "col": 4,
+        "answer": "ARK"
+      },
+      {
+        "num": 12,
+        "clue": "Botín o recompensas que recogés en juegos de rol y acción (4 letras)",
+        "row": 8,
+        "col": 8,
+        "answer": "LOOT"
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "L",
+        "L",
+        "A",
+        "N",
+        "O",
+        "S",
+        "R",
+        "E",
+        "P",
+        "W",
+        "F",
+        "Y",
+        "Z",
+        "G"
+      ],
+      [
+        "K",
+        "M",
+        "Z",
+        "X",
+        "I",
+        "E",
+        "N",
+        "H",
+        "P",
+        "F",
+        "F",
+        "J",
+        "T",
+        "Y"
+      ],
+      [
+        "Y",
+        "T",
+        "X",
+        "T",
+        "C",
+        "P",
+        "O",
+        "U",
+        "J",
+        "N",
+        "E",
+        "K",
+        "I",
+        "F"
+      ],
+      [
+        "F",
+        "Z",
+        "U",
+        "I",
+        "O",
+        "T",
+        "Q",
+        "F",
+        "O",
+        "I",
+        "J",
+        "E",
+        "T",
+        "R"
+      ],
+      [
+        "G",
+        "T",
+        "T",
+        "U",
+        "L",
+        "Z",
+        "O",
+        "R",
+        "O",
+        "F",
+        "W",
+        "L",
+        "A",
+        "K"
+      ],
+      [
+        "M",
+        "A",
+        "C",
+        "I",
+        "T",
+        "U",
+        "A",
+        "N",
+        "B",
+        "U",
+        "S",
+        "B",
+        "N",
+        "N"
+      ],
+      [
+        "S",
+        "A",
+        "N",
+        "D",
+        "R",
+        "O",
+        "C",
+        "K",
+        "P",
+        "K",
+        "R",
+        "S",
+        "F",
+        "W"
+      ],
+      [
+        "H",
+        "E",
+        "Z",
+        "O",
+        "M",
+        "W",
+        "G",
+        "O",
+        "D",
+        "O",
+        "F",
+        "W",
+        "A",
+        "R"
+      ],
+      [
+        "N",
+        "F",
+        "N",
+        "G",
+        "M",
+        "H",
+        "A",
+        "S",
+        "H",
+        "D",
+        "N",
+        "Y",
+        "L",
+        "Q"
+      ],
+      [
+        "K",
+        "A",
+        "T",
+        "A",
+        "N",
+        "A",
+        "Z",
+        "E",
+        "R",
+        "O",
+        "E",
+        "P",
+        "L",
+        "E"
+      ],
+      [
+        "G",
+        "I",
+        "U",
+        "P",
+        "Q",
+        "D",
+        "A",
+        "V",
+        "E",
+        "D",
+        "I",
+        "V",
+        "E",
+        "R"
+      ],
+      [
+        "P",
+        "Y",
+        "N",
+        "E",
+        "R",
+        "K",
+        "X",
+        "I",
+        "B",
+        "I",
+        "P",
+        "Y",
+        "A",
+        "T"
+      ],
+      [
+        "Z",
+        "B",
+        "L",
+        "O",
+        "O",
+        "D",
+        "B",
+        "O",
+        "R",
+        "N",
+        "E",
+        "R",
+        "B",
+        "E"
+      ],
+      [
+        "J",
+        "X",
+        "A",
+        "M",
+        "I",
+        "H",
+        "S",
+        "U",
+        "S",
+        "T",
+        "F",
+        "X",
+        "R",
+        "T"
+      ]
+    ],
+    "words": [
+      "SANDROCK",
+      "TSUSHIMA",
+      "GODOFWAR",
+      "KATANAZERO",
+      "TITANFALL",
+      "SUBNAUTICA",
+      "BLOODBORNE",
+      "HOTLINE",
+      "PERSONA",
+      "DAVEDIVER"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el segundo Juego Misterioso de Navidad en Epic Games Store, disponible gratis hasta hoy viernes 18 de diciembre a las 13:00 AR.",
+      "En este mundo postapocalíptico 300 años después del Día de la Calamidad asumís el rol de un Constructor para rescatar un pueblo desértico.",
+      "Heredé y expandí la fórmula de My Time at Portia sumando cooperativo para cuatro jugadores: ¿qué juego soy?"
+    ],
+    "answer": "MY TIME AT SANDROCK",
+    "accepted": [
+      "my time at sandrock",
+      "sandrock"
+    ]
+  }
+}

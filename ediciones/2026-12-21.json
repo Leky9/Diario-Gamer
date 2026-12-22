@@ -1,0 +1,1025 @@
+{
+  "id": "2026-12-21",
+  "editionNumber": 13,
+  "dateLabel": "Lunes 21 de diciembre de 2026",
+  "trending": [
+    "#GraveyardKeeperGratis",
+    "#Witcher4LadyGaga",
+    "#RainbowSixEsports2027",
+    "#Astroneer10Anos",
+    "#SpaceMarine2Minimo"
+  ],
+  "epicFree": {
+    "title": "Graveyard Keeper",
+    "originalPrice": "$19.99",
+    "until": "Gratis hasta hoy lunes 21/12 a las 13:00 AR (luego cambia al Juego Misterioso #6)",
+    "description": "Quinto Juego Misterioso de las Ofertas Festivas de Epic Games Store. El simulador de cementerios medievales más irreverente y lleno de humor negro de Lazy Bear Games (84% de reseñas positivas y 45–50 horas de campaña).",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Detroit: Become Human",
+      "appId": 1222140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1222140/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$39.99",
+      "newPrice": "$3.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/"
+    },
+    {
+      "title": "Warhammer 40,000: Space Marine 2",
+      "appId": 2183900,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
+      "discount": "-76%",
+      "oldPrice": "$59.99",
+      "newPrice": "$14.39",
+      "ends": "Nuevo mínimo histórico hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/"
+    },
+    {
+      "title": "Risk of Rain 2",
+      "appId": 632360,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
+      "discount": "-67%",
+      "oldPrice": "$24.99",
+      "newPrice": "$8.24",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/632360/Risk_of_Rain_2/"
+    },
+    {
+      "title": "ASTRONEER",
+      "appId": 361420,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$29.99",
+      "newPrice": "$2.99",
+      "ends": "Nuevo mínimo histórico hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/361420/ASTRONEER/"
+    },
+    {
+      "title": "Slime Rancher",
+      "appId": 433340,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$19.99",
+      "newPrice": "$1.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/433340/Slime_Rancher/"
+    }
+  ],
+  "ost": {
+    "track": "Rules of Nature (Platinum Mix)",
+    "game": "Metal Gear Rising: Revengeance",
+    "composer": "Jamie Christopherson",
+    "why": "Adrenalina metalera pura que explota justo cuando Raiden frena con la espada un Metal Gear RAY gigante.",
+    "listenUrl": "https://www.youtube.com/watch?v=FOrPd81RicU"
+  },
+  "games": [
+    {
+      "title": "Warhammer 40,000: Space Marine 2",
+      "appId": 2183900,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • PS5 • Xbox Series",
+      "description": "Acción brutal en tercera persona contra enjambres tiránidos con campaña, PvE y PvP cooperativo. En nuevo mínimo histórico del 76% ($14.39) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "AMD Ryzen 5 2600X / Intel Core i5-8600K",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / RX 580",
+          "storage": "75 GB SSD requerido"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "AMD Ryzen 7 5800X / Intel Core i7-12700",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 3070 / AMD RX 6800 XT",
+          "storage": "75 GB SSD requerido"
+        }
+      }
+    },
+    {
+      "title": "Graveyard Keeper 2",
+      "appId": 4358690,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/4358690/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Steam Deck",
+      "description": "96% Extremadamente Positivas (3.380 reseñas recientes). Lanzado en septiembre de 2026: restaurá la Villa, automatizá la producción y comandá tu ejército de muertos vivientes. Al 20% ($19.99).",
+      "steamUrl": "https://store.steampowered.com/app/4358690/Graveyard_Keeper_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3 (13.ª gen) o similar",
+          "ram": "6 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 1650 o similar",
+          "storage": "4 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 (13.ª gen) o similar",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GeForce RTX 3060 o similar",
+          "storage": "4 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Graveyard Keeper",
+      "appId": 599140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/599140/header.jpg",
+      "category": "Gratis en Epic / Sim",
+      "platforms": "PC • Mac • Linux",
+      "description": "84% Muy Positivas (18.037 reseñas). Gestión de cementerio medieval con humor negro y dilemas éticos absurdos. Gratis hoy en Epic Games Store hasta las 13:00 AR.",
+      "steamUrl": "https://store.steampowered.com/app/599140/Graveyard_Keeper/",
+      "specs": {
+        "min": {
+          "os": "Windows 7 SP1+",
+          "cpu": "Intel Core i5 1.5 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "GPU dedicada 1 GB VRAM",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5 2.5 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "GPU dedicada 2 GB VRAM",
+          "storage": "1 GB"
+        }
+      }
+    },
+    {
+      "title": "Detroit: Become Human",
+      "appId": 1222140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1222140/header.jpg",
+      "category": "Narrativo / Sci-Fi",
+      "platforms": "PC • PS4",
+      "description": "95% Extremadamente Positivas (61.817 reseñas). Thriller interactivo de Quantic Dream con decenas de finales ramificados. Al 90% de descuento ($3.99) en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2300 / Ryzen 3 1200",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 780 / HD 7950 3GB",
+          "storage": "55 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-6600 / Ryzen 3 1300X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / RX 580 4GB",
+          "storage": "55 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Risk of Rain 2",
+      "appId": 632360,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
+      "category": "Roguelike / Co-op",
+      "platforms": "PC • Consolas",
+      "description": "95% Extremadamente Positivas (166.292 reseñas). Escapá de un planeta alienígena en solitario o con hasta tres amigos combinando más de 110 objetos. Al 67% ($8.24).",
+      "steamUrl": "https://store.steampowered.com/app/632360/Risk_of_Rain_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i3-6100 / AMD FX-8350",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 580 / HD 7870",
+          "storage": "4 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-4670K / Ryzen 5 1500X",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 680 / HD 7970",
+          "storage": "4 GB"
+        }
+      }
+    },
+    {
+      "title": "Slime Rancher 2",
+      "appId": 1657630,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1657630/header.jpg",
+      "category": "Cozy / Exploración",
+      "platforms": "PC • Consolas",
+      "description": "96% Extremadamente Positivas recientes. La versión completa de la colorida aventura de Beatrix LeBeau en la Isla Arcoíris. Con un 45% de descuento ($16.49).",
+      "steamUrl": "https://store.steampowered.com/app/1657630/Slime_Rancher_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD FX-6300",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 960 2GB / R9 280 3GB",
+          "storage": "8 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-8400 / Ryzen 5 1500X",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2070 / AMD RX 5700",
+          "storage": "8 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Papers, Please",
+      "appId": 239030,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/239030/header.jpg",
+      "category": "Clásico Indie / Puzzle",
+      "platforms": "PC • Mac • Linux",
+      "description": "La inolvidable distopía burocrática de Lucas Pope donde controlás pasaportes en la frontera de Arstotzka mientras equilibrás moral y supervivencia familiar. Al 50% en Steam.",
+      "steamUrl": "https://store.steampowered.com/app/239030/Papers_Please/",
+      "specs": {
+        "min": {
+          "os": "Windows XP o superior",
+          "cpu": "Core 2 Duo 1.5 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 1.4+",
+          "storage": "100 MB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Dual Core 2.0 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "OpenGL 2.0+",
+          "storage": "100 MB"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "epic-games-graveyard-keeper-gratis-y-secuela-steam",
+      "tag": "Epic Games Store • Regalo Diario",
+      "title": "Epic Games Store regala Graveyard Keeper como Juego Misterioso número cinco mientras su secuela arrasa en Steam",
+      "summary": "Disponible gratis hasta hoy lunes 21 a las 13:00 AR, el irreverente simulador medieval sirve como puerta de entrada ideal antes del sexto misterio navideño.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/599140/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/599140/header.jpg",
+      "body": [
+        "La quinta parada de las Ofertas Festivas de Epic Games Store apuesta por el humor negro y la gestión adictiva. Luego de Skull and Bones Deluxe Edition, My Time at Sandrock, PlateUp! y 1000xRESIST, hoy se puede reclamar gratis Graveyard Keeper hasta las 13:00 hora argentina. Como ocurre con toda la tanda diaria hasta el 7 de enero de 2027, basta con sumarlo a la biblioteca sin costo para conservar la edición base para siempre.",
+        "Publicado originalmente en 2018 por Lazy Bear Games y tinyBuild, Graveyard Keeper suele definirse como un Stardew Valley pasado por un filtro medieval y retorcido: gestionás un cementerio, preparás sermones dominicales, fabricás herramientas, explorás mazmorras alquímicas y tomás decisiones éticas bastante dudosas para abaratar costos. Tiene un 84% de reseñas positivas en Steam sobre más de dieciocho mil valoraciones y ofrece entre cuarenta y cinco y cincuenta horas solo en su historia principal.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/4358690/header.jpg",
+          "caption": "Graveyard Keeper 2 debutó en septiembre de 2026 y mantiene un 96% de reseñas recientes extremadamente positivas."
+        },
+        "Lo más curioso del calendario es el momento en que llega el regalo: apenas tres meses después del lanzamiento de Graveyard Keeper 2 en septiembre de 2026, una secuela que ya acumula un 96% de reseñas extremadamente positivas en Steam y suma automatización masiva y batallas con ejércitos de no-muertos. Regalar la primera parte ahora es una jugada redonda para quienes quieran probar la fórmula antes de decidir si saltan a la nueva entrega.",
+        "A las 13:00 en punto de hoy lunes se desbloqueará el sexto Juego Misterioso con una nueva ventana de veinticuatro horas, manteniendo el pulso diario en la semana previa a Nochebuena."
+      ]
+    },
+    {
+      "id": "lady-gaga-the-witcher-4-declaraciones",
+      "tag": "Actualidad & Cultura • RPG",
+      "title": "Lady Gaga no cantará en The Witcher 4, pero el director promete una actuación que sorprenderá a los fans",
+      "summary": "Sebastian Kalemba confirmó el enfoque del papel de la artista tras sus declaraciones celebrando lo liberadora que resultó la captura de movimiento.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1222140/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1222140/header.jpg",
+      "body": [
+        "Uno de los rumores más comentados en torno a The Witcher 4 quedó oficialmente aclarado este domingo. Sebastian Kalemba, director del esperado RPG de CD Projekt RED que acaba de coronarse como el juego más esperado en los premios de PlayStation Blog, confirmó en una entrevista reciente que Lady Gaga no cantará en el juego.",
+        "La aclaración llega justo después de que la propia cantante y actriz hablara con entusiasmo sobre su experiencia trabajando en la producción. Según contó Gaga, el proceso de captura de movimiento se sintió completamente liberador al poder actuar sin maquillaje ni vestuario de alta costura, enfocándose por entero en honrar y respetar a los fanáticos de la saga del brujo.",
+        "Kalemba evitó dar detalles sobre la identidad o el peso narrativo del personaje para no arruinar sorpresas, pero prometió que su interpretación no decepcionará a la comunidad. El enfoque refuerza una tendencia cada vez más sólida en las grandes superproducciones AAA: sumar estrellas de cine y música por su capacidad dramática y física antes que como simples cameos promocionales."
+      ]
+    },
+    {
+      "id": "ubisoft-recorte-esports-rainbow-six-siege-2027",
+      "tag": "Esports & Industria • Competitivo",
+      "title": "Ubisoft recorta millones del presupuesto de esports de Rainbow Six Siege y prepara un rediseño total para mayo de 2027",
+      "summary": "La escena competitiva del shooter táctico sufrirá una fuerte reducción en bolsas de premios mientras la compañía redefine su ecosistema global.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
+      "body": [
+        "La semana arranca con noticias duras para los deportes electrónicos. Ubisoft anunció una reestructuración profunda en el ecosistema competitivo de Rainbow Six Siege que entrará en vigencia a partir de mayo de 2027 e incluye recortes millonarios en los pozos de premios.",
+        "El movimiento se suma a una jornada intensa para la escena internacional, que durante el domingo vio a Gentle Mates imponerse en la Fase 3 de Project Blender 2026 de Valorant, a Virtus.pro despedir de forma sorpresiva a su histórica alineación campeona de PUBG y a la coronación de los siete ganadores del IESF World Esports Championship 2026 en Indonesia.",
+        "En el caso de Siege, el desafío para Ubisoft será demostrar que una estructura presupuestaria más austera puede seguir resultando sostenible para organizaciones, ligas regionales y jugadores profesionales. Con más de una década de vida competitiva sobre los hombros, el rediseño de mayo marcará si el shooter táctico entra en una etapa de consolidación realista o cede terreno frente a rivales más jóvenes."
+      ]
+    },
+    {
+      "id": "lanzamientos-xbox-ps5-navidad-21-25-diciembre",
+      "tag": "Lanzamientos • Semana Navideña",
+      "title": "Calendario gamer de Navidad (21 al 25 de diciembre): Cast n Chill, SOMBRAS, Warhounds y Die in the Dungeon",
+      "summary": "Nueve estrenos cierran el año en Xbox y PS5 antes del parate del viernes 25, con propuestas relajadas, terror fotográfico y construcción de mazos con dados.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
+      "body": [
+        "Aunque los grandes lanzamientos AAA ya quedaron atrás, la semana de Navidad todavía guarda nueve estrenos independientes interesantes antes de que el calendario haga pausa el viernes 25 de diciembre. Hoy lunes 21 abren la agenda Cast n Chill —el relajante juego de pesca con cooperativo local de Wombat Brawler que llega tanto a Xbox como a PS5— y SOMBRAS: negative frames ($19.99), una propuesta narrativa con terror ligero y mecánicas de fotografía.",
+        "El martes 22 será el turno de Gold Mining Simulator: Definitive Edition y Sokobear Goo ($4.99), mientras que el miércoles 23 llegará el plato más fuerte de la semana: Warhounds ($34.99), con soporte Xbox Play Anywhere para jugar tanto en Xbox Series como en PC con una sola compra, acompañado por Infernal Reaper y Merge Match March.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/239030/header.jpg",
+          "caption": "Las semanas tranquilas de diciembre suelen ser el mejor momento para descubrir indies con identidad propia, al estilo de clásicos como Papers, Please."
+        },
+        "Finalmente, el jueves 24 bajarán el telón del año Die in the Dungeon y Just a Stupid Room. Ninguno de los nueve títulos figura de momento en Game Pass, pero la variedad entre pesca tranquila, estrategia con dados y acción cooperativa asegura un buen entretenimiento para el receso festivo."
+      ]
+    },
+    {
+      "id": "astroneer-10-aniversario-build-2017-ofertas",
+      "tag": "Ofertas PC • Aniversario",
+      "title": "ASTRONEER celebra 10 años permitiendo jugar su versión de 2017 y se desploma un 90% junto a Slime Rancher y Detroit",
+      "summary": "System Era Softworks festeja una década con un guiño nostálgico a su Early Access original mientras la Winter Sale deja joyas entre $1.99 y $3.99.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
+      "body": [
+        "No todos los estudios celebran una década devolviéndoles a los jugadores el primer día de vida de su proyecto. Para conmemorar los diez años de ASTRONEER, System Era Softworks lanzó la actualización de aniversario incluyendo no solo nuevos módulos y megaestructuras, sino también la posibilidad de iniciar directamente la compilación clásica de acceso anticipado de 2017 en Steam, con el sistema solar original, tormentas incluidas y construcción de bases de la vieja escuela.",
+        "Para acompañar el festejo durante la Oferta de Invierno de Steam (vigente hasta el 4 de enero), ASTRONEER tocó un nuevo mínimo histórico del 90% y quedó a solo $2.99. Con un 91% de reseñas positivas y cooperativo de dos a cuatro jugadores, es una de las gangas más sólidas de toda la temporada.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
+          "caption": "Slime Rancher (98% Extremadamente Positivas) también cae al 90% y se consigue por apenas $1.99."
+        },
+        "El rango de precios simbólicos se completa con Slime Rancher al 90% ($1.99) y Detroit: Become Human al 90% ($3.99). Si te quedás con ganas de más en el rancho de Beatrix LeBeau, la secuela Slime Rancher 2 (lanzada en septiembre de 2025) también ofrece un 45% de descuento ($16.49).",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/1657630/header.jpg",
+          "caption": "Slime Rancher 2 ostenta un 96% de valoraciones recientes extremadamente positivas y baja a $16.49."
+        },
+        "Sumando Risk of Rain 2 (-67%, $8.24) y Warhammer 40,000: Space Marine 2 (-76%, $14.39), este lunes 21 de diciembre ofrece uno de los mejores momentos del año para reforzar la biblioteca de PC por muy poca plata."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "B",
+        "E",
+        "A",
+        "T",
+        "R",
+        "I",
+        "X",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "B",
+        "",
+        "",
+        "",
+        "G",
+        ""
+      ],
+      [
+        "",
+        "",
+        "A",
+        "R",
+        "S",
+        "T",
+        "O",
+        "T",
+        "Z",
+        "K",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "",
+        "S",
+        "",
+        "",
+        "",
+        "X",
+        "",
+        "",
+        "",
+        "G",
+        ""
+      ],
+      [
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "D",
+        "",
+        "",
+        "",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "G",
+        "R",
+        "A",
+        "V",
+        "E",
+        "Y",
+        "A",
+        "R",
+        "D",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "",
+        "",
+        "I",
+        ""
+      ],
+      [
+        "",
+        "",
+        "N",
+        "",
+        "",
+        "R",
+        "A",
+        "I",
+        "D",
+        "E",
+        "N",
+        ""
+      ],
+      [
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "",
+        "",
+        "D",
+        ""
+      ],
+      [
+        "",
+        "",
+        "E",
+        "",
+        "T",
+        "I",
+        "T",
+        "U",
+        "S",
+        "",
+        "I",
+        ""
+      ],
+      [
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "",
+        "",
+        "E",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Ranchera protagonista de Slime Rancher 1 y 2.",
+        "answer": "BEATRIX",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 4,
+        "clue": "Estado ficticio fronterizo de Papers, Please.",
+        "answer": "ARSTOTZKA",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "num": 6,
+        "clue": "Primera palabra del juego gratis #5 de Epic Games Store: ___ Keeper.",
+        "answer": "GRAVEYARD",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 8,
+        "clue": "Cyborg protagonista de Metal Gear Rising: Revengeance.",
+        "answer": "RAIDEN",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 9,
+        "clue": "Teniente de los Ultramarines protagonista de Space Marine 2.",
+        "answer": "TITUS",
+        "row": 9,
+        "col": 4
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Consola que suma nueve estrenos entre el 21 y el 25 de diciembre.",
+        "answer": "XBOX",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 3,
+        "clue": "Artista que hace captura de movimiento en The Witcher 4 pero no cantará.",
+        "answer": "GAGA",
+        "row": 1,
+        "col": 10
+      },
+      {
+        "num": 4,
+        "clue": "Sandbox espacial que celebra 10 años y bajó un 90% ($2.99) en Steam.",
+        "answer": "ASTRONEER",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "num": 5,
+        "clue": "Ciudad futurista de 2038 en Become Human (-90% en Steam).",
+        "answer": "DETROIT",
+        "row": 4,
+        "col": 5
+      },
+      {
+        "num": 7,
+        "clue": "Escena independiente que brilla con Cast n Chill y Graveyard Keeper 2.",
+        "answer": "INDIE",
+        "row": 6,
+        "col": 10
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "O",
+        "T",
+        "Y",
+        "A",
+        "C",
+        "V",
+        "K",
+        "Z",
+        "W",
+        "E",
+        "S",
+        "T",
+        "E",
+        "N"
+      ],
+      [
+        "E",
+        "A",
+        "Y",
+        "K",
+        "G",
+        "D",
+        "P",
+        "V",
+        "D",
+        "P",
+        "G",
+        "F",
+        "E",
+        "I"
+      ],
+      [
+        "O",
+        "B",
+        "W",
+        "Z",
+        "P",
+        "N",
+        "Y",
+        "F",
+        "A",
+        "J",
+        "R",
+        "O",
+        "N",
+        "A"
+      ],
+      [
+        "W",
+        "R",
+        "Q",
+        "T",
+        "A",
+        "O",
+        "H",
+        "C",
+        "R",
+        "V",
+        "A",
+        "S",
+        "E",
+        "R"
+      ],
+      [
+        "A",
+        "B",
+        "U",
+        "O",
+        "P",
+        "E",
+        "E",
+        "B",
+        "L",
+        "K",
+        "V",
+        "I",
+        "D",
+        "F"
+      ],
+      [
+        "R",
+        "X",
+        "C",
+        "T",
+        "S",
+        "M",
+        "G",
+        "B",
+        "J",
+        "E",
+        "E",
+        "B",
+        "I",
+        "O"
+      ],
+      [
+        "H",
+        "C",
+        "H",
+        "S",
+        "A",
+        "M",
+        "V",
+        "E",
+        "U",
+        "P",
+        "Y",
+        "U",
+        "A",
+        "K"
+      ],
+      [
+        "A",
+        "J",
+        "O",
+        "R",
+        "U",
+        "Q",
+        "D",
+        "T",
+        "I",
+        "J",
+        "A",
+        "G",
+        "R",
+        "S"
+      ],
+      [
+        "M",
+        "Ñ",
+        "I",
+        "A",
+        "X",
+        "P",
+        "T",
+        "C",
+        "Z",
+        "S",
+        "R",
+        "G",
+        "X",
+        "I"
+      ],
+      [
+        "M",
+        "N",
+        "W",
+        "W",
+        "I",
+        "T",
+        "C",
+        "H",
+        "E",
+        "R",
+        "D",
+        "L",
+        "J",
+        "R"
+      ],
+      [
+        "E",
+        "S",
+        "L",
+        "I",
+        "M",
+        "E",
+        "R",
+        "A",
+        "N",
+        "C",
+        "H",
+        "E",
+        "R",
+        "P"
+      ],
+      [
+        "R",
+        "R",
+        "J",
+        "Q",
+        "H",
+        "R",
+        "E",
+        "E",
+        "N",
+        "O",
+        "R",
+        "T",
+        "S",
+        "A"
+      ],
+      [
+        "D",
+        "E",
+        "T",
+        "R",
+        "O",
+        "I",
+        "T",
+        "D",
+        "R",
+        "E",
+        "P",
+        "E",
+        "E",
+        "K"
+      ],
+      [
+        "A",
+        "Ñ",
+        "C",
+        "U",
+        "R",
+        "B",
+        "E",
+        "A",
+        "T",
+        "R",
+        "I",
+        "X",
+        "W",
+        "V"
+      ]
+    ],
+    "words": [
+      "GRAVEYARD",
+      "KEEPER",
+      "DETROIT",
+      "ASTRONEER",
+      "WARHAMMER",
+      "SPACEMARINE",
+      "RISKOFRAIN",
+      "SLIMERANCHER",
+      "ARSTOTZKA",
+      "UBISOFT",
+      "RAIDEN",
+      "WITCHER",
+      "BEATRIX",
+      "SIEGE"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el quinto Juego Misterioso de las Ofertas Festivas de Epic Games Store, gratis hasta hoy lunes 21 de diciembre a las 13:00 AR.",
+      "Con humor negro y estética pixel-art, te pongo a administrar un cementerio medieval mientras tomás decisiones éticas bastante cuestionables para ahorrar costos.",
+      "Mi secuela se lanzó en septiembre de 2026 con un 96% de reseñas recientes extremadamente positivas en Steam: ¿qué juego soy?"
+    ],
+    "answer": "GRAVEYARD KEEPER",
+    "accepted": [
+      "graveyard keeper"
+    ]
+  }
+}

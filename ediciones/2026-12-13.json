@@ -1,0 +1,606 @@
+{
+  "id": "2026-12-13",
+  "editionNumber": 5,
+  "dateLabel": "Domingo 13 de diciembre de 2026",
+  "trending": [
+    "#Steam Next Fest Cancelado",
+    "#Silksong 250K Jugadores",
+    "#Marathon Prueba Gratis",
+    "#Cairn Xbox Play Anywhere",
+    "#Dying Light DLC Gratis"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "originalPrice": "$59.99",
+    "until": "Gratis hasta el jueves 17/12 (13:00 AR)",
+    "description": "Sigue disponible gratis en Epic Games Store con el Legendary Kingpin Boost antes de que arranque la rotación diaria navideña.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Dying Light",
+      "appId": 239140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/239140/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$24.99",
+      "newPrice": "$2.49",
+      "ends": "94% Positivas (+ Hellraid gratis hoy)",
+      "steamUrl": "https://store.steampowered.com/app/239140/Dying_Light/"
+    },
+    {
+      "title": "SOMA",
+      "appId": 282140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/282140/header.jpg",
+      "discount": "-80%",
+      "oldPrice": "$29.99",
+      "newPrice": "$5.99",
+      "ends": "94% Positivas (Terror Sci-Fi)",
+      "steamUrl": "https://store.steampowered.com/app/282140/SOMA/"
+    },
+    {
+      "title": "Subnautica",
+      "appId": 264710,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$29.99",
+      "newPrice": "$7.49",
+      "ends": "Clásico imprescindible de supervivencia",
+      "steamUrl": "https://store.steampowered.com/app/264710/Subnautica/"
+    },
+    {
+      "title": "DREDGE",
+      "appId": 1562430,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1562430/header.jpg",
+      "discount": "-60%",
+      "oldPrice": "$24.99",
+      "newPrice": "$9.99",
+      "ends": "94% Positivas (Pesca lovecraftiana)",
+      "steamUrl": "https://store.steampowered.com/app/1562430/DREDGE/"
+    },
+    {
+      "title": "Cairn",
+      "appId": 1588550,
+      "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
+      "discount": "-30%",
+      "oldPrice": "$29.99",
+      "newPrice": "$20.99",
+      "ends": "98% Positivas en el último mes",
+      "steamUrl": "https://store.steampowered.com/app/1588550/Cairn/"
+    }
+  ],
+  "ost": {
+    "track": "Travelers",
+    "game": "Outer Wilds",
+    "composer": "Andrew Prahlow",
+    "why": "Cada instrumento de los viajeros espaciales se suma hasta formar una fogata sonora inolvidable en medio del cosmos.",
+    "listenUrl": "https://www.youtube.com/watch?v=z34enKCqRGk"
+  },
+  "news": [
+    {
+      "id": "valve-cancela-next-fest-febrero",
+      "tag": "PC • Valve",
+      "title": "Valve cancela el Steam Next Fest de febrero y actualiza su cliente con seguridad poscuántica",
+      "summary": "La compañía comunicó una pausa sorpresiva para la edición de febrero mientras el cliente beta de Steam suma intercambio de claves ML-KEM.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://steamdb.com/assets/covers/steam-next-fest-february-2027-cancelled.webp",
+      "image": "https://steamdb.com/assets/covers/steam-next-fest-february-2027-cancelled.webp",
+      "body": [
+        "Noticia inesperada para miles de estudios independientes y jugadores habituales de demos en PC: Valve confirmó este fin de semana la cancelación del Steam Next Fest previsto para febrero, explicando en un comunicado breve que lamenta tener que tomar esa decisión tras revisar el calendario de eventos de la plataforma.",
+        "El festival de demos se había convertido en los últimos años en una de las vidrieras más importantes para descubrir proyectos chicos antes de su lanzamiento. Su ausencia en el arranque del año obligará a muchas editoras indies a reacomodar sus campañas de visibilidad entre eventos temáticos más acotados y la vidriera posterior de junio.",
+        "En paralelo, en el plano técnico, la rama beta del cliente de Steam sumó soporte para intercambio de claves poscuánticas ML-KEM, un paso silencioso pero relevante para blindar las comunicaciones y sesiones de los jugadores a largo plazo."
+      ]
+    },
+    {
+      "id": "silksong-poe2-picos-steam",
+      "tag": "Récords • Steam",
+      "title": "Silksong supera los 250.000 jugadores simultáneos y Path of Exile 2 ronda los 570.000",
+      "summary": "La expansión gratuita Sea of Sorrow y el debut free-to-play de Path of Exile 2 v1.0 dispararon los servidores de Steam este fin de semana.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://i.ytimg.com/vi/PdILEvLm7rY/oardefault.jpg?sqp=-oaymwEYCJYDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDC7FARsiuHSnVYl9WTxa3U0pltlA",
+      "image": "https://i.ytimg.com/vi/PdILEvLm7rY/oardefault.jpg?sqp=-oaymwEYCJYDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDC7FARsiuHSnVYl9WTxa3U0pltlA",
+      "body": [
+        "El impacto combinado de dos estrenos de viernes se sintió con fuerza en las gráficas de Steam durante todo el sábado: Hollow Knight: Silksong superó la barrera de los 250.000 jugadores concurrentes tras la salida gratuita de Sea of Sorrow, mientras Path of Exile 2 alcanzó alrededor de 570.000 usuarios conectados en simultáneo con el lanzamiento de su versión 1.0.",
+        "Ambos fenómenos confirman la salud de dos modelos muy distintos pero igualmente respetados por la comunidad: por un lado, Team Cherry entregando expansiones enteras sin cobrar un centavo extra; por el otro, Grinding Gear Games abriendo Wraeclast gratis con dos actos completos nuevos y las clases Duelist y Shadow.",
+        "En consolas también hubo movimiento fuerte de cifras: según reportes de mercado de la semana, Nintendo Switch 2 capturó el 45% de las ventas de hardware durante el último Black Friday estadounidense, consolidando una base enorme para el catálogo de 2027."
+      ]
+    },
+    {
+      "id": "marathon-prueba-gratis-y-dying-light",
+      "tag": "Gratis • Fin de Semana",
+      "title": "Marathon suma prueba gratuita hasta el 16/12 y Dying Light regala dos paquetes hoy",
+      "summary": "La actualización Symbiosis incorporó modo PvE y habilitó días gratis en Steam, mientras los DLC Hellraid y Action Hero Essentials se reclaman hasta hoy.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://www.churchofnerds.com/cdn/shop/articles/palworld-free-weekend-b-steam-pocketpair.jpg?v=1797074286&width=1100",
+      "image": "https://www.churchofnerds.com/cdn/shop/articles/palworld-free-weekend-b-steam-pocketpair.jpg?v=1797074286&width=1100",
+      "body": [
+        "Además de los seis títulos que arrancaron prueba gratuita el viernes, Marathon se sumó con un período abierto hasta el miércoles 16 de diciembre coincidiendo con Symbiosis, la actualización que introdujo un modo PvE permanente para quienes prefieren enfrentarse al entorno sin la presión constante del PvP.",
+        "Para los coleccionistas de contenido permanente, hoy domingo 13 de diciembre es la última ventana para reclamar sin cargo dos complementos de la franquicia Dying Light en Steam: el DLC de mazmorra oscura Hellraid para el juego original y el paquete cosmético Action Hero Essentials para Dying Light: The Beast.",
+        "Quienes reclamen cualquiera de los dos packs antes del cierre de la promoción los conservan para siempre en su biblioteca, aunque requieren contar con el juego base correspondiente para utilizarlos."
+      ]
+    },
+    {
+      "id": "cairn-llega-a-xbox",
+      "tag": "Indie • Xbox",
+      "title": "Cairn, el aclamado survival de escalada, anuncia su llegada a Xbox con Play Anywhere",
+      "summary": "Con un 98% de reseñas positivas recientes en Steam, la exigente odisea alpina de The Game Bakers desembarcará en Xbox Series X|S en primavera.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/GkY8CXTBK4Uhe86fY2sF5D-768-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/GkY8CXTBK4Uhe86fY2sF5D-768-80.jpg",
+      "body": [
+        "Apodado por la comunidad como 'el Dark Souls de los juegos de escalada', Cairn acaba de confirmar su salto a Xbox Series X|S y Windows PC con soporte completo de Xbox Play Anywhere para la próxima primavera.",
+        "Desarrollado por The Game Bakers —los creadores de Furi y Haven—, el título pone a prueba cada movimiento de manos y pies sobre las paredes heladas del Monte Kami, obligando a administrar pitones, resistencia y rutas con precisión quirúrgica.",
+        "Desde su estreno en enero acumuló más de 18.700 reseñas en Steam con un promedio Extremadamente Positivo y un impresionante 98% de aprobación en los últimos treinta días, impulsado por la música de Martin Stig Andersen y un sistema de asistencia opcional para quienes quieran experimentar la historia sin perder horas por un resbalón."
+      ]
+    },
+    {
+      "id": "ola-parches-diciembre-pc",
+      "tag": "Actualizaciones • PC",
+      "title": "Subnautica 2, Dune: Awakening y Barotrauma encabezan la ola de expansiones de diciembre",
+      "summary": "Mientras los estrenos grandes descansan antes de Navidad, los títulos de supervivencia y estrategia en PC reciben sus parches más ambiciosos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.gezatek.com.ar/273/02-11-2026-10-53-21_e9c050e80db7a4ffa4efe0bb0b71da54_Diseosinttulo.webp",
+      "image": "https://cdn.gezatek.com.ar/273/02-11-2026-10-53-21_e9c050e80db7a4ffa4efe0bb0b71da54_Diseosinttulo.webp",
+      "body": [
+        "Aunque diciembre suele bajar el ritmo de lanzamientos comerciales tras la ola de noviembre, los estudios de PC aprovecharon estas dos semanas para lanzar actualizaciones enormes en juegos que ya están en la biblioteca de millones de usuarios.",
+        "Unknown Worlds estrenó el primer gran parche de Subnautica 2 sumando una región submarina nueva, un capítulo inédito de historia y herramientas renovadas; Dune: Awakening añadió gratuitamente el mapa Polar Sink; y Barotrauma lanzó Home and Harbor, centrada en construir y administrar bases propias en las profundidades.",
+        "A esa lista se sumaron la expansión final de Warhammer 40,000: Rogue Trader, el acceso anticipado de Diaspora en Caves of Qud y nuevas misiones en Tiny Bookshop, convirtiendo este domingo en un día ideal para retomar campañas pendientes."
+      ]
+    }
+  ],
+  "games": [
+    {
+      "title": "Cairn",
+      "appId": 1588550,
+      "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
+      "category": "Juego del Momento",
+      "platforms": "PC • Steam Deck",
+      "description": "98% Extremadamente Positivas en el último mes: supervivencia de escalada milimétrica en el Monte Kami.",
+      "steamUrl": "https://store.steampowered.com/app/1588550/Cairn/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / Radeon RX 580",
+          "storage": "12 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-11400 / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA RTX 2060 / Radeon RX 6600",
+          "storage": "12 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "DREDGE",
+      "appId": 1562430,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1562430/header.jpg",
+      "category": "Indie en Oferta (-60%)",
+      "platforms": "PC • Switch • Consoles",
+      "description": "94% Positivas: aventura de pesca relajante de día que se transforma en horror cósmico al caer la niebla.",
+      "steamUrl": "https://store.steampowered.com/app/1562430/DREDGE/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3-2100 / AMD Phenom II X4 965",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTS 450 / Radeon HD 5770",
+          "storage": "2 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-2550K / AMD FX-8370",
+          "ram": "6 GB RAM",
+          "gpu": "NVIDIA GTS 450 / Radeon RX 550",
+          "storage": "2 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Barotrauma",
+      "appId": 602960,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/602960/header.jpg",
+      "category": "Co-op Submarino",
+      "platforms": "PC • Steam",
+      "description": "Estrenó su expansión Home and Harbor: caos cooperativo reparando submarinos bajo los océanos de Europa.",
+      "steamUrl": "https://store.steampowered.com/app/602960/Barotrauma/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Dual Core 2.4 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "2 GB VRAM, OpenGL 3.0+",
+          "storage": "2 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Quad Core 3.0 GHz",
+          "ram": "8 GB RAM",
+          "gpu": "4 GB VRAM, OpenGL 3.0+",
+          "storage": "4 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "appId": 1174180,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
+      "category": "Obra Maestra Mundo Abierto",
+      "platforms": "PC • Consoles",
+      "description": "En el Top 10 semanal de Steam: la historia de Arthur Morgan sigue siendo el estándar de mundo abierto vivo.",
+      "steamUrl": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-2500K / AMD FX-6300",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 770 (2 GB) / Radeon R9 280",
+          "storage": "150 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-4770K / AMD Ryzen 5 1500X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 1060 (6 GB) / Radeon RX 480",
+          "storage": "150 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Factorio",
+      "appId": 427520,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/427520/header.jpg",
+      "category": "Automatización Clásica",
+      "platforms": "PC • Switch",
+      "description": "Inamovible en el Top 100 de Steam: diseñá fábricas automatizadas infinitas en un planeta hostil.",
+      "steamUrl": "https://store.steampowered.com/app/427520/Factorio/",
+      "specs": {
+        "min": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Dual Core 3.0 GHz+",
+          "ram": "8 GB RAM",
+          "gpu": "DirectX 11, 1 GB VRAM",
+          "storage": "5 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Quad Core 3.0 GHz+",
+          "ram": "16 GB RAM",
+          "gpu": "DirectX 11, 2 GB VRAM",
+          "storage": "10 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "SOMA",
+      "appId": 282140,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/282140/header.jpg",
+      "category": "Clásico Terror Sci-Fi",
+      "platforms": "PC • Consoles",
+      "description": "94% Positivas y al -80%: un thriller filosófico inolvidable bajo el fondo del océano Atlántico.",
+      "steamUrl": "https://store.steampowered.com/app/282140/SOMA/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i3 2.0 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 460 / Radeon HD 5770",
+          "storage": "25 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5 2.4 GHz",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 480 / Radeon HD 5970",
+          "storage": "25 GB"
+        }
+      }
+    },
+    {
+      "title": "Monster Hunter: World",
+      "appId": 582010,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg",
+      "category": "Caza Cooperativa",
+      "platforms": "PC • Consoles",
+      "description": "Sigue en el Top 100 diario de Steam: ideal para cazar monstruos gigantes en solitario o con amigos.",
+      "steamUrl": "https://store.steampowered.com/app/582010/Monster_Hunter_World/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-4460 / AMD FX-6300",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 760 / Radeon R7 260x",
+          "storage": "52 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-3770 / AMD Ryzen 5 1500X",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1060 / Radeon RX 570X",
+          "storage": "52 GB SSD"
+        }
+      }
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "M",
+        "A",
+        "R",
+        "A",
+        "T",
+        "H",
+        "O",
+        "N",
+        "#",
+        "#",
+        "#",
+        "K"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "E",
+        "#",
+        "#",
+        "S",
+        "O",
+        "M",
+        "A"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "L",
+        "#",
+        "#",
+        "Y",
+        "#",
+        "#",
+        "M"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "L",
+        "#",
+        "#",
+        "M",
+        "#",
+        "#",
+        "I"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "R",
+        "#",
+        "#",
+        "B",
+        "#",
+        "C",
+        "#"
+      ],
+      [
+        "#",
+        "S",
+        "U",
+        "B",
+        "N",
+        "A",
+        "U",
+        "T",
+        "I",
+        "C",
+        "A",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#",
+        "#",
+        "O",
+        "#",
+        "I",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "D",
+        "#",
+        "#",
+        "S",
+        "#",
+        "R",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I",
+        "#",
+        "N",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "N",
+        "E",
+        "X",
+        "T",
+        "F",
+        "E",
+        "S",
+        "T",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "0,0": "1",
+      "0,5": "2",
+      "0,11": "3",
+      "1,8": "4",
+      "4,10": "5",
+      "5,1": "6",
+      "9,2": "7"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Shooter de extracción con prueba gratuita hasta el 16 de diciembre (8)",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": "4",
+        "text": "Clásico de terror de ciencia ficción de Frictional Games al -80% (4)",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "num": "6",
+        "text": "Saga de supervivencia submarina cuya secuela recibió su primer gran parche (10)",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": "7",
+        "text": "Evento de demos de Steam cuya edición de febrero fue cancelada por Valve (8)",
+        "row": 9,
+        "col": 2
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "2",
+        "text": "DLC de fantasía oscura para Dying Light que se regala hoy en Steam (8)",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": "3",
+        "text": "Monte implacable que intenta escalar Aava en Cairn (4)",
+        "row": 0,
+        "col": 11
+      },
+      {
+        "num": "4",
+        "text": "Actualización que sumó modo PvE permanente a Marathon (9)",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "num": "5",
+        "text": "Sobreviviente de escalada de The Game Bakers con 98% positivo reciente (5)",
+        "row": 4,
+        "col": 10
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "JWFAWHELLRAIDM",
+      "ZZKQCNYZZXPQBV",
+      "FFNIVIRDSDZIVY",
+      "SMAENETFOTZMDD",
+      "AZDCXVGUMIDXIE",
+      "CMPRTTJDAQOMOA",
+      "AMUVROFHENHIAR",
+      "IULAGWREMRBVBE",
+      "RRUZRNFISSDUYC",
+      "NBSPUTGEOTXASG",
+      "LOGSISOIBMYSUH",
+      "PAZAESYRAEDGLA",
+      "MARATHONAOGOIN",
+      "MQMRWSNRFBEMGZ"
+    ],
+    "words": [
+      "SUBNAUTICA",
+      "BAROTRAUMA",
+      "MARATHON",
+      "SYMBIOSIS",
+      "HELLRAID",
+      "FACTORIO",
+      "NEXTFEST",
+      "DREDGE",
+      "CAIRN",
+      "SOMA"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Fui desarrollado por el mismo estudio francés responsable de Furi y Haven, pero cambié los duelos de jefe por una montaña implacable.",
+      "La comunidad me bautizó 'el Dark Souls de la escalada' por cómo gestiono los pitones, la resistencia y cada agarre en el Monte Kami.",
+      "Esta semana confirmé mi llegada a Xbox Series X|S con Play Anywhere tras alcanzar un 98% de reseñas positivas recientes en Steam."
+    ],
+    "answer": "Cairn",
+    "accepted": [
+      "cairn"
+    ]
+  }
+}

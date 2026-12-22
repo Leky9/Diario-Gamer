@@ -1,0 +1,603 @@
+{
+  "id": "2026-12-14",
+  "editionNumber": 6,
+  "dateLabel": "Lunes 14 de diciembre de 2026",
+  "trending": [
+    "#Silver Palace Hoy",
+    "#CD Projekt vs IA",
+    "#Marathon Cryo Archive",
+    "#GTA 6 Online 2027",
+    "#KILLDOZER Simulator"
+  ],
+  "epicFree": {
+    "title": "Skull and Bones Deluxe Edition",
+    "originalPrice": "$59.99",
+    "until": "Gratis hasta el jueves 17/12 (13:00 AR)",
+    "description": "Últimos días para reclamar sin costo el juego pirata de Ubisoft en Epic Games Store con el paquete Legendary Kingpin Boost.",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "KILLDOZER SIMULATOR",
+      "appId": 2849750,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849750/ae58b32f43efeb8b3f110ddf4958acf89e6cf3c7/header.jpg",
+      "discount": "-10%",
+      "oldPrice": "$9.99",
+      "newPrice": "$8.99",
+      "ends": "Oferta de lanzamiento hasta el 15/12",
+      "steamUrl": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/"
+    },
+    {
+      "title": "Resident Evil Village",
+      "appId": 1196590,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$39.99",
+      "newPrice": "$9.99",
+      "ends": "Oferta destacada en Steam",
+      "steamUrl": "https://store.steampowered.com/app/1196590/Resident_Evil_Village/"
+    },
+    {
+      "title": "Alien: Isolation",
+      "appId": 214490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/214490/header.jpg",
+      "discount": "-75%",
+      "oldPrice": "$39.99",
+      "newPrice": "$9.99",
+      "ends": "Clásico del survival horror",
+      "steamUrl": "https://store.steampowered.com/app/214490/Alien_Isolation/"
+    },
+    {
+      "title": "V Rising",
+      "appId": 1604030,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1604030/header.jpg",
+      "discount": "-55%",
+      "oldPrice": "$34.99",
+      "newPrice": "$15.74",
+      "ends": "Supervivencia vampírica co-op",
+      "steamUrl": "https://store.steampowered.com/app/1604030/V_Rising/"
+    },
+    {
+      "title": "Dome Keeper",
+      "appId": 1637320,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1637320/header.jpg",
+      "discount": "-60%",
+      "oldPrice": "$17.99",
+      "newPrice": "$7.19",
+      "ends": "Estrena hoy en PS5 y Switch",
+      "steamUrl": "https://store.steampowered.com/app/1637320/Dome_Keeper/"
+    }
+  ],
+  "ost": {
+    "track": "City of Tears",
+    "game": "Hollow Knight",
+    "composer": "Christopher Larkin",
+    "why": "Piano melancólico, viola y lluvia eterna sobre Hallownest: una de las piezas ambientales más queridas de la última década.",
+    "listenUrl": "https://www.youtube.com/watch?v=9-6ILaZ7YY4"
+  },
+  "news": [
+    {
+      "id": "silver-palace-lanzamiento-hoy",
+      "tag": "Estreno • Free-to-Play",
+      "title": "Silver Palace se estrena hoy gratis en PC, PS5 y móviles con su mezcla de detective steampunk y acción",
+      "summary": "Ambientado en la metrópoli victoriana de Silvernia, el esperado RPG de acción gratuito combina deducción criminal, exploración abierta y combates dinámicos.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2026/11/Elements-Destiny-Screenshot-003.jpg",
+      "image": "https://www.rpgfan.com/wp-content/uploads/2026/11/Elements-Destiny-Screenshot-003.jpg",
+      "body": [
+        "El lanzamiento más esperado de la semana ya está aquí: hoy lunes 14 de diciembre debuta oficialmente Silver Palace en PlayStation 5, PC (vía Epic Games Store), iOS y Android bajo un modelo gratuito.",
+        "La propuesta nos traslada a Silvernia, una ciudad victoriana de estética steampunk llena de facciones enfrentadas, dirigible-ballenas surcando el cielo y misterios ocultos en cada callejón. A diferencia de otros RPG de acción gratuitos centrados únicamente en el combate, Silver Palace otorga el mismo peso narrativo y mecánico a las investigaciones: reunir pistas, interrogar sospechosos y conectar deducciones abre rutas distintas antes de desenfundar.",
+        "Con soporte para juego en solitario online y modo cooperativo opcional, el título busca hacerse un lugar fuerte entre los estrenos de fin de año apostando por una dirección de arte cuidada y un ritmo detectivesco poco habitual en el género."
+      ]
+    },
+    {
+      "id": "cd-projekt-ia-y-gta6-online",
+      "tag": "Industria • Tendencias",
+      "title": "CD Projekt defiende la autoría humana frente a la IA mientras GTA 6 Online apuntaría a mediados de 2027",
+      "summary": "El director financiero del estudio polaco aseguró que historias, arte y música siguen en manos humanas, en un domingo marcado también por reportes sobre el multijugador de Rockstar.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.digg.com/cdn-cgi/image/width=3840,quality=90,format=auto/topic-covers/gaming/47430e21-33b2-4c47-9165-556481427e80.webp",
+      "image": "https://cdn.digg.com/cdn-cgi/image/width=3840,quality=90,format=auto/topic-covers/gaming/47430e21-33b2-4c47-9165-556481427e80.webp",
+      "body": [
+        "El debate sobre el uso de inteligencia artificial en grandes producciones volvió al centro de la escena ayer luego de que el director financiero de CD Projekt explicara que la compañía desarrolla herramientas internas de apoyo, pero mantiene el trabajo creativo principal —historias, gráficos, animación y música— estrictamente en manos humanas.",
+        "Las declaraciones generaron discusión inmediata entre los seguidores del estudio polaco, especialmente al recordarse el antecedente del doblaje póstumo en polaco para Geralt en expansiones pasadas, aunque la empresa insistió en que su prioridad es asistir flujos técnicos sin reemplazar artistas.",
+        "En paralelo, nuevos reportes de industria indicaron que GTA 6 Online podría no debutar hasta el verano boreal de 2027 o incluso más adelante, dejando todavía margen para que Rockstar consolide la campaña principal antes de abrir su próximo ecosistema multijugador."
+      ]
+    },
+    {
+      "id": "marathon-cryo-archive-y-sanitarium",
+      "tag": "Actualizaciones • Xbox / PC",
+      "title": "Marathon estrena mañana su modo Cryo Archive PvE y Xbox recibe Sanitarium Enhanced",
+      "summary": "Bungie detalló la hoja de ruta hacia marzo de 2027 con nuevo mapa alienígena y árboles de habilidades, mientras la semana en Xbox suma clásicos restaurados.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4173620/40f0d33c6acce88b1eaa63939a53d1068ed7d848/header_alt_assets_2.jpg?t=1791495708",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4173620/40f0d33c6acce88b1eaa63939a53d1068ed7d848/header_alt_assets_2.jpg?t=1791495708",
+      "body": [
+        "Bungie confirmó que mañana martes 15 de diciembre llegará la versión PvE de Cryo Archive a Marathon, ampliando las opciones para quienes disfrutan de la extracción cooperativa sin enfrentarse constantemente a otros escuadrones. Además, el estudio adelantó sus planes para marzo de 2027, que incluirán un mapa alienígena inédito, árboles de habilidades por armazón y partidas 3 contra 3 con el equipamiento en juego.",
+        "Por el lado de Xbox y PC, la semana del 14 al 18 de diciembre llega encabezada por Sanitarium Enhanced —la versión modernizada del recordado thriller psicológico de 1998— que desembarca mañana martes 15 junto a propuestas tácticas como Warriors of the Nile 2, el roguelike de extracción por turnos Quasimorph y el incremental Planet Harvester."
+      ]
+    },
+    {
+      "id": "eve-online-filtracion-cuentas",
+      "tag": "Seguridad • MMO",
+      "title": "EVE Online sufre una filtración de datos que expone personajes alternativos secretos y correos",
+      "summary": "Un incidente de seguridad comprometió registros vinculados a cuentas del veterano MMO espacial, afectando incluso identidades ocultas entre corporaciones rivales.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/8500/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/8500/header.jpg",
+      "body": [
+        "En un universo donde el espionaje corporativo y las identidades secretas forman parte central de la experiencia, una filtración de datos pega doble. Durante el fin de semana se conoció que registros sustraídos vinculados a EVE Online conectan múltiples personajes alternativos con sus correos electrónicos y, en algunos casos, nombres reales asociados.",
+        "Para los veteranos de New Eden, la exposición de sus 'alts' secretos representa un golpe tanto a su privacidad digital como a años de intrigas diplomáticas dentro del juego. Se recomienda a todos los jugadores activos revisar contraseñas, activar autenticación en dos pasos y verificar alertas de inicio de sesión."
+      ]
+    },
+    {
+      "id": "killdozer-y-indies-diciembre",
+      "tag": "Indies • Steam",
+      "title": "KILLDOZER SIMULATOR y la avalancha indie de diciembre: más de 1.500 juegos ya salieron este mes en Steam",
+      "summary": "Entre el roguelite de demolición con 95%+ de reseñas positivas y el salto de Dome Keeper a consolas, la escena independiente cierra 2026 a pura creatividad.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://www.gamingonlinux.com/uploads/articles/tagline_images/848013439id30378gol_og.jpg",
+      "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/848013439id30378gol_og.jpg",
+      "body": [
+        "Aunque diciembre suele asociarse a una pausa comercial, los números de Steam cuentan otra historia: en apenas dos semanas ya se publicaron más de 1.500 títulos nuevos en la plataforma, casi tanto como en todo el año 2014 completo.",
+        "Entre esa marea de lanzamientos sin contenido generado por IA destacan joyas como KILLDOZER SIMULATOR —un roguelite de destrucción desde arriba donde usás estaciones de servicio y tanques de propano para hacer estallar la ciudad contra sus defensores, alcanzando reseñas Extremadamente Positivas en su primera semana— y Quadrillion Carrots, que ya supera las 1.100 reseñas muy positivas. A la vez, hoy lunes Dome Keeper concreta su esperado aterrizaje en PS5 y Nintendo Switch."
+      ]
+    }
+  ],
+  "games": [
+    {
+      "title": "KILLDOZER SIMULATOR",
+      "appId": 2849750,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849750/ae58b32f43efeb8b3f110ddf4958acf89e6cf3c7/header.jpg",
+      "category": "Indie Recién Salido",
+      "platforms": "PC • Linux • Steam",
+      "description": "Extremadamente Positivas en diciembre: roguelite de demolición total personalizando tu topadora entre partidas.",
+      "steamUrl": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 / Linux 64-bit",
+          "cpu": "Dual Core 2.4 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "DirectX 11 / OpenGL 3.3",
+          "storage": "1 GB disponibles"
+        },
+        "rec": {
+          "os": "Windows 10/11 / Linux 64-bit",
+          "cpu": "Quad Core 3.0 GHz",
+          "ram": "8 GB RAM",
+          "gpu": "GPU dedicada 2 GB VRAM",
+          "storage": "1 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Dome Keeper",
+      "appId": 1637320,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1637320/header.jpg",
+      "category": "Juego del Momento",
+      "platforms": "PC • PS5 • Switch",
+      "description": "Estrena hoy en PS5 y Switch y está al -60% en Steam: excavá recursos entre oleadas alienígenas.",
+      "steamUrl": "https://store.steampowered.com/app/1637320/Dome_Keeper/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Core i5 o equivalente",
+          "ram": "2 GB RAM",
+          "gpu": "OpenGL 3.3",
+          "storage": "500 MB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Core i5 / Ryzen 3 o superior",
+          "ram": "4 GB RAM",
+          "gpu": "OpenGL 3.3+",
+          "storage": "500 MB SSD"
+        }
+      }
+    },
+    {
+      "title": "V Rising",
+      "appId": 1604030,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1604030/header.jpg",
+      "category": "Supervivencia Vampírica",
+      "platforms": "PC • PS5",
+      "description": "Al -55% en Steam: construí tu castillo gótico, cazá jefes y sobreviví al sol en solitario o en clan.",
+      "steamUrl": "https://store.steampowered.com/app/1604030/V_Rising/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-6600 / AMD Ryzen 5 1500X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 750 Ti / Radeon R7 360",
+          "storage": "7 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5-11600K / AMD Ryzen 5 5600X",
+          "ram": "12 GB RAM",
+          "gpu": "NVIDIA GTX 1070 / Radeon RX 590",
+          "storage": "7 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Resident Evil Village",
+      "appId": 1196590,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/header.jpg",
+      "category": "Survival Horror (-75%)",
+      "platforms": "PC • Consoles",
+      "description": "Con -75% en Steam ($9.99): la pesadilla gótica de Ethan Winters en el castillo Dimitrescu.",
+      "steamUrl": "https://store.steampowered.com/app/1196590/Resident_Evil_Village/",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-7500 / AMD Ryzen 3 1200",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 1050 Ti / Radeon RX 560",
+          "storage": "35 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+          "ram": "16 GB RAM",
+          "gpu": "NVIDIA GTX 1070 / Radeon RX 5700",
+          "storage": "35 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Alien: Isolation",
+      "appId": 214490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/214490/header.jpg",
+      "category": "Clásico del Terror (-75%)",
+      "platforms": "PC • Switch • Consoles",
+      "description": "Una inteligencia artificial implacable y la mejor ambientación retrofuturista de la ciencia ficción.",
+      "steamUrl": "https://store.steampowered.com/app/214490/Alien_Isolation/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "3.16 GHz Intel Core 2 Duo E8500",
+          "ram": "4 GB RAM",
+          "gpu": "1 GB VRAM (Radeon HD 5550 / GT 430)",
+          "storage": "35 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "AMD Phenom II X4 955 / Intel Core 2 Quad Q9650",
+          "ram": "8 GB RAM",
+          "gpu": "2 GB VRAM (R9 200 / GTX 660)",
+          "storage": "35 GB"
+        }
+      }
+    },
+    {
+      "title": "Slay the Spire",
+      "appId": 646570,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg",
+      "category": "Deckbuilder Imprescindible",
+      "platforms": "PC • Móvil • Consoles",
+      "description": "97% Extremadamente Positivas: el juego que definió el género de construcción de mazos roguelike.",
+      "steamUrl": "https://store.steampowered.com/app/646570/Slay_the_Spire/",
+      "specs": {
+        "min": {
+          "os": "Windows XP/7/10",
+          "cpu": "2.0 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "1 GB VRAM, OpenGL 3.0+",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "2.4 GHz+",
+          "ram": "4 GB RAM",
+          "gpu": "2 GB VRAM, OpenGL 3.0+",
+          "storage": "1 GB"
+        }
+      }
+    },
+    {
+      "title": "Chrono Trigger",
+      "appId": 613830,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/613830/header.jpg",
+      "category": "Clásico Retro JRPG",
+      "platforms": "PC • Steam",
+      "description": "Obra eterna de viajes en el tiempo creada por el Dream Team de Square en 1995.",
+      "steamUrl": "https://store.steampowered.com/app/613830/CHRONO_TRIGGER/",
+      "specs": {
+        "min": {
+          "os": "Windows 7/8/10",
+          "cpu": "Intel Core i3 2.3 GHz",
+          "ram": "4 GB RAM",
+          "gpu": "Intel HD Graphics 530",
+          "storage": "2 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11",
+          "cpu": "Intel Core i5 o superior",
+          "ram": "4 GB RAM",
+          "gpu": "GPU dedicada o integrada moderna",
+          "storage": "2 GB"
+        }
+      }
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "D",
+        "O",
+        "M",
+        "E",
+        "K",
+        "E",
+        "E",
+        "P",
+        "E",
+        "R",
+        "#",
+        "I"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "V",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "S"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "E",
+        "#",
+        "#",
+        "C",
+        "H",
+        "R",
+        "O",
+        "N",
+        "O"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "D",
+        "#",
+        "#",
+        "#",
+        "#",
+        "L"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "N",
+        "#",
+        "#",
+        "P",
+        "#",
+        "#",
+        "#",
+        "#",
+        "A"
+      ],
+      [
+        "#",
+        "S",
+        "I",
+        "L",
+        "V",
+        "E",
+        "R",
+        "N",
+        "I",
+        "A",
+        "#",
+        "T"
+      ],
+      [
+        "#",
+        "P",
+        "#",
+        "I",
+        "#",
+        "#",
+        "O",
+        "#",
+        "#",
+        "#",
+        "#",
+        "I"
+      ],
+      [
+        "#",
+        "I",
+        "#",
+        "N",
+        "#",
+        "#",
+        "J",
+        "#",
+        "#",
+        "#",
+        "#",
+        "O"
+      ],
+      [
+        "#",
+        "R",
+        "#",
+        "E",
+        "#",
+        "#",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#",
+        "N"
+      ],
+      [
+        "#",
+        "E",
+        "#",
+        "#",
+        "#",
+        "#",
+        "K",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "S",
+        "A",
+        "N",
+        "I",
+        "T",
+        "A",
+        "R",
+        "I",
+        "U",
+        "M"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "numbers": {
+      "0,0": "1",
+      "0,3": "2",
+      "0,11": "3",
+      "2,6": "4",
+      "5,1": "5",
+      "10,2": "6"
+    },
+    "cluesH": [
+      {
+        "num": "1",
+        "text": "Indie táctico de minería y defensa que hoy llega a PS5 y Switch (10)",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": "4",
+        "text": "Primer nombre de uno de los JRPG retro más celebrados de la historia (6)",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "num": "5",
+        "text": "Ciudad steampunk victoriana donde transcurre Silver Palace (9)",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": "6",
+        "text": "Aventura clásica de terror psicológico que estrena edición Enhanced mañana (10)",
+        "row": 10,
+        "col": 2
+      }
+    ],
+    "cluesV": [
+      {
+        "num": "2",
+        "text": "MMO espacial que sufrió una filtración de cuentas alternativas (9)",
+        "row": 0,
+        "col": 3
+      },
+      {
+        "num": "3",
+        "text": "Subtítulo del clásico terror espacial de Alien en oferta al -75% (9)",
+        "row": 0,
+        "col": 11
+      },
+      {
+        "num": "4",
+        "text": "Estudio polaco cuyo CFO defendió el trabajo humano frente a la IA (9)",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "num": "5",
+        "text": "Torre que escalás en el deckbuilder roguelike de Mega Crit (5)",
+        "row": 5,
+        "col": 1
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      "BEGALLIVMPRFGK",
+      "FSILVERNIAEDPZ",
+      "YMFORMALOOPIZU",
+      "PCSEBDBFHNECQB",
+      "FAMVTNVZVOEDQO",
+      "MCUEAOWNWRKPGX",
+      "KJIOCDJJMHERGU",
+      "FIRNJPHAXCMONX",
+      "WHALVHCBVGOJIY",
+      "PCTIVYLXMXDESS",
+      "OEINTVQLXOQKIH",
+      "DLNEJBJOKLFTRA",
+      "HLAKILLDOZERVY",
+      "EFSISOLATIONNL"
+    ],
+    "words": [
+      "SILVERNIA",
+      "KILLDOZER",
+      "DOMEKEEPER",
+      "SANITARIUM",
+      "CDPROJEKT",
+      "EVEONLINE",
+      "VRISING",
+      "VILLAGE",
+      "ISOLATION",
+      "CHRONO"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Salí el 1 de diciembre en Steam y en menos de dos semanas alcancé reseñas Extremadamente Positivas sin usar contenido generado por IA.",
+      "Soy un roguelite de destrucción desde arriba donde derribás edificios de una ciudad viva usando estaciones de servicio y tanques de propano.",
+      "Entre cada intento podés mejorar tu topadora blindada con nuevo armamento y placas de acero."
+    ],
+    "answer": "KILLDOZER SIMULATOR",
+    "accepted": [
+      "killdozer simulator",
+      "killdozer"
+    ]
+  }
+}
