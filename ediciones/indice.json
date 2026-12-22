@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-22",
+    "editionNumber": "Edición N.º 14",
+    "dateLabel": "Martes 22 de diciembre de 2026",
+    "file": "2026-12-22.json"
+  },
+  {
+    "id": "2026-12-21",
+    "editionNumber": "Edición N.º 13",
+    "dateLabel": "Lunes 21 de diciembre de 2026",
+    "file": "2026-12-21.json"
+  },
+  {
+    "id": "2026-12-20",
+    "editionNumber": "Edición N.º 12",
+    "dateLabel": "Domingo 20 de diciembre de 2026",
+    "file": "2026-12-20.json"
+  },
+  {
+    "id": "2026-12-19",
+    "editionNumber": "Edición N.º 11",
+    "dateLabel": "Sábado 19 de diciembre de 2026",
+    "file": "2026-12-19.json"
+  },
+  {
+    "id": "2026-12-18",
+    "editionNumber": "Edición N.º 10",
+    "dateLabel": "Viernes 18 de diciembre de 2026",
+    "file": "2026-12-18.json"
+  },
+  {
+    "id": "2026-12-17",
+    "editionNumber": "Edición N.º 9",
+    "dateLabel": "Jueves 17 de diciembre de 2026",
+    "file": "2026-12-17.json"
+  },
+  {
+    "id": "2026-12-16",
+    "editionNumber": "Edición N.º 8",
+    "dateLabel": "Miércoles 16 de diciembre de 2026",
+    "file": "2026-12-16.json"
+  },
+  {
+    "id": "2026-12-15",
+    "editionNumber": "Edición N.º 7",
+    "dateLabel": "Martes 15 de diciembre de 2026",
+    "file": "2026-12-15.json"
+  },
+  {
+    "id": "2026-12-14",
+    "editionNumber": "Edición N.º 6",
+    "dateLabel": "Lunes 14 de diciembre de 2026",
+    "file": "2026-12-14.json"
+  },
+  {
+    "id": "2026-12-13",
+    "editionNumber": "Edición N.º 5",
+    "dateLabel": "Domingo 13 de diciembre de 2026",
+    "file": "2026-12-13.json"
+  },
+  {
+    "id": "2026-12-12",
+    "editionNumber": "Edición N.º 4",
+    "dateLabel": "Sábado 12 de diciembre de 2026",
+    "file": "2026-12-12.json"
+  },
+  {
     "id": "2026-12-11",
     "editionNumber": "Edición N.º 3",
     "dateLabel": "Viernes 11 de diciembre de 2026",
@@ -16,11 +82,5 @@
     "editionNumber": "Edición N.º 1",
     "dateLabel": "Miércoles 9 de diciembre de 2026",
     "file": "2026-12-09.json"
-  }
-  {
-    "id": "2026-12-12",
-    "editionNumber": "Edición N.º 4",
-    "dateLabel": "Sábado 12 de diciembre de 2026",
-    "file": "2026-12-12.json"
   }
 ]
