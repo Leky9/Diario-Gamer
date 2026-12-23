@@ -1,0 +1,1020 @@
+{
+  "id": "2026-12-23",
+  "editionNumber": "Edición N.º 15",
+  "dateLabel": "Miércoles 23 de diciembre de 2026",
+  "trending": [
+    "#DungeonClawlerGratis",
+    "#ZeldaPelicula2027",
+    "#XboxLiveCaido",
+    "#WarhoundsXbox",
+    "#MetroExodus90Off"
+  ],
+  "epicFree": {
+    "title": "Dungeon Clawler",
+    "originalPrice": "$14.99",
+    "until": "Gratis hasta hoy miércoles 23/12 a las 13:00 AR (luego cambia al Juego Misterioso #8)",
+    "description": "Séptimo Juego Misterioso de las Ofertas Festivas de Epic Games Store. Un roguelike deckbuilder que reemplaza el azar tradicional por una máquina de garra física (86% positivas en Steam).",
+    "claimUrl": "https://store.epicgames.com/es-ES/free-games"
+  },
+  "steamDeals": [
+    {
+      "title": "Kingdom Come: Deliverance",
+      "appId": 379430,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/379430/header.jpg",
+      "discount": "-85%",
+      "oldPrice": "$29.99",
+      "newPrice": "$4.49",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/379430/Kingdom_Come_Deliverance/"
+    },
+    {
+      "title": "Metro Exodus",
+      "appId": 412020,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/412020/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$29.99",
+      "newPrice": "$2.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/412020/Metro_Exodus/"
+    },
+    {
+      "title": "Prey",
+      "appId": 480490,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/480490/header.jpg",
+      "discount": "-80%",
+      "oldPrice": "$29.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/480490/Prey/"
+    },
+    {
+      "title": "Mafia: Definitive Edition",
+      "appId": 1030840,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1030840/header.jpg",
+      "discount": "-85%",
+      "oldPrice": "$39.99",
+      "newPrice": "$5.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/1030840/Mafia_Definitive_Edition/"
+    },
+    {
+      "title": "Frostpunk",
+      "appId": 323190,
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/323190/header.jpg",
+      "discount": "-90%",
+      "oldPrice": "$29.99",
+      "newPrice": "$2.99",
+      "ends": "Oferta de Invierno hasta el 04/01",
+      "steamUrl": "https://store.steampowered.com/app/323190/Frostpunk/"
+    }
+  ],
+  "ost": {
+    "track": "Ezio's Family",
+    "artist": "Jesper Kyd",
+    "game": "Assassin's Creed 2",
+    "year": 2009,
+    "youtubeUrl": "https://www.youtube.com/watch?v=K892qn3U524",
+    "note": "El leitmotiv más icónico de toda la saga Assassin's Creed: cuerdas melancólicas, coros sutiles y el pulso inolvidable de la Florencia renacentista."
+  },
+  "games": [
+    {
+      "title": "Valheim",
+      "appId": 892970,
+      "category": "Juego del Momento",
+      "platforms": "PC, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/892970/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/892970/Valheim/",
+      "description": "Tras estrenar su versión 1.0 en septiembre de 2026, el fenómeno vikingo de supervivencia cooperativa (1 a 10 jugadores) compite en la ronda final de los Steam Awards 2026 y baja un 20% ($23.99).",
+      "specs": {
+        "min": {
+          "os": "Windows 7 64-bit",
+          "cpu": "2.6 GHz Quad Core",
+          "ram": "8 GB RAM",
+          "gpu": "GeForce GTX 950 / Radeon HD 7970",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5 / Ryzen 5",
+          "ram": "16 GB RAM",
+          "gpu": "GeForce GTX 1060 / RX 580",
+          "storage": "2 GB SSD"
+        }
+      }
+    },
+    {
+      "title": "Dungeon Clawler",
+      "appId": 2356780,
+      "category": "Indie Recién Salido",
+      "platforms": "PC",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2356780/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/2356780/Dungeon_Clawler/",
+      "description": "Lanzado en abril de 2026 con un 86% de reseñas positivas, mezcla construcción de mazos roguelike con una máquina de garra física. Gratis hoy en Epic Games Store (-35% en Steam a $9.74).",
+      "specs": {
+        "min": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i3",
+          "ram": "4 GB RAM",
+          "gpu": "Compatible con DirectX 11",
+          "storage": "1 GB"
+        },
+        "rec": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i5",
+          "ram": "8 GB RAM",
+          "gpu": "GTX 960 o equivalente",
+          "storage": "2 GB"
+        }
+      }
+    },
+    {
+      "title": "BioShock Infinite",
+      "appId": 8870,
+      "category": "Shooter Narrativo",
+      "platforms": "PC, macOS, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/8870/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/8870/BioShock_Infinite_Legacy_Edition/",
+      "description": "La deslumbrante ciudad flotante de Columbia y una historia de paradojas temporales que sigue generando debate. Rebajado un 65% ($7.00) en la oferta de invierno hasta el 4 de enero.",
+      "specs": {
+        "min": {
+          "os": "Windows Vista 32-bit",
+          "cpu": "Intel Core 2 Duo 2.4 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "HD 3870 / Geforce 8800 GT",
+          "storage": "20 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Quad Core",
+          "ram": "4 GB RAM",
+          "gpu": "GTX 560 / HD 6950",
+          "storage": "30 GB"
+        }
+      }
+    },
+    {
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "appId": 287700,
+      "category": "Sigilo / Mundo Abierto",
+      "platforms": "PC",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287700/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/287700/METAL_GEAR_SOLID_V_THE_PHANTOM_PAIN/",
+      "description": "El sandbox de infiltración definitiva de Kojima Productions. La Definitive Experience con ambos juegos y todos los DLC cae un 40% ($17.99) hasta el 4 de enero.",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10 64-bit",
+          "cpu": "Intel Core i5-4460",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 650 2GB",
+          "storage": "28 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i7-4790",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 760",
+          "storage": "28 GB"
+        }
+      }
+    },
+    {
+      "title": "Max Payne 3",
+      "appId": 204100,
+      "category": "Acción / Noir",
+      "platforms": "PC",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/204100/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/204100/Max_Payne_3/",
+      "description": "Tiroteos en cámara lenta coreografiados con precisión quirúrgica en las calles de São Paulo. Al 70% ($5.99) en Steam hasta el 4 de enero.",
+      "specs": {
+        "min": {
+          "os": "Windows 7/10",
+          "cpu": "Intel Dual Core 2.4 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA 8600 GT 512MB",
+          "storage": "35 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel i7 Quad Core 2.8 GHz",
+          "ram": "8 GB RAM",
+          "gpu": "NVIDIA GTX 680 o superior",
+          "storage": "35 GB"
+        }
+      }
+    },
+    {
+      "title": "Batman: Arkham City - GOTY Edition",
+      "appId": 200260,
+      "category": "Clásico / Acción",
+      "platforms": "PC, macOS",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/200260/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/200260/Batman_Arkham_City__Game_of_the_Year_Edition/",
+      "description": "Considerado por muchos el mejor juego de superhéroes jamás creado. Baja un 80% ($3.99) con todos los DLC incluidos durante la Winter Sale.",
+      "specs": {
+        "min": {
+          "os": "Windows XP/7/10",
+          "cpu": "Intel Core 2 Duo 2.4 GHz",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA 8800 GTS",
+          "storage": "17 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GTX 560 o superior",
+          "storage": "17 GB"
+        }
+      }
+    },
+    {
+      "title": "Borderlands 2",
+      "appId": 49520,
+      "category": "Clásico / Retro",
+      "platforms": "PC, macOS, Linux",
+      "coverUrl": "https://cdn.akamai.steamstatic.com/steam/apps/49520/header.jpg",
+      "steamUrl": "https://store.steampowered.com/app/49520/Borderlands_2/",
+      "description": "El looter shooter cooperativo por excelencia, con millones de armas y Handsome Jack como villano inolvidable. A apenas $1.99 (-90%) en Steam.",
+      "specs": {
+        "min": {
+          "os": "Windows XP/7/10",
+          "cpu": "2.4 GHz Dual Core",
+          "ram": "2 GB RAM",
+          "gpu": "NVIDIA GeForce 8500",
+          "storage": "13 GB"
+        },
+        "rec": {
+          "os": "Windows 10 64-bit",
+          "cpu": "2.3 GHz Quad Core",
+          "ram": "4 GB RAM",
+          "gpu": "NVIDIA GeForce GTX 560",
+          "storage": "20 GB"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dungeon Clawler es el séptimo regalo misterioso de Epic: la máquina de garra que conquistó el roguelike",
+      "summary": "Epic Games Store regala por 24 horas uno de los deckbuilders más originales de 2026, gratis hasta hoy miércoles 23 de diciembre a las 13:00 AR.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/2356780/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/2356780/header.jpg",
+      "body": [
+        "La racha de regalos festivos de Epic Games Store no da tregua. Después de liberar Demonic Mahjong en el sexto casillero, la tienda encendió hoy el séptimo Juego Misterioso apostando por Dungeon Clawler, un roguelike deckbuilder lanzado originalmente en abril de 2026 que puede reclamarse gratis y quedarse para siempre hasta hoy miércoles 23 de diciembre a las 13:00 hora argentina.",
+        "A diferencia de otros juegos del género donde robás cartas de un mazo invisible, Dungeon Clawler sustituye el azar tradicional por una máquina de garra física. En cada turno maniobrás la pinza mecánica para atrapar armas, escudos, pociones y artefactos que caen unos sobre otros con física real. Una mala jugada puede dejarte con las manos vacías, mientras que un buen tiro combinando imanes, ganchos y reliquias desata combos devastadores contra jefes de mazmorra.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/892970/header.jpg",
+          "caption": "Mientras Epic regala indies frescos cada 24 horas, Valheim celebra su versión 1.0 y su lugar en las finales de los Steam Awards 2026."
+        },
+        "En Steam mantiene un sólido 86% de valoraciones positivas y suele costar $14.99 (actualmente rebajado un 35% a $9.74 en las Ofertas de Invierno). Para quienes buscan partidas ágiles que mezclen táctica y pulso arcade, este séptimo regalo es una descarga obligada antes de que el reloj marque la llegada del octavo juego misterioso esta tarde.",
+        "El patrón de la campaña navideña 2026 de Epic ya resulta inconfundible: indies creativos con fuertes sistemas rejugables —1000xRESIST, Graveyard Keeper, Demonic Mahjong y ahora Dungeon Clawler— ideales para disfrutar en sesiones cortas durante los días de fiesta."
+      ]
+    },
+    {
+      "title": "The Legend of Zelda muestra el primer tráiler completo de su película: reparto confirmado y estreno en abril de 2027",
+      "summary": "Nintendo y Sony Pictures revelaron el avance oficial en 4K, sumando a Uli Latukefu como Ganondorf y Sam Neill como el Rey Rhoam.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/8870/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/8870/header.jpg",
+      "body": [
+        "A poco más de cuatro meses de su llegada a los cines, Nintendo y Sony Pictures finalmente mostraron el primer tráiler completo de la película live-action de The Legend of Zelda. Dirigida por Wes Ball y supervisada por Shigeru Miyamoto, la producción confirmó su estreno en las principales salas del mundo para el viernes 30 de abril de 2027 (con aperturas escalonadas entre el 28 de abril y el 7 de mayo según el mercado).",
+        "La gran noticia de la presentación fue la confirmación oficial del reparto principal que acompañará a Bo Bragason (Zelda) y Benjamin Evan Ainsworth (Link). Uli Latukefu dará vida a Ganondorf, Dichen Lachman interpretará a Impa, Sam Neill encarnará al Rey Rhoam y Simon Helberg pondrá el toque excéntrico como Beedle.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/200260/header.jpg",
+          "caption": "Las adaptaciones de videojuegos siguen ganando terreno en cine y TV, replicando la ambición estética de grandes clásicos como Arkham City."
+        },
+        "Miyamoto encuadró la trama alrededor del triángulo clásico de la franquicia —sabiduría, poder y coraje—, y el avance dejó ver guiños claros a la ocarina y a la arquitectura fantástica que enamoró a generaciones de jugadores. Con el montaje final ya en marcha, todo apunta a que el primer semestre de 2027 tendrá uno de los eventos cinematográficos más comentados de la cultura pop.",
+        "Para los fanáticos que todavía estaban escépticos ante el salto a acción real, el tono aventurero del avance, los planos abiertos de Hyrule y el respeto por la iconografía clásica lograron encender de golpe el entusiasmo en redes sociales."
+      ]
+    },
+    {
+      "title": "Caída masiva de Xbox Live en pleno diciembre: qué pasó con el inicio de sesión y los juegos online",
+      "summary": "Un incidente global bloqueó el acceso a cuentas y multijugador durante varias horas el martes 22 antes de la recuperación total.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "6 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287700/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/287700/header.jpg",
+      "body": [
+        "A dos días de Nochebuena, miles de jugadores de Xbox Series X|S, Xbox One y PC se encontraron el martes 22 de diciembre con un balde de agua fría: una caída global de Xbox Live impidió iniciar sesión, validar licencias digitales y entrar a partidas multijugador durante toda la mañana.",
+        "Los reportes en Downdetector empezaron a dispararse cerca de las 5:30 ET (7:30 AR) y Microsoft clasificó rápidamente el problema como un incidente formal de infraestructura. Muchos usuarios reportaban consolas pidiendo conectarse a la red Xbox aun teniendo conexión a internet activa.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/204100/header.jpg",
+          "caption": "Las caídas de servidores reavivan el eterno debate sobre la importancia de los juegos offline y las campañas de un solo jugador como Max Payne 3."
+        },
+        "Cerca de las 12:41 ET (14:41 AR), la cuenta oficial de soporte de Xbox confirmó la recuperación total del inicio de sesión y los servicios en línea. El episodio vuelve a dejar una lección clara en plena temporada de fiestas: nunca está de más tener un buen puñado de campañas offline instaladas por si los servidores deciden tomarse unas vacaciones anticipadas."
+      ]
+    },
+    {
+      "title": "Warhounds debuta hoy en Xbox: táctica por turnos y mercenarios con espíritu de película ochentosa",
+      "summary": "El estreno más fuerte de este miércoles 23 de diciembre apuesta por escuadrones carismáticos, cobertura táctica y explosiones medidas al milímetro.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "7 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1030840/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/1030840/header.jpg",
+      "body": [
+        "Mientras muchos estudios bajan la persiana hasta enero, hoy miércoles 23 de diciembre llega a Xbox (con soporte Xbox Play Anywhere) Warhounds, una propuesta de táctica por turnos que cambia los discursos solemnes por la energía de una película de acción clásica. En lugar de comandar soldados anónimos, armás un escuadrón de mercenarios con roles bien definidos —asalto, soporte, explorador y especialista— para cumplir contratos arriesgados donde improvisar es parte del plan.",
+        "El diseño de cada mapa prioriza la lectura rápida de ángulos, líneas de visión y cobertura destructible, recompensando tanto el sigilo metódico como los planes ruidosos llenos de granadas. Entre misión y misión administrás tu plantilla y tu equipamiento para adaptarte a lo que el cliente olvidó mencionar antes de firmar el cheque.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/49520/header.jpg",
+          "caption": "Al igual que clásicos irreverentes como Borderlands 2, Warhounds apuesta por personalidad, humor y acción directa antes que solemnidad excesiva."
+        },
+        "Con un parche reciente en su versión de PC (1.0.4) puliendo balance y estabilidad antes del salto a consolas, Warhounds se perfila como una excelente alternativa para quienes disfrutan del combate táctico cerebral pero extrañan el encanto descontracturado del cine de acción."
+      ]
+    },
+    {
+      "title": "Winter Sale de Steam: cinco joyas entre $2.99 y $5.99 que te garantizan cientos de horas",
+      "summary": "Metro Exodus (-90%), Frostpunk (-90%), Kingdom Come: Deliverance (-85%), Prey (-80%) y Mafia: Definitive Edition (-85%) bajan a precios irrisorios.",
+      "author": "Redacción El Diario Gamer",
+      "readTime": "8 min",
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/412020/header.jpg",
+      "image": "https://cdn.akamai.steamstatic.com/steam/apps/412020/header.jpg",
+      "body": [
+        "Si todavía no definiste tus compras de la Oferta de Invierno de Steam 2026 (que sigue activa hasta el 4 de enero), hoy armamos una selección imposible de ignorar: cinco títulos de primer nivel mundial que oscilan entre los $2.99 y los $5.99 USD.",
+        "Encabezan el podio de los descuentos del 90% dos polos opuestos igual de brillantes. Por un lado, Metro Exodus ($2.99, y su Gold Edition a $3.99), la odisea ferroviaria postapocalíptica de 4A Games con una atmósfera visual que todavía deja sin aliento. Por el otro, Frostpunk ($2.99 USD, $1.49 en región LATAM), el despiadado constructor de ciudades heladas de 11 bit studios donde cada decreto moral pesa como plomo.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/323190/header.jpg",
+          "caption": "Frostpunk al 90% ($2.99 USD / $1.49 LATAM) sigue siendo la prueba de fuego más intensa del género de supervivencia urbana."
+        },
+        "Un escalón más arriba aparece Kingdom Come: Deliverance al 85% ($4.49), el RPG medieval realista ambientado en Bohemia que te convierte en un herrero novato aprendiendo a sobrevivir desde cero. Si preferís la ciencia ficción y el diseño de niveles brillante, Prey de Arkane cae un 80% ($5.99 USD, $3.59 LATAM) con sus icónicos Mimics y una estación espacial Talos I llena de secretos.",
+        {
+          "type": "image",
+          "src": "https://cdn.akamai.steamstatic.com/steam/apps/379430/header.jpg",
+          "caption": "Kingdom Come: Deliverance (-85%, $4.49) es una puerta de entrada de lujo al rol histórico sin magia ni concesiones."
+        },
+        "El quinteto se cierra con Mafia: Definitive Edition al 85% ($5.99), una reconstrucción impecable de la historia de Tommy Angelo durante la Ley Seca. Por menos de veinte dólares en total te llevás cinco campañas memorables para todo el verano."
+      ]
+    }
+  ],
+  "crossword": {
+    "solution": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "Z",
+        "E",
+        "L",
+        "D",
+        "A",
+        "",
+        "",
+        ""
+      ],
+      [
+        "P",
+        "R",
+        "E",
+        "Y",
+        "",
+        "",
+        "",
+        "U",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "P",
+        "",
+        "",
+        "S",
+        "O",
+        "N",
+        "Y",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "I",
+        "",
+        "V",
+        "",
+        "",
+        "G",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "C",
+        "L",
+        "A",
+        "W",
+        "L",
+        "E",
+        "R",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "L",
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "W",
+        "A",
+        "R",
+        "H",
+        "O",
+        "U",
+        "N",
+        "D",
+        "S",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "I",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "M",
+        "A",
+        "F",
+        "I",
+        "A",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cluesH": [
+      {
+        "num": 1,
+        "clue": "Saga cuyo tráiler oficial de la película confirmó estreno el 30 de abril de 2027.",
+        "answer": "ZELDA",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "num": 3,
+        "clue": "Simulador inmersivo espacial de Arkane (-80% en Steam).",
+        "answer": "PREY",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": 5,
+        "clue": "Productora junto a Nintendo de la película de The Legend of Zelda.",
+        "answer": "SONY",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "num": 7,
+        "clue": "Segunda palabra del regalo #7 de Epic Games Store: Dungeon ___.",
+        "answer": "CLAWLER",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 8,
+        "clue": "Juego táctico por turnos de mercenarios que llega hoy a Xbox.",
+        "answer": "WARHOUNDS",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "num": 9,
+        "clue": "Clásico de crimen organizado de Tommy Angelo en su Definitive Edition.",
+        "answer": "MAFIA",
+        "row": 10,
+        "col": 4
+      }
+    ],
+    "cluesV": [
+      {
+        "num": 2,
+        "clue": "Primera palabra del roguelike de máquina de garra gratis hoy en Epic.",
+        "answer": "DUNGEON",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "num": 4,
+        "clue": "Tienda que libera un juego misterioso gratis cada 24 horas.",
+        "answer": "EPIC",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "num": 6,
+        "clue": "Supervivencia vikinga cuya versión 1.0 compite en los Steam Awards 2026.",
+        "answer": "VALHEIM",
+        "row": 4,
+        "col": 4
+      }
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "B",
+        "I",
+        "O",
+        "S",
+        "H",
+        "O",
+        "C",
+        "K",
+        "T",
+        "D",
+        "N",
+        "L",
+        "Y",
+        "K"
+      ],
+      [
+        "S",
+        "D",
+        "N",
+        "U",
+        "O",
+        "H",
+        "R",
+        "A",
+        "W",
+        "Q",
+        "M",
+        "E",
+        "G",
+        "P"
+      ],
+      [
+        "H",
+        "V",
+        "N",
+        "K",
+        "N",
+        "U",
+        "P",
+        "T",
+        "S",
+        "O",
+        "R",
+        "F",
+        "G",
+        "Z"
+      ],
+      [
+        "V",
+        "X",
+        "Y",
+        "Q",
+        "E",
+        "W",
+        "K",
+        "Z",
+        "H",
+        "P",
+        "K",
+        "M",
+        "A",
+        "O"
+      ],
+      [
+        "G",
+        "X",
+        "H",
+        "B",
+        "D",
+        "P",
+        "M",
+        "I",
+        "E",
+        "H",
+        "L",
+        "A",
+        "V",
+        "L"
+      ],
+      [
+        "R",
+        "A",
+        "I",
+        "F",
+        "A",
+        "M",
+        "G",
+        "X",
+        "O",
+        "C",
+        "Y",
+        "Q",
+        "Q",
+        "P"
+      ],
+      [
+        "L",
+        "U",
+        "Ñ",
+        "N",
+        "D",
+        "U",
+        "N",
+        "G",
+        "E",
+        "O",
+        "N",
+        "P",
+        "N",
+        "G"
+      ],
+      [
+        "I",
+        "L",
+        "B",
+        "O",
+        "R",
+        "D",
+        "E",
+        "R",
+        "L",
+        "A",
+        "N",
+        "D",
+        "S",
+        "H"
+      ],
+      [
+        "D",
+        "S",
+        "U",
+        "D",
+        "O",
+        "X",
+        "E",
+        "O",
+        "R",
+        "T",
+        "E",
+        "M",
+        "C",
+        "R"
+      ],
+      [
+        "Y",
+        "L",
+        "I",
+        "M",
+        "A",
+        "F",
+        "S",
+        "O",
+        "I",
+        "Z",
+        "E",
+        "Z",
+        "N",
+        "H"
+      ],
+      [
+        "S",
+        "V",
+        "F",
+        "A",
+        "R",
+        "K",
+        "H",
+        "A",
+        "M",
+        "C",
+        "I",
+        "T",
+        "Y",
+        "E"
+      ],
+      [
+        "U",
+        "V",
+        "R",
+        "P",
+        "J",
+        "G",
+        "E",
+        "N",
+        "Y",
+        "A",
+        "P",
+        "X",
+        "A",
+        "M"
+      ],
+      [
+        "T",
+        "E",
+        "X",
+        "G",
+        "A",
+        "N",
+        "O",
+        "N",
+        "D",
+        "O",
+        "R",
+        "F",
+        "T",
+        "F"
+      ],
+      [
+        "I",
+        "R",
+        "T",
+        "R",
+        "E",
+        "L",
+        "W",
+        "A",
+        "L",
+        "C",
+        "T",
+        "W",
+        "B",
+        "R"
+      ]
+    ],
+    "words": [
+      "CLAWLER",
+      "DUNGEON",
+      "VALHEIM",
+      "WARHOUNDS",
+      "GANONDORF",
+      "FROSTPUNK",
+      "MAFIA",
+      "METROEXODUS",
+      "PREY",
+      "BIOSHOCK",
+      "ARKHAMCITY",
+      "MAXPAYNE",
+      "BORDERLANDS",
+      "EZIOSFAMILY"
+    ]
+  },
+  "riddle": {
+    "clues": [
+      "Soy el séptimo Juego Misterioso de las Ofertas Festivas de Epic Games Store, gratis hasta hoy miércoles 23 de diciembre a las 13:00 AR.",
+      "En vez de robar cartas de un mazo común, te hago maniobrar una máquina de garra con física real para atrapar armas, escudos y pociones.",
+      "Salí en abril de 2026, tengo un 86% de reseñas positivas en Steam y mi nombre mezcla una mazmorra con la pinza mecánica: ¿qué juego soy?"
+    ],
+    "answer": "DUNGEON CLAWLER",
+    "accepted": [
+      "dungeon clawler"
+    ]
+  }
+}
